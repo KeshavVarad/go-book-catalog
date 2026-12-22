@@ -87,6 +87,17 @@ Why GitHub Actions rather than a server:
 Other options if you outgrow it: Modal (serverless Python with cron schedules), or Render/Railway cron jobs. Each needs
 somewhere persistent to keep the catalog, such as object storage or a small database.
 
+## Tracker web app (Vercel)
+
+`web/` is a static, mobile-friendly app with two tabs: **Catalog** (search and filter by language, offers and price, with a
+detail sheet for each book) and **Agent** (live GitHub Actions status, the lead queue, catalog growth, and run history from
+`data/runs.json`, which each agent run appends to). It reads `data/*.json` straight from this public repo, so a new daily
+run shows up without a redeploy.
+
+```bash
+cd web && vercel --prod      # first time: `vercel login`, then accept the prompts to create the project
+```
+
 ## Cost
 
 * Harvesting is free.

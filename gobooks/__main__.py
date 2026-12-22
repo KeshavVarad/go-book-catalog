@@ -39,6 +39,7 @@ def main(argv=None) -> int:
             print(json.dumps(run_all(Catalog()), indent=1))
         from .agent import run_agent
         res = run_agent(args.budget, args.max_leads, args.max_steps, args.model)
+        _log_run(res, args)
         print(json.dumps({k: v for k, v in res.items() if k != "leads_worked"}, indent=1, ensure_ascii=False))
     if args.cmd in ("export", "run", "harvest"):
         from .export import export_all
@@ -53,6 +54,34 @@ def main(argv=None) -> int:
         for x in sorted(leads.items.values(), key=lambda x: (x["status"] != "open", x["priority"])):
             print(f"{x['status']:9} p{x['priority']:<3} {x['id']}  {x['text'][:110]}")
     return 0
+
+
+def _log_run(res, args) -> None:
+    """Append one entry per agent run to data/runs.json (read by the web tracker)."""
+    import datetime
+    from .catalog import DATA_DIR
+    from .leads import Leads
+    path = os.path.join(DATA_DIR, "runs.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            runs = json.load(f)
+    except (FileNotFoundError, ValueError):
+        runs = []
+    runs.append({
+        "finished": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "github_run_id": os.environ.get("GITHUB_RUN_ID"),
+        "model": args.model,
+        "budget_usd": args.budget,
+        "harvest": bool(getattr(args, "harvest", False)),
+        **{k: res.get(k) for k in ("spent_usd", "llm_calls", "searches", "minutes")},
+        "catalog": {k: v for k, v in res.get("catalog", {}).items() if k != "by_language"},
+        "leads_queue": Leads().counts(),
+        "leads_worked": [{k: x.get(k) for k in ("lead", "status", "summary", "added", "merged", "offers_added", "new_leads")}
+                         for x in res.get("leads_worked", [])],
+    })
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(runs, f, ensure_ascii=False, indent=1)
+        f.write("\n")
 
 
 if __name__ == "__main__":
