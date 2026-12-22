@@ -64,7 +64,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Slate & Shell's own site (slateandshell.com) could not be read: its SSL certificate has expired and the Wayback Machine returned 503. I covered the publisher's range through Schachversand Niggemann, which lists all 58 Slate & Shell items with EUR prices across 3 listing pages (checked by re-fetching with ?limit=50). Those were recorded with Niggemann offers, though most are marked discontinued and their availability is unknown. I also added Slate & Shell titles from gobooks.info, AbeBooks (ISBN-bearing records, no prices) and one Amazon price for the 2016 CreateSpace reissue of Single Digit Kyu Game Commentaries. Known gaps: Slate & Shell's current titles (e.g. Single Digit Kyu Game Commentaries vol. 2, Albert Yen's Overcoming Human Igo) are unrecorded because the publisher site is unreachable. Data caveats: the Go Proverbs record may still carry an incorrect author (Ishigure Ichiro) from my first pass, and it may duplicate the ISBN record with David Mitchell. Queued leads cover the publisher site, SmartGo price data, and the Go Proverbs cleanup.",
+  "last_run": "2026-12-22",
+  "result": {
+   "added": 52,
+   "merged": 6,
+   "offers_added": 47,
+   "new_leads": 3,
+   "tool_calls": 26
+  }
  },
  {
   "id": "L89e6093deb",
@@ -197,6 +206,16 @@
   "attempts": 0
  },
  {
+  "id": "L78cd7b8411",
+  "text": "Check gobooks.com (SmartGo) Slate & Shell listings: the books.pdf price list shows Slate & Shell titles with 'Available Price' (e.g. Understanding Pro Games, How Not to Play Go, Single Digit Kyu Game Commentaries) and levels. Catalog them with those prices, noting the source and date.",
+  "priority": 25,
+  "kind": "agent",
+  "origin": "agent:Le04a94d05a",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
   "id": "Labfb799ce9",
   "text": "Catalog English Go periodicals and annuals sold as books: Go World, Go Review, Ranka yearbooks, American Go Journal / Yearbook, British Go Journal compilations.",
   "priority": 25,
@@ -217,6 +236,16 @@
   "attempts": 0
  },
  {
+  "id": "Lcf1bee5099",
+  "text": "Catalog Slate & Shell's own bookstore (slateandshell.com, currently blocked by an expired SSL certificate) if it becomes reachable: record every title and price, including newer titles not carried by Niggemann such as 'Single Digit Kyu Game Commentaries, volume 2' (Yuan Zhou) and 'Overcoming Human Igo: Annotated Games from the 2019 World Amateur Go Championship with AI Analysis' (Albert Yen).",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:Le04a94d05a",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
   "id": "Le5a6ae6a3d",
   "text": "Verify and complete Ishi Press Go titles (Sakata Modern Joseki and Fuseki, The Middle Game of Go, Ishi Press Go Series, Elementary Go Series, Torre Attack) using publisher or retailer pages such as anusha.com and uscfsales.com, with current prices.",
   "priority": 30,
@@ -232,6 +261,16 @@
   "priority": 35,
   "kind": "agent",
   "origin": "agent:Lc9c41c41ed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L20a9e159cf",
+  "text": "Resolve possible duplicate/incorrect author data for Slate & Shell's 'Go Proverbs': the Niggemann listing shows no author, gobooks.info and AbeBooks name David Mitchell, and an earlier catalog record wrongly lists Ishigure Ichiro. Verify and clean up.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:Le04a94d05a",
   "status": "open",
   "added": "2026-12-22",
   "attempts": 0

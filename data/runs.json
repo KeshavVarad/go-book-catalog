@@ -29,5 +29,36 @@
     "new_leads": 3
    }
   ]
+ },
+ {
+  "finished": "2026-12-22T15:03:10Z",
+  "github_run_id": "51086503168",
+  "model": "anthropic/claude-haiku-5.5",
+  "budget_usd": 0.5,
+  "harvest": false,
+  "spent_usd": 0.0896,
+  "llm_calls": 21,
+  "searches": 3,
+  "minutes": 2.9,
+  "catalog": {
+   "books": 1177,
+   "with_offers": 238,
+   "with_price": 153
+  },
+  "leads_queue": {
+   "open": 34,
+   "done": 1
+  },
+  "leads_worked": [
+   {
+    "lead": "Le04a94d05a",
+    "status": "partial",
+    "summary": "Slate & Shell's own site (slateandshell.com) could not be read: its SSL certificate has expired and the Wayback Machine returned 503. I covered the publisher's range through Schachversand Niggemann, which lists all 58 Slate & Shell items with EUR prices across 3 listing pages (checked by re-fetching with ?limit=50). Those were recorded with Niggemann offers, though most are marked discontinued and their availability is unknown. I also added Slate & Shell titles from gobooks.info, AbeBooks (ISBN-bearing records, no prices) and one Amazon price for the 2016 CreateSpace reissue of Single Digit Kyu Game Commentaries. Known gaps: Slate & Shell's current titles (e.g. Single Digit Kyu Game Commentaries vol. 2, Albert Yen's Overcoming Human Igo) are unrecorded because the publisher site is unreachable. Data caveats: the Go Proverbs record may still carry an incorrect author (Ishigure Ichiro) from my first pass, and it may duplicate the ISBN record with David Mitchell. Queued leads cover the publisher site, SmartGo price data, and the Go Proverbs cleanup.",
+    "added": 52,
+    "merged": 6,
+    "offers_added": 47,
+    "new_leads": 3
+   }
+  ]
  }
 ]

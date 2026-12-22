@@ -526,6 +526,53 @@
   "date": "2026-12-22"
  },
  {
+  "id": "k-dabe35576a04",
+  "title": "The Torre Attack",
+  "authors": [
+   "Eric Schiller"
+  ],
+  "language": "eng",
+  "isbn13": null,
+  "refs": {},
+  "reason": "Torre Attack is a chess opening",
+  "by": "llm-review",
+  "date": "2026-12-22",
+  "record": {
+   "authors": [
+    "Eric Schiller"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-dabe35576a04",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "used",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "Restbestand Antiquariat",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann (Antiquariat)",
+     "url": "https://www.schachversand.de/the_ishi_press.html"
+    }
+   ],
+   "pages": 302,
+   "publisher": "The Ishi Press",
+   "refs": {},
+   "sources": [
+    "agent:Lc9c41c41ed"
+   ],
+   "title": "The Torre Attack",
+   "topics": [
+    "opening"
+   ],
+   "updated": "2026-12-22",
+   "year": 2012
+  }
+ },
+ {
   "id": "k-db191f99f54a",
   "title": "Nakakuki jōseki",
   "authors": [

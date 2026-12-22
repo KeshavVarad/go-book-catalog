@@ -26,9 +26,15 @@
    "pages": 210,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A collection of 100 tsumego (life-and-death) problems from the Nihon Ki-in, published by Yutopian Enterprises in 1995.",
+   "summary_basis": "subjects",
    "title": "100 Challenging Go Problems",
    "topics": [
     "tsumego"
@@ -93,12 +99,54 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A collection of 1001 tsumego (life-and-death) problems by Richard Bozulich, published by Kiseido as part of the Mastering the Basics series.",
+   "summary_basis": "subjects",
    "title": "1001 Life-and-Death Problems",
    "topics": [
     "tsumego",
     "life and death"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Haruhiko Shirae"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-fa3ba8393a57",
+   "isbn10": "1932001050",
+   "isbn13": "9781932001051",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 11.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/200-endgame-problems.html"
+    }
+   ],
+   "pages": 218,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "200 Endgame Problems",
+   "topics": [
+    "endgame",
+    "tsumego"
+   ],
+   "updated": "2026-12-22",
+   "year": 2003
   },
   {
    "authors": [
@@ -138,6 +186,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A study of new fuseki (opening) strategies for modern Go by Kim Sung-Rae, published in 2008.",
+   "summary_basis": "subjects",
    "title": "21st century new openings",
    "topics": [
     "fuseki"
@@ -171,9 +221,15 @@
    "pages": 400,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Sung-Rae Kim's 21st Century New Openings, a study of recent fuseki (opening) developments, published by Yutopian in 2010.",
+   "summary_basis": "subjects",
    "title": "21st Century New Openings, Vol. 2",
    "topics": [
     "fuseki"
@@ -206,9 +262,46 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a book presenting 38 basic joseki (corner patterns) by Kiyoshi Kosugi and James Davies.",
+   "summary_basis": "title",
    "title": "38 basic joseki",
    "updated": "2026-12-22",
    "year": 1973
+  },
+  {
+   "authors": [
+    "Andrew Grant"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-1f752be2cd62",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 27.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/400-years-of-go-in-japan.html"
+    }
+   ],
+   "pages": 199,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "400 Years of Go in Japan",
+   "topics": [
+    "history"
+   ],
+   "updated": "2026-12-22",
+   "year": 2006
   },
   {
    "authors": [
@@ -250,6 +343,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A collection of 501 opening (fuseki) problems, part of the Mastering the Basics series.",
+   "summary_basis": "subjects",
    "title": "501 Opening Problems",
    "topics": [
     "fuseki",
@@ -296,12 +391,46 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A collection of 501 tesuji (tactics) problems by Richard Bozulich, published by Kiseido as part of the Mastering the Basics series.",
+   "summary_basis": "subjects",
    "title": "501 Tesuji Problems",
    "topics": [
     "tesuji",
     "problems"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "John Fairbairn"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-b7924cb1ead3",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 35.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/9-dan-showdown.html"
+    }
+   ],
+   "pages": 334,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "9-Dan Showdown",
+   "updated": "2026-12-22",
+   "year": 2010
   },
   {
    "authors": [
@@ -335,6 +464,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1995 compendium of Go trick plays from Nihon Kiin, covering joseki and Go problems.",
+   "summary_basis": "subjects",
    "title": "A compendium of trick plays",
    "updated": "2026-12-22",
    "year": 1995
@@ -377,6 +508,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A history of Go by Shirakawa Masayoshi that follows the search for the game's origins, published in 2005.",
+   "summary_basis": "subjects",
    "title": "A Journey in Search of the Origins of Go",
    "topics": [
     "history"
@@ -423,6 +556,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "An introduction to the fundamentals of Go by Yang Yu-Chia, aimed at beginners, published in 2003.",
+   "summary_basis": "subjects",
    "title": "A Scientific Introduction to Go",
    "topics": [
     "fundamentals"
@@ -462,6 +597,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A survey of basic tesuji (tactical techniques), part of the Road Map to Shodan series.",
+   "summary_basis": "subjects",
    "title": "A Survey of the Basic Tesujis",
    "topics": [
     "tesuji"
@@ -487,12 +624,15 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A dictionary of modern fuseki, the whole-board opening phase of Go, published by Kiseido in 2004.",
+   "summary_basis": "subjects",
    "title": "Adictionary of modern Fuseki",
    "updated": "2026-12-22",
    "year": 2004
   },
   {
    "authors": [],
+   "description": "Articles, source code, and other resources for beginners to Computer Science and Artificial Intelligence programming, from the basics of algorithms to neural networks.",
    "first_seen": "2026-12-22",
    "id": "k-2a210966e44a",
    "language": "eng",
@@ -508,9 +648,47 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of articles, source code and resources for beginners in computer science and AI programming, from algorithms to neural networks, with Go among its subjects. Published in 2001.",
+   "summary_basis": "description",
    "title": "AI Horizon",
    "updated": "2026-12-22",
    "year": 2001
+  },
+  {
+   "authors": [
+    "MingJiu Jiang",
+    "Guo Juan"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-d06f058a20e3",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/all-about-joseki.html"
+    }
+   ],
+   "pages": 114,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "All about Joseki",
+   "topics": [
+    "joseki"
+   ],
+   "updated": "2026-12-22",
+   "year": 2004
   },
   {
    "authors": [
@@ -552,6 +730,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A Kiseido book by Rob van Zeijst and Richard Bozulich on ko fighting, part of the Mastering the Basics series.",
+   "summary_basis": "subjects",
    "title": "All About Ko",
    "topics": [
     "ko"
@@ -578,6 +758,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be an introduction to Korean baduk, the Korean name for Go, by Yong-gwan Chu, published by the Korean Badook Association U.S.A. in 2000.",
+   "summary_basis": "title",
    "title": "An introduction of Korean badook",
    "updated": "2026-12-22",
    "year": 2000
@@ -614,6 +796,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a general introduction to Go by James Davies, published by Ishi Press in 1984.",
+   "summary_basis": "title",
    "title": "An introduction to Go",
    "updated": "2026-12-22",
    "year": 1984
@@ -638,6 +822,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of famous Go games, published by Ishi Press in 1977 and compiled by Ōhira Shūzō.",
+   "summary_basis": "subjects",
    "title": "Appreciating famous games",
    "updated": "2026-12-22",
    "year": 1977
@@ -662,6 +848,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A middle-game problem book by Akira Ishida on attack and defense, published by Ishi Press in 1980.",
+   "summary_basis": "subjects",
    "title": "Attack and defense",
    "updated": "2026-12-22",
    "year": 1980
@@ -698,6 +886,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A middle-game strategy book on attacking and defending moyos (large territorial frameworks), part of the Mastering the Basics series.",
+   "summary_basis": "subjects",
    "title": "Attacking and Defending Moyos",
    "topics": [
     "strategy",
@@ -727,6 +917,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be an easy-going introductory guide to baduk (Go) by Chi-hyŏng Nam (EunHaeng NaMu, 2007).",
+   "summary_basis": "title",
    "title": "Baduk made fun and easy",
    "updated": "2026-12-22",
    "year": 2007
@@ -777,6 +969,8 @@
     "openlibrary",
     "agent:L202e657c6b"
    ],
+   "summary": "A beginner-level book on basic Go techniques, including tesuji (tactics) and endgame (yose), by Isamu Haruyama and Yoshiaki Nagahara.",
+   "summary_basis": "subjects",
    "title": "Basic techniques of go",
    "topics": [
     "beginner",
@@ -808,6 +1002,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a general Go instruction book by Charles Matthews, titled Be a Master at Go, published by McGraw-Hill in 2010.",
+   "summary_basis": "title",
    "title": "Be A Master At Go",
    "updated": "2026-12-22",
    "year": 2010
@@ -850,6 +1046,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A problem collection by Shen Guosun focused on middle-game play.",
+   "summary_basis": "subjects",
    "title": "Beauty and the beast",
    "topics": [
     "middle game"
@@ -880,9 +1078,43 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a beginner's introduction to Go by Peter Shotwell and Susan Long, published by Tuttle in 2008.",
+   "summary_basis": "title",
    "title": "Beginning Go",
    "updated": "2026-12-22",
    "year": 2008
+  },
+  {
+   "authors": [
+    "John Fairbairn"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-bad60e000803",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 27.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/brilliance-power.html"
+    }
+   ],
+   "pages": 285,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Brilliance / Power",
+   "updated": "2026-12-22",
+   "year": 2012
   },
   {
    "authors": [
@@ -905,6 +1137,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of problems and games focused on capturing techniques and sacrifice tactics in Go.",
+   "summary_basis": "subjects",
    "title": "Capturing Stones Sacrifice Techniques",
    "updated": "2026-12-22",
    "year": 1999
@@ -936,9 +1170,15 @@
    "refs": {
     "abebooks": "https://www.abebooks.com/book-search/publisher/hinoki-press/"
    },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a middle-game study by O. Rissei, titled Catching Scent of Victory, published by Hinoki Press in 2007.",
+   "summary_basis": "title",
    "title": "Catching Scent of Victory",
    "topics": [
     "middle game"
@@ -978,6 +1218,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of Go quotations and maxims by Shuzo Awaji, titled Changing One's Conceptions, published by Hinoki Press in 2007.",
+   "summary_basis": "subjects",
    "title": "Changing one's conceptions",
    "updated": "2026-12-22",
    "year": 2007
@@ -1003,6 +1245,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a set of lectures on Go techniques by Cho Hun-hyeon.",
+   "summary_basis": "title",
    "title": "Cho Hun-hyeon's lectures on go techniques",
    "updated": "2026-12-22",
    "year": 1996
@@ -1033,15 +1277,54 @@
    "pages": 218,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of Cho Hun-hyeon's lectures on the opening (fuseki), published by Yutopian in 2005.",
+   "summary_basis": "subjects",
    "title": "Cho Hun-Hyun's Lectures on the Opening, Vol. 1",
    "topics": [
     "fuseki"
    ],
    "updated": "2026-12-22",
    "year": 2005
+  },
+  {
+   "authors": [],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-3d1ed53bf153",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 8.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/comments-on-three-pro-games.html"
+    }
+   ],
+   "pages": 38,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Comments on three Pro-games",
+   "topics": [
+    "game records"
+   ],
+   "updated": "2026-12-22",
+   "year": 2012
   },
   {
    "authors": [
@@ -1075,6 +1358,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1983 book on computer game-playing, covering computer chess, Go, and artificial intelligence.",
+   "summary_basis": "subjects",
    "title": "Computer game-playing",
    "updated": "2026-12-22",
    "year": 1983
@@ -1133,6 +1418,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A collection of games and problems from The Art of Go series by Wu Piao, covering endgame, middle game, tesuji and joseki.",
+   "summary_basis": "subjects",
    "title": "Connecting stones",
    "topics": [
     "endgame",
@@ -1165,6 +1452,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a 1996 Go joseki tutor from Ishi Press, a study aid for corner patterns.",
+   "summary_basis": "title",
    "title": "Contender Joseki Tutor",
    "updated": "2026-12-22",
    "year": 1996
@@ -1192,6 +1481,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Cosmic Go",
    "updated": "2026-12-22",
    "year": 1999
@@ -1240,12 +1530,78 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A guide to four-stone handicap games by Yang Huiren and Sangit Chatterjee, published by Kiseido in 1999.",
+   "summary_basis": "subjects",
    "title": "Cosmic Go: A Guide to Four-Stone Handicap Games",
    "topics": [
     "handicap"
    ],
    "updated": "2026-12-22",
    "year": 1999
+  },
+  {
+   "authors": [
+    "Richard Hunter"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-006aa7c6e380",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 27.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/counting-liberties-and-winning-capturing-races.html"
+    }
+   ],
+   "pages": 237,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Counting Liberties and Winning Capturing Races",
+   "updated": "2026-12-22",
+   "year": 2003
+  },
+  {
+   "authors": [
+    "Richard Hunter"
+   ],
+   "edition": "154th",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-7ce1e5c89c3f",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued; edition field as printed on listing (154)",
+     "price": 16.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/cross-cut-workshop.html"
+    }
+   ],
+   "pages": 72,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Cross-Cut Workshop",
+   "updated": "2026-12-22",
+   "year": 2001
   },
   {
    "authors": [
@@ -1269,6 +1625,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 1 of a dictionary of basic fuseki (whole-board opening patterns) by Kaiho Rin, with opening problems, published in 2004.",
+   "summary_basis": "subjects",
    "title": "Dict. of Basic Fuseki, Vol. 1",
    "updated": "2026-12-22",
    "year": 2004
@@ -1299,10 +1657,16 @@
    "pages": 216,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Dictionary of Basic Fuseki",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be volume 1 of the Dictionary of Basic Fuseki by Rin Kaiho (Yutopian, 2004), covering basic opening (fuseki) patterns.",
+   "summary_basis": "title",
    "title": "Dictionary of Basic Fuseki 1",
    "topics": [
     "fuseki"
@@ -1336,10 +1700,16 @@
    "pages": 510,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Dictionary of Basic Fuseki",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Rin Kaiho's Dictionary of Basic Fuseki, a reference on whole-board opening (fuseki) play, published by Yutopian in 2005.",
+   "summary_basis": "subjects",
    "title": "Dictionary of Basic Fuseki 2",
    "topics": [
     "fuseki"
@@ -1373,10 +1743,16 @@
    "pages": 221,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Dictionary of Basic Fuseki",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 3 of the Dictionary of Basic Fuseki by Rin Kaiho, a Yutopian reference on whole-board opening patterns, published in 2008.",
+   "summary_basis": "subjects",
    "title": "Dictionary of Basic Fuseki 3",
    "topics": [
     "fuseki"
@@ -1409,10 +1785,16 @@
    "pages": 290,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Dictionary of Basic Fuseki",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 4 of Rin Kaiho's Dictionary of Basic Fuseki, a reference on whole-board opening (fuseki) play, published by Yutopian in 2010.",
+   "summary_basis": "subjects",
    "title": "Dictionary of Basic Fuseki 4",
    "topics": [
     "fuseki"
@@ -1452,6 +1834,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A dictionary of basic joseki (corner patterns) by Yoshio Ishida.",
+   "summary_basis": "subjects",
    "title": "Dictionary of basic joseki",
    "updated": "2026-12-22",
    "year": 2002
@@ -1478,9 +1862,181 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be volume 1 of a dictionary of basic joseki for intermediate to advanced players, by Yoshio Ishida.",
+   "summary_basis": "title",
    "title": "Dictionary of Basic Joseki, Vol. 1 (Intermediate to Advanced Go Books)",
    "updated": "2026-12-22",
    "year": 1998
+  },
+  {
+   "authors": [
+    "Fujisawa Shuko"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-3e26dc78aa46",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 32.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/dictionary-of-basic-tesuji-vol-i.html"
+    }
+   ],
+   "pages": 253,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Dictionary of Basic Tesuji - Vol. I",
+   "topics": [
+    "tesuji",
+    "dictionary"
+   ],
+   "updated": "2026-12-22",
+   "year": 2004
+  },
+  {
+   "authors": [
+    "Fujisawa Shuko"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-d58121fce676",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 32.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/dictionary-of-basic-tesuji-vol-ii.html"
+    }
+   ],
+   "pages": 258,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Dictionary of Basic Tesuji - Vol. II",
+   "topics": [
+    "tesuji",
+    "dictionary"
+   ],
+   "updated": "2026-12-22",
+   "year": 2005
+  },
+  {
+   "authors": [
+    "Fujisawa Shuko"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-050ce204078a",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 31.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/dictionary-of-basic-tesuji-vol-iii.html"
+    }
+   ],
+   "pages": 236,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Dictionary of Basic Tesuji - Vol. III",
+   "topics": [
+    "tesuji",
+    "dictionary"
+   ],
+   "updated": "2026-12-22",
+   "year": 2006
+  },
+  {
+   "authors": [
+    "Fujisawa Shuko"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-94fd1a91cfab",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 31.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/dictionary-of-basic-tesuji-vol-iv.html"
+    }
+   ],
+   "pages": 270,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Dictionary of Basic Tesuji - Vol. IV",
+   "topics": [
+    "tesuji",
+    "dictionary"
+   ],
+   "updated": "2026-12-22",
+   "year": 2007
+  },
+  {
+   "authors": [
+    "Shuko Fujisawa"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9781932001198",
+   "isbn10": "1932001190",
+   "isbn13": "9781932001198",
+   "language": "eng",
+   "offers": [],
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Dictionary of Basic Tesuji: Volume 1: Tesuji for Attacking",
+   "topics": [
+    "tesuji",
+    "dictionary"
+   ],
+   "updated": "2026-12-22",
+   "year": 2004
   },
   {
    "authors": [],
@@ -1499,6 +2055,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An elementary-level Go series published by Ishi Press in 1973, aimed at beginning players.",
+   "summary_basis": "subjects",
    "title": "Elementary go series",
    "updated": "2026-12-22",
    "year": 1973
@@ -1525,6 +2083,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A joseki study of enclosure patterns by Masaki Takemiya, in which players build territory along the edge.",
+   "summary_basis": "subjects",
    "title": "Enclosure josekis",
    "updated": "2026-12-22",
    "year": 1983
@@ -1569,6 +2129,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A joseki study by Rui Naiwei on essential corner patterns, with problems and handicap games.",
+   "summary_basis": "subjects",
    "title": "Essential joseki",
    "topics": [
     "joseki"
@@ -1622,6 +2184,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A joseki study by Kawamoto Noboru covering corner patterns in even-handicap games, published by the Nihon Ki-in.",
+   "summary_basis": "subjects",
    "title": "Even Game Joseki",
    "topics": [
     "joseki"
@@ -1651,6 +2215,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A book by Bruce Wilcox titled EZ-go, whose subject headings place it under the philosophy of Go.",
+   "summary_basis": "subjects",
    "title": "EZ-go",
    "updated": "2026-12-22",
    "year": 1996
@@ -1687,6 +2253,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Appears to be a Mastering the Basics book on fighting in the middle game, covering the \"secrets of kiai\" (fighting spirit), by Rob van Zeijst and Richard Bozulich (Kiseido).",
+   "summary_basis": "title",
    "title": "Fight Like a Pro: The Secrets of Kiai",
    "topics": [
     "middle game",
@@ -1746,15 +2314,94 @@
    "pages": 146,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A study of ko fighting by Jin Jiang, published by Yutopian Enterprises in 1995.",
+   "summary_basis": "subjects",
    "title": "Fighting Ko",
    "topics": [
     "ko"
    ],
    "updated": "2026-12-22",
    "year": 1995
+  },
+  {
+   "authors": [
+    "John Fairbairn"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-f49aafe89f45",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "price": 26.0,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/final-summit.html"
+    }
+   ],
+   "pages": 165,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "niggemann": "https://www.niggemann.com/en/slate_shell.html"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Final Summit",
+   "updated": "2026-12-22",
+   "year": 2009
+  },
+  {
+   "authors": [
+    "YiLun Yang",
+    "Yilun Yang"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-02929727d642",
+   "isbn10": "1976297249",
+   "isbn13": "9781976297243",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 32.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/fundamental-principles-of-go.html"
+    }
+   ],
+   "pages": 188,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Fundamental Principles of Go",
+   "topics": [
+    "fundamentals"
+   ],
+   "updated": "2026-12-22",
+   "year": 2004
   },
   {
    "authors": [
@@ -1780,6 +2427,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A compact encyclopedia of Go openings (fuseki), including handicap games, by Craig Hutchinson and the Nihon Ki-in.",
+   "summary_basis": "subjects",
    "title": "Fuseki small encyclopedia",
    "updated": "2026-12-22",
    "year": 2000
@@ -1809,9 +2458,15 @@
    "pages": 252,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of a fuseki (whole-board opening) study from the Nihon Ki-in, published by Yutopian Enterprises in 2000.",
+   "summary_basis": "subjects",
    "title": "Fuseki - Volume Two",
    "topics": [
     "fuseki"
@@ -1845,9 +2500,15 @@
    "pages": 260,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of Galactic Go, a middle-game book by Sangit Chatterjee and Huiren Yang, published by Yutopian in 2000.",
+   "summary_basis": "subjects",
    "title": "Galactic Go - Vol. 1",
    "topics": [
     "middle game"
@@ -1881,9 +2542,15 @@
    "pages": 204,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Galactic Go, a middle-game book by Sangit Chatterjee and Huiren Yang, published by Yutopian in 2002.",
+   "summary_basis": "subjects",
    "title": "Galactic Go - Vol. 2",
    "topics": [
     "middle game"
@@ -1942,6 +2609,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1963 book on the game of Go by Arthur Smith.",
+   "summary_basis": "subjects",
    "title": "Game of Go",
    "updated": "2026-12-22",
    "year": 1963
@@ -1978,6 +2647,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A guide to Go covering the rules of the game along with problems for players.",
+   "summary_basis": "subjects",
    "title": "Game Of Go",
    "updated": "2026-12-22",
    "year": 2002
@@ -2003,6 +2674,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A problem collection on attacking in Go, by Richard Bozulich (Kiseido, 2000).",
+   "summary_basis": "subjects",
    "title": "Get strong at attacking",
    "updated": "2026-12-22",
    "year": 2000
@@ -2029,6 +2702,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A series by Richard Bozulich covering joseki, tesuji, openings, and endgames, with problems to help players improve.",
+   "summary_basis": "subjects",
    "title": "Get strong at go series",
    "updated": "2026-12-22",
    "year": 1995
@@ -2064,6 +2739,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A Kiseido problem book by Richard Bozulich in the Get Strong at Go series, focused on handicap games.",
+   "summary_basis": "subjects",
    "title": "Get Strong at Handicap Go",
    "topics": [
     "handicap",
@@ -2102,6 +2779,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A problem book by Richard Bozulich on invasion tactics, part of the Get Strong at Go series from Kiseido.",
+   "summary_basis": "subjects",
    "title": "Get Strong at Invading",
    "topics": [
     "invasion",
@@ -2131,6 +2810,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a beginner-to-elementary book on joseki (corner patterns), part of the Get Strong series, by Richard Bozulich.",
+   "summary_basis": "title",
    "title": "Get Strong at Joseki 1 (Beginner and Elementary Go Books)",
    "updated": "2026-12-22",
    "year": 1995
@@ -2157,6 +2838,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a joseki study, the second volume of Richard Bozulich's Get Strong at Go series (Kiseido, 1996).",
+   "summary_basis": "title",
    "title": "Get Strong at Joseki 2 (Get Strong at Go Series)",
    "updated": "2026-12-22",
    "year": 1996
@@ -2183,6 +2866,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a joseki study, the third volume of the Get Strong at Go series by Richard Bozulich (Kiseido, 1996), aimed at beginner and elementary players.",
+   "summary_basis": "title",
    "title": "Get Strong at Joseki 3 (Get Strong at Go Series) (Beginner and Elementary Go Books)",
    "updated": "2026-12-22",
    "year": 1996
@@ -2240,6 +2925,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 1 of Get Strong at Joseki, a problem collection by Richard Bozulich on joseki (corner patterns), published by Kiseido in 1995.",
+   "summary_basis": "subjects",
    "title": "Get Strong at Joseki, Volume 1",
    "topics": [
     "joseki",
@@ -2289,6 +2976,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 2 of Get Strong at Joseki, a problem collection by Richard Bozulich on joseki (corner patterns) from the Get Strong at Go series.",
+   "summary_basis": "subjects",
    "title": "Get Strong at Joseki, Volume 2",
    "topics": [
     "joseki",
@@ -2338,6 +3027,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 3 of the Get Strong at Go series by Richard Bozulich and Kazunari Furuyama, a joseki problem collection.",
+   "summary_basis": "subjects",
    "title": "Get Strong at Joseki, Volume 3",
    "topics": [
     "joseki",
@@ -2384,6 +3075,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A Kiseido problem book by Richard Bozulich in the Get Strong at Go series, focused on life-and-death (tsumego).",
+   "summary_basis": "subjects",
    "title": "Get Strong at Life and Death",
    "topics": [
     "life and death",
@@ -2422,6 +3115,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A tesuji (tactics) problem book by Richard Bozulich, part of the Get Strong at Go series from Kiseido.",
+   "summary_basis": "subjects",
    "title": "Get Strong at Tesuji",
    "topics": [
     "tesuji",
@@ -2468,6 +3163,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A Kiseido book by Richard Bozulich in the Get Strong at Go series, offering endgame (yose) problems for players.",
+   "summary_basis": "subjects",
    "title": "Get Strong at the Endgame",
    "topics": [
     "endgame",
@@ -2516,6 +3213,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A fuseki (opening) problem book by Richard Bozulich, part of the Get Strong at Go series from Kiseido.",
+   "summary_basis": "subjects",
    "title": "Get Strong at the Opening",
    "topics": [
     "fuseki",
@@ -2545,6 +3244,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Go",
    "updated": "2026-12-22",
    "year": 2004
@@ -2572,6 +3272,8 @@
     "openlibrary"
    ],
    "subtitle": "More Than a Game",
+   "summary": "A 2003 book on Go by Peter Shotwell, titled 'Go: More Than a Game.'",
+   "summary_basis": "subjects",
    "title": "Go",
    "updated": "2026-12-22",
    "year": 2003
@@ -2598,6 +3300,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1973 book on the game of Go by D. Brine Pritchard.",
+   "summary_basis": "subjects",
    "title": "Go",
    "updated": "2026-12-22",
    "year": 1973
@@ -2624,6 +3328,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Go",
    "updated": "2026-12-22",
    "year": 1997
@@ -2668,6 +3373,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A beginner's complete introduction to Go, including its rules. It is a revised edition of Cho Chikun's The Magic of Go.",
+   "summary_basis": "description",
    "title": "Go: A Complete Introduction to the Game",
    "topics": [
     "beginner",
@@ -2697,6 +3404,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1973 guide to the game of Go by D. Brine Pritchard.",
+   "summary_basis": "subjects",
    "title": "Go; a guide to the game",
    "updated": "2026-12-22",
    "year": 1973
@@ -2733,6 +3442,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1960 book by Edward Lasker covering Go and Go-Moku, the five-in-a-row variant.",
+   "summary_basis": "subjects",
    "title": "Go and Go-Moku",
    "updated": "2026-12-22",
    "year": 1960
@@ -2757,6 +3468,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Edward Lasker's 1960 Dover book on Go and go-moku, two Oriental board games, covering the game of Go.",
+   "summary_basis": "subjects",
    "title": "Go and go-moku, the oriental board games",
    "updated": "2026-12-22",
    "year": 1960
@@ -2781,9 +3494,64 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1934 book by Edward Lasker on Go and its American relative gomoku, published by A. A. Knopf.",
+   "summary_basis": "subjects",
    "title": "Go and go-moku, the oriental board games and their American versions",
    "updated": "2026-12-22",
    "year": 1934
+  },
+  {
+   "authors": [
+    "Yasutoshi Yasuda"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-67a463046c26",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 14.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/go-as-communication.html"
+    }
+   ],
+   "pages": 70,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Go As Communication",
+   "updated": "2026-12-22",
+   "year": 2002
+  },
+  {
+   "authors": [
+    "Yasutoshi Yasuda"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9781932001037",
+   "isbn10": "1932001034",
+   "isbn13": "9781932001037",
+   "language": "eng",
+   "offers": [],
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Go as Communication: The Educational and Therapeutic Value of the Game of Go",
+   "updated": "2026-12-22",
+   "year": 2002
   },
   {
    "authors": [
@@ -2808,6 +3576,8 @@
     "openlibrary"
    ],
    "subtitle": "concepts and strategies for new players",
+   "summary": "Appears to be a 2005 beginner's introduction to Go concepts and strategies by Peter Shotwell.",
+   "summary_basis": "title",
    "title": "Go basics",
    "updated": "2026-12-22",
    "year": 2005
@@ -2849,6 +3619,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A 1972 beginner's introduction to Go by Iwamoto Kaoru, part of the Ishi Press Go Series.",
+   "summary_basis": "subjects",
    "title": "Go for beginners",
    "topics": [
     "beginner"
@@ -2894,6 +3666,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A beginner's introduction to Go aimed at children, published by Milton Bradley and Yutopian Enterprises in 2001.",
+   "summary_basis": "subjects",
    "title": "Go for kids",
    "topics": [
     "beginner"
@@ -2905,6 +3679,7 @@
    "authors": [
     "Shigemi Kishikawa"
    ],
+   "description": "Go Fundamentals is an accessible book explaining the fundamental principles of go, the oldest game in the world. From the basic rules of play, the author leads the reader in easy stages to the more advanced subtleties of go. Over one hundred diagrams, with twenty problems and answers, make this a complete introduction to one of the most fascinating and rewarding games in the world.",
    "first_seen": "2026-12-22",
    "id": "isbn-9784805310700",
    "isbn10": "4805310707",
@@ -2923,6 +3698,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An accessible introduction to Go's fundamental principles, from basic rules to advanced subtleties, with over one hundred diagrams and twenty problems with answers, by Shigemi Kishikawa.",
+   "summary_basis": "description",
    "title": "Go Fundamentals",
    "updated": "2026-12-22",
    "year": 2009
@@ -2947,6 +3724,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a beginner's introduction to Go by Haruko Kambayashi, published by Japan Publications Trading Co. in 1964.",
+   "summary_basis": "title",
    "title": "Go game for beginners",
    "updated": "2026-12-22",
    "year": 1964
@@ -2973,6 +3752,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a general book about Go by Peter Shotwell, titled Go! More Than a Game, published by Tuttle in 2011.",
+   "summary_basis": "title",
    "title": "Go! More Than a Game",
    "updated": "2026-12-22",
    "year": 2011
@@ -2981,6 +3762,7 @@
    "authors": [
     "Marc L. Moskowitz"
    ],
+   "description": "Go (Weiqi in Chinese) is one of the most popular games in East Asia, with a steadily increasing fan base around the world. Like chess, Go is a logic game but it is much older, with written records mentioning the game that date back to the 4th century BC. As Chinese politics have changed over the last two millennia, so too has the imagery of the game. Today, it marks the reemergence of cultured gentlemen as an idealized model of manhood. Moskowitz uses this game to come to a better understanding of Chinese masculinity, nationalism, and class, as the PRC reconfigures its history and traditions to meet the future.",
    "first_seen": "2026-12-22",
    "id": "isbn-9780520276321",
    "isbn10": "0520276310",
@@ -2999,9 +3781,69 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 2013 social study using Go to examine Chinese masculinity, nationalism, and class, showing how the game's imagery has shifted with changing Chinese politics.",
+   "summary_basis": "description",
    "title": "Go Nation",
    "updated": "2026-12-22",
    "year": 2013
+  },
+  {
+   "authors": [
+    "Ishigure Ichiro"
+   ],
+   "edition": "2nd",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-b58edbfafd4a",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued; first edition 1988; author not shown on listing. Replaces earlier record that wrongly named an author.",
+     "price": 18.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/go-proverbs.html"
+    }
+   ],
+   "pages": 64,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Go Proverbs",
+   "topics": [
+    "proverbs"
+   ],
+   "updated": "2026-12-22",
+   "year": 2001
+  },
+  {
+   "authors": [
+    "David Mitchell"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9780970619310",
+   "isbn10": "0970619316",
+   "isbn13": "9780970619310",
+   "language": "eng",
+   "notes": "ISBN from AbeBooks listing; author per AbeBooks/gobooks.info (differs from Niggemann listing, which shows no author)",
+   "offers": [],
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Go Proverbs",
+   "topics": [
+    "proverbs"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -3023,6 +3865,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be an illustrated book of Go proverbs by Kensaku Segoe, published by the Japanese Go Association in 1960.",
+   "summary_basis": "title",
    "title": "Go proverbs illustrated",
    "updated": "2026-12-22",
    "year": 1960
@@ -3048,6 +3892,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a 1996 publication about a traditional Japanese Go set.",
+   "summary_basis": "title",
    "title": "Go Set, Japanese",
    "updated": "2026-12-22",
    "year": 1996
@@ -3080,6 +3926,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a general introduction to Go, published by the Nihon Ki-in in 1973 under the title 'Go: the World's Most Fascinating Game'.",
+   "summary_basis": "title",
    "title": "Go; the world's most fascinating game",
    "updated": "2026-12-22",
    "year": 1973
@@ -3114,6 +3962,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An early English-language book on Go, also called wei chi, written and published by Horace F. Cheshire in 1911.",
+   "summary_basis": "subjects",
    "title": "Goh or wei chi",
    "updated": "2026-12-22",
    "year": 1911
@@ -3140,6 +3990,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Golden Opportunities",
    "updated": "2026-12-22",
    "year": 1996
@@ -3170,9 +4021,14 @@
    "pages": 308,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Golden Opportunities",
    "updated": "2026-12-22",
    "year": 1996
@@ -3209,6 +4065,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A graded collection of Go problems for beginners by Kano Yoshinori, published by Nihon Ki-in in 1985.",
+   "summary_basis": "subjects",
    "title": "Graded go problems for beginners",
    "updated": "2026-12-22",
    "year": 1985
@@ -3234,6 +4092,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of graded Go problems for beginners by Yoshinori Kanō.",
+   "summary_basis": "subjects",
    "title": "Graded go problems for beginners",
    "updated": "2026-12-22",
    "year": 1985
@@ -3286,6 +4146,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A beginner's collection of tsumego (life-and-death) problems by Kano Yoshinori. It is volume one of the Graded Go Problems for Beginners series.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Beginners, Vol. 1",
    "topics": [
     "beginner",
@@ -3332,6 +4194,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 2 of Graded Go Problems for Beginners, a set of tsumego (life-and-death) problems by Kano Yoshinori for novice players, published by Kiseido.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Beginners, Vol. 2",
    "topics": [
     "beginner",
@@ -3378,6 +4242,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 3 of Graded Go Problems for Beginners by Kano Yoshinori, a collection of life-and-death (tsumego) problems for novice players.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Beginners, Vol. 3",
    "topics": [
     "beginner",
@@ -3424,6 +4290,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 4 of Kiseido's Graded Go Problems for Beginners by Kano Yoshinori, a collection of life-and-death (tsumego) problems for beginners.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Beginners, Vol. 4",
    "topics": [
     "beginner",
@@ -3462,6 +4330,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A collection of 300 tesuji problems graded from 4-dan to 7-dan. It is volume five of the Graded Go Problems for Dan Players series.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Dan Players, Volume Five: 300 Tesuji Problems 4-dan to 7-dan",
    "topics": [
     "tesuji",
@@ -3500,6 +4370,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 4 of Graded Go Problems for Dan Players by Richard Bozulich, containing 300 life-and-death (tsumego) problems from 4-dan to 7-dan.",
+   "summary_basis": "title",
    "title": "Graded Go Problems for Dan Players, Volume Four: 300 Life-and-Death Problems 4-dan to 7-dan",
    "topics": [
     "tsumego",
@@ -3538,6 +4410,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A collection of 300 tsumego (life-and-death) problems graded from 5-kyu to 3-dan. It is the first volume of the Graded Go Problems for Dan Players series.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Dan Players, Volume One: 300 Life-and-Death Problems 5-kyu to 3-dan",
    "topics": [
     "tsumego",
@@ -3576,6 +4450,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A collection of 256 opening and middle-game problems, graded from 1-dan to 7-dan. It is volume seven of the Graded Go Problems for Dan Players series.",
+   "summary_basis": "subjects",
    "title": "Graded Go Problems for Dan Players, Volume Seven: 256 Opening and Middle Game Problems 1-dan to 7-dan",
    "topics": [
     "problems",
@@ -3615,6 +4491,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 6 of Graded Go Problems for Dan Players by Richard Bozulich, a collection of 300 joseki problems from 3-dan to 7-dan.",
+   "summary_basis": "title",
    "title": "Graded Go Problems for Dan Players, Volume Six: 300 Joseki Problems 3-dan to 7-dan",
    "topics": [
     "joseki",
@@ -3653,6 +4531,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 3 of Graded Go Problems for Dan Players by Richard Bozulich, a collection of 300 joseki problems from 1-dan to 3-dan.",
+   "summary_basis": "title",
    "title": "Graded Go Problems for Dan Players, Volume Three: 300 Joseki Problems 1-dan to 3-dan",
    "topics": [
     "joseki",
@@ -3691,6 +4571,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 2 of Graded Go Problems for Dan Players, a collection of 300 tesuji (tactics) problems from 5-kyu to 3-dan, by Richard Bozulich.",
+   "summary_basis": "title",
    "title": "Graded Go Problems for Dan Players, Volume Two: 300 Tesuji Problems 5-kyu to 3-dan",
    "topics": [
     "tesuji",
@@ -3721,6 +4603,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of classical Korean poems about baduk (Go), by Chong-min Kwak and Sang-dŏk Kim (2010).",
+   "summary_basis": "subjects",
    "title": "Han'guk kojŏn paduk si",
    "updated": "2026-12-22",
    "year": 2010
@@ -3750,9 +4634,15 @@
    "pages": 236,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A reference handbook on Go from the Nihon Ki-in, published by Yutopian Enterprises in 2000.",
+   "summary_basis": "subjects",
    "title": "Handbook of Go",
    "topics": [
     "handbook"
@@ -3785,10 +4675,16 @@
    ],
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Nihon Ki-In Handbook",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a handbook analyzing handicap game patterns from nine-stone through three-stone handicaps, published by the Nihon Ki-in.",
+   "summary_basis": "title",
    "title": "Handbook of Handicap Go: Analysis of Nine Through Three Stone Handicap Game Patterns",
    "topics": [
     "handicap"
@@ -3821,9 +4717,15 @@
    "pages": 232,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A handbook of joseki (corner patterns) by Kawamoto Noboru, published by Yutopian Enterprises in 2001.",
+   "summary_basis": "subjects",
    "title": "Handbook of Joseki",
    "topics": [
     "joseki"
@@ -3851,6 +4753,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A book on handicap Go by Yoshiaki Nagahara, published by Ishi Press in 1982.",
+   "summary_basis": "subjects",
    "title": "Handicap go",
    "updated": "2026-12-22",
    "year": 1982
@@ -3887,6 +4791,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A study of handicap Go strategy and the sanrensei opening by Rob van Zeijst and Richard Bozulich, part of The Road Map to Shodan series.",
+   "summary_basis": "subjects",
    "title": "Handicap-Go Strategy and the Sanrensei Opening",
    "topics": [
     "handicap",
@@ -3913,9 +4819,48 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a beginner's guide to playing Go by Takagawa Shūkaku, published in 1956.",
+   "summary_basis": "title",
    "title": "How to play go",
    "updated": "2026-12-22",
    "year": 1956
+  },
+  {
+   "authors": [
+    "Yuan Zhou"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-0b46f79125a8",
+   "isbn10": "1932001018",
+   "isbn13": "9781932001013",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "price": 20.0,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/how-to-play-handicap-go.html"
+    }
+   ],
+   "pages": 183,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "How to Play Handicap Go",
+   "topics": [
+    "handicap"
+   ],
+   "updated": "2026-12-22",
+   "year": 2002
   },
   {
    "authors": [
@@ -3938,6 +4883,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of Go problems by Inoue Dosetsu Inseki, whose title means roughly \"A Treatise on Go Development.\"",
+   "summary_basis": "subjects",
    "title": "Igo Hatsuyo-ron",
    "updated": "2026-12-22",
    "year": 1996
@@ -3968,10 +4915,16 @@
    "pages": 196,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Igo Hatsuyo-ron",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of Igo Hatsuyo-ron, a classic Go treatise by Inoue Dosetsu Inseki, published in English by Yutopian in 1996.",
+   "summary_basis": "subjects",
    "title": "Igo Hatsuyo-ron 1",
    "topics": [
     "history",
@@ -4003,6 +4956,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A book on openings that also includes problems, by Ikuro Ishigure.",
+   "summary_basis": "subjects",
    "title": "In the beginning",
    "updated": "2026-12-22",
    "year": 1973
@@ -4028,10 +4983,16 @@
    ],
    "publisher": "Ishi Press",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Elementary Go Series",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "An early Elementary Go Series volume on the opening (fuseki), published by Ishi Press in 1973.",
+   "summary_basis": "subjects",
    "title": "In the Beginning: The Opening in the Game of Go (Elementary Go Series)",
    "topics": [
     "fuseki",
@@ -4066,9 +5027,15 @@
    "pages": 224,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of Ingenious Life & Death Puzzles by YiLun Yang, a collection of tsumego (life-and-death) problems from Yutopian, 1996.",
+   "summary_basis": "subjects",
    "title": "Ingenious Life & Death Puzzles 1",
    "topics": [
     "tsumego",
@@ -4103,9 +5070,15 @@
    "pages": 214,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Ingenious Life & Death Puzzles by YiLun Yang, a collection of tsumego (life-and-death) problems from Yutopian, 1997.",
+   "summary_basis": "subjects",
    "title": "Ingenious Life & Death Puzzles 2",
    "topics": [
     "tsumego",
@@ -4137,6 +5110,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An intermediate-level collection of games and middle-game study by Wang Runan.",
+   "summary_basis": "subjects",
    "title": "Intermediate level power builder",
    "updated": "2026-12-22",
    "year": 1997
@@ -4165,15 +5140,56 @@
    ],
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be the second volume of Wang Runan's intermediate-level Power Builder series on middle-game play.",
+   "summary_basis": "title",
    "title": "Intermediate Level Power Builder, Vol. 2",
    "topics": [
     "middle game"
    ],
    "updated": "2026-12-22",
    "year": 2003
+  },
+  {
+   "authors": [
+    "Iwamoto Kaoru"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-806988e95b21",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 21.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/invasions.html"
+    }
+   ],
+   "pages": 119,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Invasions",
+   "topics": [
+    "invasion"
+   ],
+   "updated": "2026-12-22",
+   "year": 2014
   },
   {
    "authors": [
@@ -4195,6 +5211,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of games by the master Honinbō Shūsaku, published by Kiseido in 1982.",
+   "summary_basis": "subjects",
    "title": "Invincible",
    "updated": "2026-12-22",
    "year": 1982
@@ -4231,6 +5249,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An introductory book on Go and board games by John Fairbairn (Dover, 1977).",
+   "summary_basis": "subjects",
    "title": "Invitation to Go",
    "updated": "2026-12-22",
    "year": 1977
@@ -4265,6 +5285,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1939 work by Fukumensi Mihori on the Japanese game of Go, covering its history and customs, published by the Board of Tourist Industry, Japanese Government Railway.",
+   "summary_basis": "subjects",
    "title": "Japanese game of \"Go\"",
    "updated": "2026-12-22",
    "year": 1939
@@ -4301,6 +5323,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a joseki study, as \"jungsuk\" is the Korean term for joseki, by Bong Soo Seo (Hankuk Kiwon, 2000).",
+   "summary_basis": "title",
    "title": "Jungsuk in our time",
    "updated": "2026-12-22",
    "year": 2000
@@ -4337,6 +5361,8 @@
     "agent:L202e657c6b",
     "openlibrary"
    ],
+   "summary": "A handicap Go book by Toshirō Kageyama, published by Kiseido in 1975.",
+   "summary_basis": "subjects",
    "title": "Kage's Secret Chronicles of Handicap Go",
    "topics": [
     "handicap"
@@ -4348,6 +5374,7 @@
    "authors": [
     "John Fairbairn"
    ],
+   "description": "Describes the ten-game match between Go Seigen and Kitani Minoru from September 1939 to June 1941.",
    "first_seen": "2026-12-22",
    "id": "isbn-9781932001471",
    "isbn10": "1932001476",
@@ -4376,6 +5403,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of games from the ten-game match between Go Seigen and Kitani Minoru held from 1939 to 1941, by John Fairbairn.",
+   "summary_basis": "description",
    "title": "Kamakura",
    "updated": "2026-12-22",
    "year": 2009
@@ -4400,9 +5429,72 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A middle-game book by Masao Katō on attacking and killing groups, published by Ishi Press in 1978.",
+   "summary_basis": "subjects",
    "title": "Kato's attack and kill",
    "updated": "2026-12-22",
    "year": 1978
+  },
+  {
+   "authors": [
+    "Kaoru Iwamoto"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9780970953032",
+   "isbn10": "0970953038",
+   "isbn13": "9780970953032",
+   "language": "eng",
+   "offers": [],
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Keshi and Uchikomi: Reduction and Invasion in Go",
+   "topics": [
+    "invasion",
+    "reduction"
+   ],
+   "updated": "2026-12-22",
+   "year": 2002
+  },
+  {
+   "authors": [
+    "Richard Hunter"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-bd981bfb17e5",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 20.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/key-concepts-in-life-and-death.html"
+    }
+   ],
+   "pages": 133,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Key Concepts in Life and Death",
+   "topics": [
+    "life and death"
+   ],
+   "updated": "2026-12-22",
+   "year": 2007
   },
   {
    "authors": [
@@ -4426,6 +5518,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1994 collection of Go games by Sakata Eio, published by Yutopian Enterprises.",
+   "summary_basis": "subjects",
    "title": "Killer of go",
    "updated": "2026-12-22",
    "year": 1994
@@ -4462,6 +5556,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "\"The Go Player\" (La Joueuse de go), a historical novel set in China by Shan Sa (Random House, 2002).",
+   "summary_basis": "subjects",
    "title": "La Joueuse de go",
    "updated": "2026-12-22",
    "year": 2002
@@ -4512,6 +5608,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a middle-game study of Go by Abe Yoshiteru, published in French; its title translates as \"The Most Beloved.\"",
+   "summary_basis": "title",
    "title": "La mieux aimée",
    "topics": [
     "middle game"
@@ -4556,6 +5654,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a beginner's guide to Go by Janice Kim, titled Learn to Play Go, published by Ishi Press in 1995.",
+   "summary_basis": "title",
    "title": "Learn to Play Go",
    "topics": [
     "beginner"
@@ -4588,9 +5688,15 @@
    "pages": 222,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of Cho Hun-hyeon's lectures on Go techniques, focused on tesuji (tactical techniques), published by Yutopian in 1998.",
+   "summary_basis": "subjects",
    "title": "Lectures on Go Techniques 1",
    "topics": [
     "tesuji"
@@ -4623,9 +5729,15 @@
    "pages": 218,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Cho Hun-hyeon's lectures on Go techniques, covering tesuji (tactics) and middle-game play, published by Yutopian in 2009.",
+   "summary_basis": "subjects",
    "title": "Lectures on Go Techniques, Vol. 2",
    "topics": [
     "tesuji",
@@ -4659,9 +5771,15 @@
    "pages": 219,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be volume 3 of Cho Hun-hyeon's Lectures on Go Techniques (Yutopian, 2013), covering tesuji and middle-game play.",
+   "summary_basis": "title",
    "title": "Lectures on Go Techniques - Vol. 3",
    "topics": [
     "tesuji",
@@ -4695,9 +5813,15 @@
    "pages": 230,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of Lee Chang-ho's Novel Plays and Shapes, a middle game study of original plays and shapes, published by Yutopian in 2000.",
+   "summary_basis": "subjects",
    "title": "Lee Changho's Novel Plays and Shapes - Vol. I",
    "topics": [
     "middle game"
@@ -4726,6 +5850,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a book by Lee Changho (Yi Chang-ho) presenting novel plays and shapes in Go.",
+   "summary_basis": "title",
    "title": "Lee Changho's (Yi Chang-ho) novel plays and shapes",
    "updated": "2026-12-22",
    "year": 2000
@@ -4766,6 +5892,8 @@
     "openlibrary",
     "agent:L202e657c6b"
    ],
+   "summary": "Appears to be a beginner's guide covering the fundamentals of Go, by Kageyama Toshiro, published by Kiseido in 1996.",
+   "summary_basis": "title",
    "title": "Lessons in the fundamentals of go",
    "topics": [
     "beginner"
@@ -4803,6 +5931,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A Kiseido beginner's book by Kano Yoshinori introducing the fundamentals of Go.",
+   "summary_basis": "subjects",
    "title": "Lessons in the Fundamentals of Go",
    "topics": [
     "beginner",
@@ -4824,15 +5954,57 @@
    "pages": 268,
    "publisher": "Ishi Press",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "An introduction to the fundamentals of Go by Kageyama, covering the basic principles of the game.",
+   "summary_basis": "subjects",
    "title": "Lessons in the Fundamentals of Go",
    "topics": [
     "fundamentals"
    ],
    "updated": "2026-12-22",
    "year": 1978
+  },
+  {
+   "authors": [
+    "Yasutoshi Yasuda"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-8bbd20499809",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 5.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/let-s-play-go.html"
+    }
+   ],
+   "pages": 74,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Let's Play Go",
+   "topics": [
+    "beginner"
+   ],
+   "updated": "2026-12-22",
+   "year": 2004
   },
   {
    "authors": [
@@ -4857,6 +6029,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A book of life-and-death (tsumego) problems by James Davies.",
+   "summary_basis": "subjects",
    "title": "Life and death",
    "updated": "2026-12-22",
    "year": 1975
@@ -4881,6 +6055,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a collection of life-and-death (tsumego) problems for 10–11 kyu players, by Mateusz Surma (2022).",
+   "summary_basis": "title",
    "title": "Life and Death Go Problems for 10-11 Kyu. You Won't Get Dumber While Thinking",
    "updated": "2026-12-22",
    "year": 2022
@@ -4905,6 +6081,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a collection of life-and-death (tsumego) problems for 12–14 kyu players, by Mateusz Surma (2022).",
+   "summary_basis": "title",
    "title": "Life and Death Go Problems for 12-14 Kyu. You Won't Get Dumber While Thinking",
    "updated": "2026-12-22",
    "year": 2022
@@ -4929,9 +6107,73 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a collection of life-and-death (tsumego) problems for 18–20 kyu players, by Mateusz Surma (2022).",
+   "summary_basis": "title",
    "title": "Life and Death Go Problems for 18-20 Kyu. You Won't Get Dumber While Thinking",
    "updated": "2026-12-22",
    "year": 2022
+  },
+  {
+   "authors": [
+    "Liping Huang",
+    "Jialiang Xu"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "stitched",
+   "id": "k-db8307b58c24",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "out of stock",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "stitched",
+     "price": 6.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/liping-huang-s-problem-series-vol-1.html"
+    }
+   ],
+   "pages": 42,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Liping Huang's Problem Series, Vol. 1",
+   "topics": [
+    "tsumego"
+   ],
+   "updated": "2026-12-22",
+   "year": 2003
+  },
+  {
+   "authors": [
+    "Liping Huang",
+    "Nancy Xu"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9781932001136",
+   "isbn10": "1932001131",
+   "isbn13": "9781932001136",
+   "language": "eng",
+   "offers": [],
+   "pages": 40,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Liping Huang's Problem Series, Volume 1: Elementary, Intermediate, and Advanced Level Problems for Go Players",
+   "topics": [
+    "tsumego"
+   ],
+   "updated": "2026-12-22",
+   "year": 2003
   },
   {
    "authors": [
@@ -4959,15 +6201,52 @@
    "pages": 328,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A Nihon Ki-in middle-game book on placement strategy, published by Yutopian Enterprises in 2009.",
+   "summary_basis": "subjects",
    "title": "Magic of Placements",
    "topics": [
     "middle game"
    ],
    "updated": "2026-12-22",
    "year": 2009
+  },
+  {
+   "authors": [
+    "Nakayama Noriyuki"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-d0091eb1526b",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 15.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/magic-on-the-first-line.html"
+    }
+   ],
+   "pages": 119,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Magic on the First Line",
+   "updated": "2026-12-22",
+   "year": 2010
   },
   {
    "authors": [
@@ -5013,6 +6292,8 @@
     "openlibrary",
     "agent:L202e657c6b"
    ],
+   "summary": "A Mastering the Basics volume on shape in the middle game, by Rob van Zeijst and Richard Bozulich (Kiseido, 2002).",
+   "summary_basis": "subjects",
    "title": "Making good shape",
    "topics": [
     "shape",
@@ -5069,12 +6350,83 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a beginner's introduction to Go by Xu Xiang and Jin Jiang Zheng, promising mastery of the basics in ten days.",
+   "summary_basis": "title",
    "title": "Master go in ten days",
    "topics": [
     "beginner"
    ],
    "updated": "2026-12-22",
    "year": 1996
+  },
+  {
+   "authors": [
+    "Thomas Wolf"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-9b8e68c52a93",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 10.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/mastering-ladders-1.html"
+    }
+   ],
+   "pages": 106,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Mastering Ladders 1",
+   "topics": [
+    "tesuji"
+   ],
+   "updated": "2026-12-22",
+   "year": 2008
+  },
+  {
+   "authors": [
+    "Robert Mc Guigan"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-9f437b82ca8b",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 13.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/masterpieces-of-handicap-go-vol-2.html"
+    }
+   ],
+   "pages": 190,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Masterpieces of Handicap Go - Vol. 2",
+   "topics": [
+    "handicap"
+   ],
+   "updated": "2026-12-22",
+   "year": 2001
   },
   {
    "authors": [
@@ -5099,6 +6451,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A mathematical study of Go that applies mathematical models and game theory, with a focus on endgame (yose) play, by Elwyn Berlekamp and David Wolfe.",
+   "summary_basis": "subjects",
    "title": "Mathematical go",
    "updated": "2026-12-22",
    "year": 1994
@@ -5123,6 +6477,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A mathematical treatment of Go that uses mathematical models to analyze the game.",
+   "summary_basis": "subjects",
    "title": "Mathematical go",
    "updated": "2026-12-22",
    "year": 1997
@@ -5150,6 +6506,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a 1970 study of modern joseki and fuseki, corner and whole-board opening patterns, by Sakata Eio.",
+   "summary_basis": "title",
    "title": "Modern Joseki and Fuseki",
    "updated": "2026-12-22",
    "year": 1970
@@ -5178,9 +6536,15 @@
    "pages": 175,
    "publisher": "Ishi Press",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of a study of modern joseki (corner patterns) and fuseki (openings) by Sakata Eio, published by Ishi Press in 2007.",
+   "summary_basis": "subjects",
    "title": "Modern Joseki and Fuseki, Vol. 1",
    "topics": [
     "joseki",
@@ -5188,6 +6552,37 @@
    ],
    "updated": "2026-12-22",
    "year": 2007
+  },
+  {
+   "authors": [
+    "Richard Hunter"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-4469c15f6d55",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 20.0,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/monkey-jump-workshop.html"
+    }
+   ],
+   "pages": 150,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Monkey Jump Workshop",
+   "updated": "2026-12-22",
+   "year": 2002
   },
   {
    "authors": [
@@ -5215,15 +6610,54 @@
    "pages": 140,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "An illustrated book of Go proverbs, published by Yutopian Enterprises in 2006.",
+   "summary_basis": "subjects",
    "title": "New Go Proverbs Illustrated",
    "topics": [
     "proverbs"
    ],
    "updated": "2026-12-22",
    "year": 2006
+  },
+  {
+   "authors": [
+    "Alexander Dinerchtein",
+    "An Younggil"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-4b451c1258b0",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 12.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/new-moves.html"
+    }
+   ],
+   "pages": 161,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "New Moves",
+   "updated": "2026-12-22",
+   "year": 2010
   },
   {
    "authors": [
@@ -5247,6 +6681,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1995 book on Go by Nie Weiping, published by Yutopian Enterprises.",
+   "summary_basis": "subjects",
    "title": "Nie Weiping on go",
    "updated": "2026-12-22",
    "year": 1995
@@ -5277,9 +6713,15 @@
    "pages": 197,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A middle-game book by Nie Weiping, published by Yutopian Enterprises in 1995.",
+   "summary_basis": "subjects",
    "title": "Nie Weiping on Go",
    "topics": [
     "middle game"
@@ -5305,9 +6747,45 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Nihon-no go  =",
    "updated": "2026-12-22",
    "year": 1970
+  },
+  {
+   "authors": [
+    "John Fairbairn"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-78bf4a1a0884",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 18.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/old-fuseki-vs-new-fuseki.html"
+    }
+   ],
+   "pages": 133,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Old Fuseki vs New Fuseki",
+   "topics": [
+    "fuseki"
+   ],
+   "updated": "2026-12-22",
+   "year": 2011
   },
   {
    "authors": [
@@ -5339,6 +6817,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A problem collection by Richard Bozulich for kyu players, covering opening and middle game (fuseki and chūban) positions, published by Kiseido.",
+   "summary_basis": "subjects",
    "title": "Opening and Middle Game Go Problems for Kyu Players",
    "topics": [
     "problems",
@@ -5377,10 +6857,45 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A Kiseido book by Kano Yoshinori on opening theory (fuseki), focusing on shape, presented as an accessible introduction.",
+   "summary_basis": "subjects",
    "title": "Opening Theory Made Easy",
    "topics": [
     "fuseki",
     "shape"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Michael Redmond"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-ac4f09017879",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 27.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/patterns-of-the-sanrensei.html"
+    }
+   ],
+   "pages": 212,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Patterns of the Sanrensei",
+   "topics": [
+    "fuseki"
    ],
    "updated": "2026-12-22"
   },
@@ -5409,6 +6924,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a French-language small treatise by Georges Perec and collaborators, inviting readers to discover the subtle art of go.",
+   "summary_basis": "title",
    "title": "Petit traité invitant à la découverte de l'art subtil du go",
    "updated": "2026-12-22",
    "year": 1986
@@ -5435,6 +6952,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of game analyses and problems by Chi-hun Cho, focusing on positional judgment and fast game reading.",
+   "summary_basis": "subjects",
    "title": "Positional judgment, high-speed game analysis",
    "updated": "2026-12-22",
    "year": 1990
@@ -5464,9 +6983,15 @@
    "pages": 150,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A middle-game book by RuNan Wang, volume one of the Power Builder series, published by Yutopian Enterprises in 1997.",
+   "summary_basis": "subjects",
    "title": "Power Builder, Vol. 1",
    "topics": [
     "middle game"
@@ -5499,9 +7024,15 @@
    "pages": 148,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A middle-game study by RuNan Wang, volume 2 of Power Builder, published by Yutopian Enterprises in 1997.",
+   "summary_basis": "subjects",
    "title": "Power Builder, Vol. 2",
    "topics": [
     "middle game"
@@ -5557,6 +7088,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A collection of games between professional players in handicap games, published by the Nihon Ki-in.",
+   "summary_basis": "subjects",
    "title": "Pro-pro handicap go",
    "topics": [
     "handicap"
@@ -5588,10 +7121,16 @@
    ],
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Nihon Ki-In Handbook",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be Volume 1 of the Nihon Ki-in Handbook series, a book of Go proverbs by Max Golem.",
+   "summary_basis": "title",
    "title": "Proverbs (The Handbook Series) (Nihon Ki-In Handbook, Vol. 1)",
    "topics": [
     "proverbs"
@@ -5622,9 +7161,47 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a joseki study by Mingjiu Jiang and Adam Miller, titled Punishing and Correcting Joseki Mistakes, self-published in 2017.",
+   "summary_basis": "title",
    "title": "Punishing and Correcting Joseki Mistakes",
    "updated": "2026-12-22",
    "year": 2017
+  },
+  {
+   "authors": [
+    "Mingjiu Jiang 7 dan and Adam Miller",
+    "Mingjiu Jiang",
+    "Adam Miller"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9781932001143",
+   "isbn10": "193200114X",
+   "isbn13": "9781932001143",
+   "language": "eng",
+   "offers": [],
+   "pages": 121,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "abebooks": "https://www.abebooks.co.uk/book-search/publisher/slate-shell/",
+    "openlibrary": "https://openlibrary.org/works/OL20835365W"
+   },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
+   "sources": [
+    "openlibrary",
+    "agent:Le04a94d05a"
+   ],
+   "summary": "Appears to be a joseki study on punishing and correcting common mistakes in corner sequences, by 7-dan Mingjiu Jiang and Adam Miller (Slate & Shell, 2003).",
+   "summary_basis": "title",
+   "title": "Punishing and Correcting Joseki Mistakes",
+   "topics": [
+    "joseki"
+   ],
+   "updated": "2026-12-22",
+   "year": 2003
   },
   {
    "authors": [
@@ -5649,9 +7226,15 @@
    ],
    "publisher": "Hinoki Press",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A middle-game book examining Takao Shinji's use of brute force in his games, published by Hinoki Press.",
+   "summary_basis": "subjects",
    "title": "Pure and Simple: Takao's Astute Use of Brute Force",
    "topics": [
     "middle game"
@@ -5680,9 +7263,75 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A middle-game study by Hideyuki Fujisawa on reducing an opponent's territorial frameworks.",
+   "summary_basis": "subjects",
    "title": "Reducing territorial frameworks",
    "updated": "2026-12-22",
    "year": 1986
+  },
+  {
+   "authors": [
+    "Iwamoto Kaoru"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-9e35eed66020",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 21.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/reductions.html"
+    }
+   ],
+   "pages": 91,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Reductions",
+   "updated": "2026-12-22",
+   "year": 2014
+  },
+  {
+   "authors": [
+    "William S. Cobb"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-adbe4bb59137",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/reflections-on-the-game-of-go.html"
+    }
+   ],
+   "pages": 116,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Reflections on the Game of Go",
+   "updated": "2026-12-22",
+   "year": 2005
   },
   {
    "authors": [
@@ -5725,12 +7374,87 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A life-and-death (tsumego) problem collection by Yang Yilun on rescuing and capturing stones.",
+   "summary_basis": "subjects",
    "title": "Rescue and capture",
    "topics": [
     "life and death"
    ],
    "updated": "2026-12-22",
    "year": 1997
+  },
+  {
+   "authors": [
+    "Yuan Zhou",
+    "William S. Cobb"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9781541186330",
+   "isbn10": "1541186338",
+   "isbn13": "9781541186330",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "price from search-result snippet, not verified on page",
+     "price": 14.75,
+     "seller": "Amazon",
+     "url": "https://www.amazon.com/Single-Digit-Kyu-Game-Commentaries/dp/1541186338"
+    }
+   ],
+   "pages": 278,
+   "publisher": "CreateSpace Independent Publishing Platform",
+   "refs": {
+    "amazon": "https://www.amazon.com/Single-Digit-Kyu-Game-Commentaries/dp/1541186338"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "summary": "Thorough commentaries on six games by single-digit kyu players, pointing out common mistakes and showing how to handle common situations.",
+   "summary_basis": "page",
+   "title": "Single Digit Kyu Game Commentaries",
+   "topics": [
+    "game records",
+    "kyu"
+   ],
+   "updated": "2026-12-22",
+   "year": 2016
+  },
+  {
+   "authors": [
+    "Yuan Zhou"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "isbn-9781932001648",
+   "isbn10": "1932001646",
+   "isbn13": "9781932001648",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [],
+   "pages": 269,
+   "publisher": "Slate & Shell",
+   "refs": {
+    "google_books": "https://books.google.com/books/about/Single_digit_Kyu_Games_Commentaries.html?id=lI5yMwEACAAJ"
+   },
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "summary": "Yuan Zhou's commentaries on six games played by single-digit kyu players, pointing out common kyu-level mistakes in tactics and strategy with explained good moves.",
+   "summary_basis": "page",
+   "title": "Single-digit Kyu Games Commentaries",
+   "topics": [
+    "game records",
+    "kyu"
+   ],
+   "updated": "2026-12-22",
+   "year": 2012
   },
   {
    "authors": [
@@ -5764,6 +7488,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a joseki study of star-point corner patterns by Kawamoto Noboru.",
+   "summary_basis": "title",
    "title": "Star Point Joseki",
    "updated": "2026-12-22",
    "year": 2001
@@ -5794,9 +7520,15 @@
    "pages": 155,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A middle-game book by Abe Yoshiteru, published by Yutopian Enterprises in 2004, aimed at helping players step up to a higher level.",
+   "summary_basis": "subjects",
    "title": "Step Up to a Higher Level",
    "topics": [
     "middle game"
@@ -5808,6 +7540,7 @@
    "authors": [
     "Shigemi Kishikawa"
    ],
+   "description": "For a game that is notoriously difficult to learn, this book is refreshingly straightforward and easy to understand. Almost every page is illustrated with clear diagrams that prepare the beginner for territorial battle every step of the way -- from acquiring the basic rules and objectives of the game through to mastering more specialized tactical manoeuvres. A simulated game is included at the end where oft-encountered problems are presented together with their solutions. The beginner will enjoy the clear advantage of a headstart to the game with this concise illustrated guide.",
    "first_seen": "2026-12-22",
    "id": "isbn-9781462904631",
    "isbn10": "1462904637",
@@ -5836,6 +7569,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1965 beginner's introduction to Go by Shigemi Kishikawa, with clear illustrated diagrams covering rules and tactics, ending with a simulated game and common problems with solutions.",
+   "summary_basis": "description",
    "title": "Steppingstones to Go",
    "updated": "2026-12-22",
    "year": 1965
@@ -5860,6 +7595,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a study of strategic concepts in Go by Yoshiaki Nagahara, published by Ishi Press in 1972.",
+   "summary_basis": "title",
    "title": "Strategic concepts of go",
    "updated": "2026-12-22",
    "year": 1972
@@ -5886,6 +7623,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a book on the strategic fundamentals of Go by Guo Tisheng.",
+   "summary_basis": "title",
    "title": "Strategic fundamentals in Go",
    "updated": "2026-12-22",
    "year": 1999
@@ -5912,6 +7651,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a book on tesuji, the tactical techniques of Go, by James Davies, published by Ishi Press in 1975.",
+   "summary_basis": "title",
    "title": "Tesuji",
    "updated": "2026-12-22",
    "year": 1975
@@ -5967,6 +7708,7 @@
     "Iwamoto Kaoru",
     "James C. Davies"
    ],
+   "description": "A description of Ishida Yoshio's route to the 1971 Honinbo title, with an extensive description of the games that he played.",
    "first_seen": "2026-12-22",
    "id": "isbn-9784906574070",
    "isbn10": "4906574076",
@@ -5985,6 +7727,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A tournament account of Yoshio Ishida's path to the 1971 Honinbo title, with extensive descriptions of his games, by Kaoru Iwamoto and James Davies.",
+   "summary_basis": "description",
    "title": "The 1971 Honinbo tournament",
    "updated": "2026-12-22",
    "year": 1972
@@ -6015,10 +7759,16 @@
    "pages": 193,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "The Art of Go Series",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be volume 2 of The Art of Go Series by Wu Dingyuan and Yu Xing (Yutopian), focused on tesuji (tactical techniques).",
+   "summary_basis": "title",
    "title": "The Art of Go Series 2",
    "topics": [
     "tesuji"
@@ -6057,6 +7807,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "An introduction to life and death (tsumego) problems, part of the Road Map to Shodan series.",
+   "summary_basis": "subjects",
    "title": "The Basic of Life and Death",
    "topics": [
     "life and death",
@@ -6103,11 +7855,44 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "An introduction to strategy in Go, part of the Mastering the Basics series by Richard Bozulich.",
+   "summary_basis": "subjects",
    "title": "The Basics of Go Strategy",
    "topics": [
     "strategy"
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Feng Yun"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "stitched",
+   "id": "k-1f6b4f81a780",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "out of stock",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "stitched",
+     "price": 7.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-best-play.html"
+    }
+   ],
+   "pages": 53,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Best Play",
+   "updated": "2026-12-22",
+   "year": 2004
   },
   {
    "authors": [
@@ -6141,6 +7926,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 2002 book on Go by William S. Cobb.",
+   "summary_basis": "subjects",
    "title": "The Book of Go",
    "updated": "2026-12-22",
    "year": 2002
@@ -6175,6 +7962,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a 1976 book by Naoki Miyamoto aimed at helping players break through to shodan (first-dan) level.",
+   "summary_basis": "title",
    "title": "The breakthrough to shodan",
    "updated": "2026-12-22",
    "year": 1976
@@ -6211,6 +8000,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A study of the Chinese opening, a whole-board opening (fuseki), by Masao Katō.",
+   "summary_basis": "subjects",
    "title": "The Chinese opening",
    "updated": "2026-12-22",
    "year": 1989
@@ -6237,6 +8028,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An intermediate-to-advanced study of the Chinese opening presented as a sure-win strategy, by Steve Lloyd.",
+   "summary_basis": "subjects",
    "title": "The Chinese Opening, The Sure-Win Strategy (Intermediate to Advanced Go Books)",
    "updated": "2026-12-22",
    "year": 1998
@@ -6263,6 +8056,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "The direction of play",
    "updated": "2026-12-22",
    "year": 1979
@@ -6317,6 +8111,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 5 of the Elementary Go Series by Akira Ishida and James Davies, covering middle-game attack and defense for beginners.",
+   "summary_basis": "subjects",
    "title": "The Elementary Go Series, Volume Five: Attack and Defense",
    "topics": [
     "middle game"
@@ -6381,6 +8177,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 4 of the Elementary Go Series by James Davies, a beginner's introduction to life-and-death problems (tsumego).",
+   "summary_basis": "subjects",
    "title": "The Elementary Go Series, Volume Four: Life and Death",
    "topics": [
     "life and death",
@@ -6439,6 +8237,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume 1 of the Elementary Go Series by Ikuro Ishigure, an introduction to fuseki (whole-board opening) and fundamentals for beginners.",
+   "summary_basis": "subjects",
    "title": "The Elementary Go Series, Volume One: In the Beginning",
    "topics": [
     "fuseki",
@@ -6489,6 +8289,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume seven of Kiseido's Elementary Go Series, an introduction to handicap Go by Yoshiaki Nagahara and Richard Bozulich.",
+   "summary_basis": "subjects",
    "title": "The Elementary Go Series, Volume Seven: Handicap Go",
    "topics": [
     "handicap"
@@ -6542,6 +8344,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume six of Kiseido's Elementary Go Series, an introductory guide to the endgame (yose).",
+   "summary_basis": "subjects",
    "title": "The Elementary Go Series, Volume Six: The Endgame",
    "topics": [
     "endgame"
@@ -6595,6 +8399,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Appears to be the third volume of the Elementary Go Series, focused on tesuji (tactical techniques), published by Kiseido.",
+   "summary_basis": "title",
    "title": "The Elementary Go Series, Volume Three: Tesuji",
    "topics": [
     "tesuji"
@@ -6648,6 +8454,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "Volume two of Kiseido's Elementary Go Series, a beginner-level introduction to 38 basic joseki (corner patterns).",
+   "summary_basis": "subjects",
    "title": "The Elementary Go Series, Volume Two: 38 Basic Josekis",
    "topics": [
     "joseki"
@@ -6686,6 +8494,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An elementary-level study of the endgame (yose) by Tomoko Ogawa, Volume 6 of the Elementary Go Series.",
+   "summary_basis": "subjects",
    "title": "The Endgame (Elementary Go Series, Vol 6)",
    "updated": "2026-12-22",
    "year": 1990
@@ -6713,6 +8523,8 @@
     "restored"
    ],
    "subtitle": "Words and Wildness in the Vermont Woods",
+   "summary": "A memoir and nature writing about the Vermont woods, touching on maple syrup, forestry, conservation and Go culture.",
+   "summary_basis": "subjects",
    "title": "The frog run",
    "topics": [
     "memoir",
@@ -6745,9 +8557,77 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An early English-language book on Go, \"The Game of Wei-Chi,\" by Daniele Pecorini and Tong Shu (Graham Brash, 1929).",
+   "summary_basis": "subjects",
    "title": "The game of wei-chi",
    "updated": "2026-12-22",
    "year": 1929
+  },
+  {
+   "authors": [
+    "John Fairbairn",
+    "T. Mark Hall"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-1ca084116a05",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 33.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-go-companion.html"
+    }
+   ],
+   "pages": 297,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Go Companion",
+   "updated": "2026-12-22",
+   "year": 2009
+  },
+  {
+   "authors": [
+    "John Fairbairn",
+    "T. Mark Hall"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-b5d6fc102495",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 18.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-go-consultants.html"
+    }
+   ],
+   "pages": 151,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Go Consultants",
+   "updated": "2026-12-22",
+   "year": 2009
   },
   {
    "authors": [
@@ -6770,6 +8650,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a book about joseki (corner patterns) by Kunihisa Honda, titled The Great Joseki Debate.",
+   "summary_basis": "title",
    "title": "The Great Joseki Debate",
    "updated": "2026-12-22",
    "year": 1992
@@ -6799,9 +8681,15 @@
    ],
    "publisher": "Hinoki Press",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be the first volume of a middle-game study by Kobayashi Satoru on perceiving the direction of play.",
+   "summary_basis": "title",
    "title": "The Heart of Go Discovery 1: Perceiving the Direction of Play",
    "topics": [
     "middle game"
@@ -6829,6 +8717,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A beginner's guide to Go from the Korean Go Association, covering the rules of the game, published by Good Move Press in 1995.",
+   "summary_basis": "subjects",
    "title": "The Korean Go Association's learn to play go",
    "updated": "2026-12-22",
    "year": 1995
@@ -6855,9 +8745,42 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "The magic of go",
    "updated": "2026-12-22",
    "year": 1988
+  },
+  {
+   "authors": [
+    "John Fairbairn"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-de89ea66d87c",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-meijin-s-retirement-game.html"
+    }
+   ],
+   "pages": 142,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Meijin's Retirement Game",
+   "updated": "2026-12-22",
+   "year": 2010
   },
   {
    "authors": [
@@ -6907,6 +8830,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A 2007 book by Sakata Eio on the middle game of Go.",
+   "summary_basis": "subjects",
    "title": "The Middle game of Go",
    "topics": [
     "middle game"
@@ -6936,6 +8861,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "An opening study by Shūkaku Takagawa on the star point (hoshi), one of the key first-move positions on the board.",
+   "summary_basis": "subjects",
    "title": "The power of the star-point",
    "updated": "2026-12-22",
    "year": 1988
@@ -6964,6 +8891,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1971 book whose subjects are politics and government and the game of Go.",
+   "summary_basis": "subjects",
    "title": "The Protracted Game",
    "updated": "2026-12-22",
    "year": 1971
@@ -6999,6 +8928,8 @@
    "sources": [
     "agent:L202e657c6b"
    ],
+   "summary": "A beginner-level follow-up to introductory Go study, by Kano Yoshinori, covering strategy, tesuji, life and death, and the endgame (yose). Published by Kiseido in 2018.",
+   "summary_basis": "subjects",
    "title": "The Second Book of Go",
    "topics": [
     "beginner",
@@ -7053,6 +8984,8 @@
     "openlibrary",
     "agent:L202e657c6b"
    ],
+   "summary": "A beginner-level follow-up to basic Go, by Richard Bozulich, continuing from his first Go book.",
+   "summary_basis": "subjects",
    "title": "The Second Book of Go (Beginner and Elementary Go Books)",
    "topics": [
     "beginner"
@@ -7082,9 +9015,42 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a study of the playing style of Go Seigen, by Yuan Zhou, published in 2008.",
+   "summary_basis": "title",
    "title": "The style of Go Seigen",
    "updated": "2026-12-22",
    "year": 2008
+  },
+  {
+   "authors": [
+    "Yuan Zhou"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-4ab94f7304b0",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-style-of-iyama-yuta.html"
+    }
+   ],
+   "pages": 70,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Style of Iyama Yuta",
+   "updated": "2026-12-22",
+   "year": 2016
   },
   {
    "authors": [
@@ -7108,9 +9074,43 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a study of the playing style of Lee Changho, the Korean champion, by Yuan Zhou, published in 2007.",
+   "summary_basis": "title",
    "title": "The style of Lee Changho",
    "updated": "2026-12-22",
    "year": 2007
+  },
+  {
+   "authors": [
+    "Yuan Zhou"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-12622c9476eb",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-style-of-lee-sedol.html"
+    }
+   ],
+   "pages": 120,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Style of Lee Sedol",
+   "updated": "2026-12-22",
+   "year": 2014
   },
   {
    "authors": [
@@ -7147,6 +9147,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a 1966 book on the theory and practice of Go, by O. Korschelt and Samuel P. King.",
+   "summary_basis": "title",
    "title": "The theory and practice of Go",
    "updated": "2026-12-22",
    "year": 1966
@@ -7173,54 +9175,37 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Applies the thirty-six stratagems, a classic Chinese text on tactics, to Go, with a philosophical focus on middle-game play.",
+   "summary_basis": "subjects",
    "title": "The thirty-six stratagems applied to go",
    "updated": "2026-12-22",
    "year": 1996
   },
   {
    "authors": [
-    "Eric Schiller"
+    "Nakayama, Noriyuki",
+    "Noriyuki Nakayama"
    ],
+   "edition": "2nd",
    "first_seen": "2026-12-22",
    "format": "paperback",
-   "id": "k-dabe35576a04",
+   "id": "isbn-9784871871020",
+   "isbn10": "4871871029",
+   "isbn13": "9784871871020",
    "language": "eng",
    "offers": [
     {
      "availability": "unknown",
      "checked": "2026-12-22",
-     "condition": "used",
+     "condition": "new",
      "currency": "EUR",
      "format": "paperback",
-     "notes": "Restbestand Antiquariat",
-     "price": 19.5,
-     "seller": "Schachversand Niggemann (Antiquariat)",
-     "url": "https://www.schachversand.de/the_ishi_press.html"
+     "notes": "listed as discontinued",
+     "price": 10.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-treasure-chest-enigma.html"
     }
    ],
-   "pages": 302,
-   "publisher": "The Ishi Press",
-   "refs": {},
-   "sources": [
-    "agent:Lc9c41c41ed"
-   ],
-   "title": "The Torre Attack",
-   "topics": [
-    "opening"
-   ],
-   "updated": "2026-12-22",
-   "year": 2012
-  },
-  {
-   "authors": [
-    "Nakayama, Noriyuki"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9784871871020",
-   "isbn10": "4871871029",
-   "isbn13": "9784871871020",
-   "language": "eng",
-   "offers": [],
    "pages": 191,
    "publisher": "Ishi Press",
    "refs": {
@@ -7231,10 +9216,16 @@
     "verdict": "go"
    },
    "sources": [
-    "openlibrary"
+    "openlibrary",
+    "agent:Le04a94d05a"
    ],
    "subtitle": "a go miscellany",
+   "summary": "A miscellany of Go anecdotes by Noriyuki Nakayama.",
+   "summary_basis": "subjects",
    "title": "The Treasure Chest Enigma",
+   "topics": [
+    "puzzles"
+   ],
    "updated": "2026-12-22",
    "year": 1984
   },
@@ -7258,6 +9249,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a 1958 book by Takagawa Shūkaku on the vital points of Go, published by the Japanese Go Association.",
+   "summary_basis": "title",
    "title": "The vital points of go",
    "updated": "2026-12-22",
    "year": 1958
@@ -7284,6 +9277,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 2004 book on Go framed around business success and strategic planning.",
+   "summary_basis": "subjects",
    "title": "The Way of Go",
    "updated": "2026-12-22",
    "year": 2004
@@ -7310,11 +9305,173 @@
    "sources": [
     "agent:L4888b923c1"
    ],
+   "summary": "A beginner's guide to Go rules by Karl Baker, published by the American Go Foundation in 2008.",
+   "summary_basis": "subjects",
    "title": "The Way to Go",
    "topics": [
     "beginner",
     "rules"
    ],
+   "updated": "2026-12-22",
+   "year": 2008
+  },
+  {
+   "authors": [
+    "YiLun Yang"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-a647135358b0",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 17.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-workshop-lectures-volume-1.html"
+    }
+   ],
+   "pages": 68,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Workshop Lectures - Volume 1",
+   "updated": "2026-12-22",
+   "year": 2006
+  },
+  {
+   "authors": [
+    "YiLun Yang"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-07dc9ada6515",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 15.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-workshop-lectures-volume-3.html"
+    }
+   ],
+   "pages": 76,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Workshop Lectures - Volume 3",
+   "updated": "2026-12-22",
+   "year": 2007
+  },
+  {
+   "authors": [
+    "YiLun Yang"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-16c12b76f25d",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-workshop-lectures-volume-4.html"
+    }
+   ],
+   "pages": 72,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Workshop Lectures - Volume 4",
+   "updated": "2026-12-22",
+   "year": 2007
+  },
+  {
+   "authors": [
+    "YiLun Yang"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-f7e724444fe3",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-workshop-lectures-volume-5.html"
+    }
+   ],
+   "pages": 84,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Workshop Lectures - Volume 5",
+   "updated": "2026-12-22",
+   "year": 2008
+  },
+  {
+   "authors": [
+    "YiLun Yang"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-402f6c5d0653",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-workshop-lectures-volume-6.html"
+    }
+   ],
+   "pages": 84,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Workshop Lectures - Volume 6",
    "updated": "2026-12-22",
    "year": 2008
   },
@@ -7350,9 +9507,42 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1957 book on Go by John D. Goodell, titled The World of Ki, with \"ki\" the Japanese name for the game.",
+   "summary_basis": "subjects",
    "title": "The world of Ki",
    "updated": "2026-12-22",
    "year": 1957
+  },
+  {
+   "authors": [
+    "Yuan Zhou"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-b8d2bffa33ba",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/the-young-chinese-masters-volume-1.html"
+    }
+   ],
+   "pages": 117,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "The Young Chinese Masters - Volume 1",
+   "updated": "2026-12-22",
+   "year": 2015
   },
   {
    "authors": [
@@ -7374,6 +9564,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A general book about Go (baduk) by Kyong Sik Song, published by the Traditional Baduk Association in 2003.",
+   "summary_basis": "subjects",
    "title": "Traditional art of baduk",
    "updated": "2026-12-22",
    "year": 2003
@@ -7416,6 +9608,8 @@
     "openlibrary",
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a study of tricks in joseki by Yang Yilun.",
+   "summary_basis": "title",
    "title": "Tricks in Joseki",
    "topics": [
     "joseki"
@@ -7455,6 +9649,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1985 Borland book on computer game programming in Pascal for the IBM PC, with chess, bridge, and Go among its subjects.",
+   "summary_basis": "subjects",
    "title": "Turbo gameworks",
    "updated": "2026-12-22",
    "year": 1985
@@ -7491,6 +9687,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Go problem collection by Chiang Chin, titled Utilizing Outward Influence, per its subject headings. Outward influence is a whole-board concept of building strength that works toward territory elsewhere.",
+   "summary_basis": "subjects",
    "title": "Utilizing outward influence",
    "updated": "2026-12-22",
    "year": 1995
@@ -7522,9 +9720,15 @@
    "pages": 142,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A middle-game book on using outward influence, by Jin Jiang and Zao Zheng, published by Yutopian Enterprises in 1995.",
+   "summary_basis": "subjects",
    "title": "Utilizing Outward Influence",
    "topics": [
     "middle game"
@@ -7557,9 +9761,15 @@
    "refs": {
     "abebooks": "https://www.abebooks.com/book-search/publisher/hinoki-press/"
    },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Appears to be a study of sabaki (handling weak groups in play) and tesuji, by Norimoto Yoda (Hinoki Press, 2006).",
+   "summary_basis": "title",
    "title": "Vital Points and Skillful Finesse for Sabaki",
    "topics": [
     "sabaki",
@@ -7591,6 +9801,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A study of the history and philosophy of weiqi (Go) and its place in Chinese games, by Hubert Christian Ehalt and Luo Ti-Lun, published in 2002.",
+   "summary_basis": "subjects",
    "title": "Weigi",
    "updated": "2026-12-22",
    "year": 2002
@@ -7621,9 +9833,15 @@
    "pages": 83,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 1 of WeiQi in Culture by SongSheng Wu, a book on the culture and history of weiqi (Go), published by Yutopian in 2005.",
+   "summary_basis": "subjects",
    "title": "WeiQi In Culture 1",
    "topics": [
     "culture",
@@ -7652,6 +9870,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A 1975 Ishi Press collection of Go problems by Naoki Miyamoto, presented as a way to gauge one's playing rating.",
+   "summary_basis": "subjects",
    "title": "What's your rating?",
    "updated": "2026-12-22",
    "year": 1975
@@ -7683,9 +9903,15 @@
    "pages": 148,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "A tesuji (tactics) book by Sangit Chatterjee and Huiren Yang, published by Yutopian in 2004, covering tactical techniques across the whole board.",
+   "summary_basis": "subjects",
    "title": "Whole Board Living Tesujis",
    "topics": [
     "tesuji"
@@ -7720,10 +9946,16 @@
    "refs": {
     "niggemann": "https://www.niggemann.com/en/winning-a-won-game-18310.html"
    },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Go Seigen's Lectures, Vol. 2",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Go Seigen's Lectures, a study of how to convert a won game, covering middle game and endgame with game records, published by Yutopian in 1998.",
+   "summary_basis": "subjects",
    "title": "Winning A Won Game",
    "topics": [
     "endgame",
@@ -7758,10 +9990,16 @@
    "pages": 166,
    "publisher": "Yutopian Enterprises",
    "refs": {},
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
    "series": "Go Seigen's Lectures",
    "sources": [
     "agent:Lc9c41c41ed"
    ],
+   "summary": "Volume 2 of Go Seigen's lectures, Winning a Won Game, on endgame (yose) technique, published by Yutopian in 1998.",
+   "summary_basis": "subjects",
    "title": "Winning A Won Game 2",
    "topics": [
     "endgame"
@@ -7792,6 +10030,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a Go strategy book by Richard Bozulich and Peter Shotwell, published by Tuttle in 2011.",
+   "summary_basis": "title",
    "title": "Winning Go",
    "updated": "2026-12-22",
    "year": 2011
@@ -7818,6 +10058,8 @@
     "openlibrary"
    ],
    "subtitle": "successful moves from the opening to the endgame",
+   "summary": "Appears to be a general strategy guide to playing Go well, covering moves from the opening through the endgame, by Peter Shotwell, published in 2010.",
+   "summary_basis": "title",
    "title": "Winning go",
    "updated": "2026-12-22",
    "year": 2010
@@ -7855,15 +10097,86 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of life-and-death (tsumego) problems by Yang Yilun.",
+   "summary_basis": "subjects",
    "title": "Yang Yilun's ingenious life and death puzzles",
    "updated": "2026-12-22",
    "year": 1997
   },
   {
    "authors": [
+    "Yilun Yang"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-451fdf48131a",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 9.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/yilun-yang-s-go-puzzles-volume-1.html"
+    }
+   ],
+   "pages": 96,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Yilun Yang's Go Puzzles - Volume 1",
+   "topics": [
+    "tsumego"
+   ],
+   "updated": "2026-12-22",
+   "year": 2001
+  },
+  {
+   "authors": [
+    "Yilun Yang"
+   ],
+   "first_seen": "2026-12-22",
+   "format": "paperback",
+   "id": "k-185da5e259fb",
+   "language": "eng",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "listed as discontinued",
+     "price": 9.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/yilun-yang-s-go-puzzles-volume-2.html"
+    }
+   ],
+   "pages": 103,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Yilun Yang's Go Puzzles - Volume 2",
+   "topics": [
+    "tsumego"
+   ],
+   "updated": "2026-12-22",
+   "year": 2001
+  },
+  {
+   "authors": [
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "Hikaru Shindo is like any sixth-grader in Japan: a pretty normal schoolboy with a two-tone head of hair and a penchant for antics. One day, he finds an old bloodstained Go board in his grandfather's attic--and that's when things get really interesting. Trapped inside the Go board is Fujiwara-no-Sai, the ghost of an ancient Go master who taught the strategically complex board game to the emperor of Japan many centuries ago. In one fateful moment, Sai becomes a part of Hikaru's consciousness and together, through thick and thin, they make an unstoppable Go-playing team. Will they be able to defeat Go players who have dedicated their lives to the game? Will Sai achieve the \"Divine Move\" so he'll finally be able to rest in peace? Begin your journey with Hikaru and Sai in this first volume of Hikaru no Go.",
    "first_seen": "2026-12-22",
    "id": "isbn-9784088727172",
    "isbn10": "4088727177",
@@ -7892,6 +10205,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 1 of the manga Hikaru's Go: a Japanese sixth-grader finds a bloodstained Go board haunted by Fujiwara-no-Sai, a ghost Go master.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 1",
    "updated": "2026-12-22",
    "year": 1999
@@ -7901,6 +10216,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "Isumi tries to pass the pro test for the third time and is put in an awkward position when he is matched up against his friend Hikaru.",
    "first_seen": "2026-12-22",
    "id": "isbn-9781421510682",
    "isbn10": "4088730860",
@@ -7919,6 +10235,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 11 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, in which Isumi attempts the pro test for a third time and faces his friend Hikaru.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 11",
    "updated": "2026-12-22",
    "year": 2001
@@ -7946,6 +10264,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 12 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, a supernatural story about Go involving middle school players and ghosts.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 12",
    "updated": "2026-12-22",
    "year": 2001
@@ -7972,6 +10292,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 13 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta, a supernatural story about Go players and ghosts.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 13",
    "updated": "2026-12-22",
    "year": 2001
@@ -7999,6 +10321,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 14 of the manga Hikaru no Go, a fantasy comic about a boy who plays Go with the spirit of an ancient master.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 14",
    "updated": "2026-12-22",
    "year": 2001
@@ -8008,6 +10332,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "Hikaru ignores Sai's pleas to let him play Go, and then Sai vanishes! Where has he gone? Will he come back? Can Hiraku play with Sai's coaching?",
    "first_seen": "2026-12-22",
    "id": "isbn-9784088732152",
    "isbn10": "9861131698",
@@ -8026,6 +10351,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 15 of the manga Hikaru's Go: Hikaru ignores Sai's pleas to play Go, and then Sai disappears, leaving Hikaru to play without his coaching.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 15",
    "updated": "2026-12-22",
    "year": 2001
@@ -8035,6 +10362,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "\"Since Sai's disappearance, Hikaru has given up go! Meanwhile, undefeated by his failure to pass the pro test, Isumi plays his heart out in China. His foreign training teaches him unique ways to handle the stress of mental challenges and competition. Upon his return, he asks Hikaru for a rematch! But how good will Hikaru's game be after such a long break--and without Sai?\" -- from publisher's web site.",
    "first_seen": "2026-12-22",
    "id": "isbn-9782845804609",
    "isbn10": "1421525844",
@@ -8063,6 +10391,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 16 of the manga Hikaru's Go: after Sai vanishes, Hikaru quits Go, while rival Isumi returns from training in China and challenges him to a rematch.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 16",
    "updated": "2026-12-22",
    "year": 2002
@@ -8100,6 +10430,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 17 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, a supernatural story about Go involving middle school players and ghosts.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 17",
    "updated": "2026-12-22",
    "year": 2002
@@ -8127,6 +10459,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 19 of the manga Hikaru no Go, a fantasy comic about a Go-playing schoolboy and the ghost who guides him.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 19",
    "updated": "2026-12-22",
    "year": 2002
@@ -8164,6 +10498,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 2 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, a fantasy story about a schoolboy and a ghostly Go master.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 2",
    "updated": "2026-12-22",
    "year": 1999
@@ -8173,6 +10509,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "The Young Lions Go players are preparing for the Hokuto Cup, and both Hikaru and Akira are in contention for the Japanese team.",
    "first_seen": "2026-12-22",
    "id": "isbn-9781421528250",
    "isbn10": "9861131744",
@@ -8201,6 +10538,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 20 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, in which the Young Lions prepare for the Hokuto Cup and Hikaru and Akira compete for the Japanese team.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 20",
    "updated": "2026-12-22",
    "year": 2003
@@ -8210,6 +10549,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "Hikaru learns his rival, Akira, has landed a place on Japan's team for the Hokuto Cup and battles for one of the two remaining spots, while the Go world is shocked by Akira's father's retirement.",
    "first_seen": "2026-12-22",
    "id": "isbn-9784088734088",
    "isbn10": "9861131752",
@@ -8228,6 +10568,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 21 of the manga Hikaru's Go: Hikaru's rival Akira fights for a place on Japan's team for the Hokuto Cup, as Akira's father retires from the Go world.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 21",
    "updated": "2026-12-22",
    "year": 2003
@@ -8237,6 +10579,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "As the Hokuto Cup games begin, Hikaru struggles to concentrate on the games, which could cost him his first match and could ruin his chances to defeat Go prodigy Akira Toya.",
    "first_seen": "2026-12-22",
    "id": "isbn-9789573432166",
    "isbn10": "4088734327",
@@ -8255,6 +10598,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 22 of the Hikaru no Go manga by Yumi Hotta and Takeshi Obata. During the Hokuto Cup, Hikaru struggles to focus, risking his first match and his chances against prodigy Akira Toya.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 22",
    "updated": "2026-12-22",
    "year": 2003
@@ -8264,6 +10609,7 @@
     "Yumi Hotta",
     "Takeshi Obata"
    ],
+   "description": "Hikaru faces Korea's top Go player, Ko Yong Ha, in the Hokuto Cup tournament. The outcome will affect a new generation of Go players and may even change the game itself.",
    "first_seen": "2026-12-22",
    "id": "isbn-9784088735047",
    "isbn10": "9861131604",
@@ -8282,6 +10628,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 23 of the manga Hikaru's Go: Hikaru faces Korea's top player, Ko Yong Ha, in the Hokuto Cup, a result that will affect a new generation of players.",
+   "summary_basis": "description",
    "title": "ヒカルの碁 23",
    "updated": "2026-12-22",
    "year": 2003
@@ -8309,6 +10657,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 3 of the Hikaru no Go manga by Yumi Hotta and Takeshi Obata, a fantasy graphic novel for young readers involving ghosts and spirit possession.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 3",
    "updated": "2026-12-22",
    "year": 1999
@@ -8336,6 +10686,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 4 of the manga Hikaru no Go, a juvenile fantasy story about a boy possessed by the ghost of a Go master.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 4",
    "updated": "2026-12-22",
    "year": 1999
@@ -8363,6 +10715,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 5 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, a supernatural story about Go involving ghosts and spirit possession.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 5",
    "updated": "2026-12-22",
    "year": 2000
@@ -8400,6 +10754,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 6 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, a supernatural story about Go involving ghosts.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 6",
    "updated": "2026-12-22",
    "year": 2000
@@ -8427,6 +10783,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 7 of the manga Hikaru no Go, a juvenile fiction title in which a schoolboy is possessed by a ghostly Go player.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 7",
    "updated": "2026-12-22",
    "year": 2000
@@ -8454,6 +10812,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Volume 8 of the manga Hikaru no Go (Hikaru's Go) by Yumi Hotta and Takeshi Obata, a supernatural story about Go involving ghosts and spirit possession.",
+   "summary_basis": "subjects",
    "title": "ヒカルの碁 8",
    "updated": "2026-12-22",
    "year": 2000
@@ -8478,6 +10838,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "圍棋戰聖",
    "updated": "2026-12-22",
    "year": 2020
@@ -8554,6 +10915,8 @@
     "openlibrary"
    ],
    "subtitle": "Aite no gyakuten wa ko shite tsuku (Igo kaigen shirizu)",
+   "summary": "Appears to be a Japanese-language book by Chō Chikun, part of a Go series, on building and aiming for aji (latent potential) and turning the opponent's reversals, published 1984.",
+   "summary_basis": "title",
    "title": "Aji no tsukikata neraikata",
    "updated": "2026-12-22",
    "year": 1984
@@ -8694,6 +11057,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Baduk Classic The Profound and Mysterious set Yan Defu English Edition",
    "updated": "2026-12-22"
   },
@@ -8991,6 +11355,7 @@
    "authors": [
     "Xunxuan Cao"
    ],
+   "description": "Ben shu cai yong\"qi tu+ jiang jie\"de fang shi dui wei qi de jing ji gui ze yi ji lian yu duan, Jin ru dian yu jie jin ru dian he da jie deng ji chu zhi shi jin xing le xi zhi sheng dong de jiang jie, Bing she zhi zhuan xiang lian xi ti gong du zhe lian xi, Tong shi ti gong zheng que he cuo wu xia fa jin xing fen xi dui bi, Rang du zhe shi xian zai wu qi pan de qing kuang xia ye neng qing song zi xue.",
    "first_seen": "2026-12-22",
    "id": "isbn-9787115431554",
    "isbn10": "7115431558",
@@ -9354,6 +11719,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games by Chō Chikun, published by Kodansha in 1983.",
+   "summary_basis": "subjects",
    "title": "Chō Chikun",
    "updated": "2026-12-22",
    "year": 1983
@@ -9736,6 +12103,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language complete record of the 15th Meijin Go tournament, published by Asahi Shinbunsha in 1991.",
+   "summary_basis": "subjects",
    "title": "Dai 15-ki igo meijinsen zenkiroku",
    "updated": "2026-12-22",
    "year": 1991
@@ -9762,6 +12131,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language complete record of the 17th Meijin Go tournament, published by Asahi Shinbunsha in 1993.",
+   "summary_basis": "subjects",
    "title": "Dai 17-ki igo meijinsen zenkiroku",
    "updated": "2026-12-22",
    "year": 1993
@@ -9788,6 +12159,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language complete record of the 19th Meijin Go tournament, published by Asahi Shinbunsha in 1995.",
+   "summary_basis": "subjects",
    "title": "Dai 19-ki igo meijinsen zenkiroku",
    "updated": "2026-12-22",
    "year": 1995
@@ -9814,6 +12187,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of games from the 20th Meijin Go tournament, published by Asahi Shinbunsha in 1996.",
+   "summary_basis": "subjects",
    "title": "Dai 20-ki igo meijinsen zenkiroku",
    "updated": "2026-12-22",
    "year": 1996
@@ -9840,6 +12215,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language complete record of the 21st Meijin Go tournament, published by Asahi Shinbunsha in 1997.",
+   "summary_basis": "subjects",
    "title": "Dai 21-ki igo meijinsen zenkiroku",
    "updated": "2026-12-22",
    "year": 1997
@@ -9866,6 +12243,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language complete record of the 22nd Meijin Go tournament, published by Asahi Shinbunsha in 1998.",
+   "summary_basis": "subjects",
    "title": "Dai 22-ki igo meijinsen zenkiroku",
    "updated": "2026-12-22",
    "year": 1998
@@ -10087,6 +12466,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a dictionary of basic fuseki (whole-board opening) patterns, volume 2, by Rin Kaiho (Yutopian, 2005).",
+   "summary_basis": "title",
    "title": "Dict. of Basic Fuseki Vol. 2",
    "updated": "2026-12-22",
    "year": 2005
@@ -10109,6 +12490,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be the third volume of a dictionary of basic fuseki (whole-board opening) study.",
+   "summary_basis": "title",
    "title": "Dictionary of Basic Fuseki Volume 3",
    "updated": "2026-12-22"
   },
@@ -10321,6 +12704,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be volume 2 of an elementary-level Go book, published by Japan Publications Trading Co. in 1992.",
+   "summary_basis": "title",
    "title": "Elementary Go 2 ",
    "updated": "2026-12-22",
    "year": 1992
@@ -10444,6 +12829,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Fujisawa Hideyuki",
    "updated": "2026-12-22",
    "year": 1982
@@ -10471,6 +12857,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a Japanese-language volume in the Modern Go Series (Gendai igo taikei) by Fujisawa Hosai, published by Kodansha in 1980.",
+   "summary_basis": "title",
    "title": "Fujisawa Hosai (Gendai igo taikei)",
    "updated": "2026-12-22",
    "year": 1980
@@ -10780,6 +13168,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language history of modern Go by Hayashi Yutaka, combining an outline (gaisetsu) with a chronology (nenpyō), published by Kodansha in 1984.",
+   "summary_basis": "subjects",
    "title": "Gendai igoshi gaisetsu, gendai igoshi nenpyo",
    "updated": "2026-12-22",
    "year": 1984
@@ -11070,6 +13460,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A German-language book on Go titled 'Go, the Middle of the Heavens', by Michael Koulen (DuMont, 1994).",
+   "summary_basis": "subjects",
    "title": "Go, die Mitte des Himmels",
    "updated": "2026-12-22",
    "year": 1994
@@ -11431,6 +13823,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games and problems by Go Seigen, published by Kodansha in 1980.",
+   "summary_basis": "subjects",
    "title": "Go Seigen",
    "updated": "2026-12-22",
    "year": 1980
@@ -11457,6 +13851,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language biography of Go Seigen by Esaki Masanori, published by Shinchosha in 1996.",
+   "summary_basis": "subjects",
    "title": "Go Seigen",
    "updated": "2026-12-22",
    "year": 1996
@@ -12163,6 +14559,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Chinese-language analysis of Go, apparently of famous games by top Korean players, by Cheng Xiaoliu, published in 1994.",
+   "summary_basis": "subjects",
    "title": "Han guo chao ji qi xing ming ju shang xi",
    "updated": "2026-12-22",
    "year": 1994
@@ -12189,6 +14587,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go problems by Hashimoto Utarō, published by Kodansha in 1983.",
+   "summary_basis": "subjects",
    "title": "Hashimoto Utarō",
    "updated": "2026-12-22",
    "year": 1983
@@ -12764,6 +15164,7 @@
     "Huang xi wen",
     "Zhang jie"
    ],
+   "description": "Ben shu zhu yao jie shao le xian yu hou qu di pan jie duan de hou shi yun yong, Tai shan ya ding zhong pan jie duan de hou shi yun yong, Hou ji bo fa guan zi jie duan de hou shi yun yong deng san bu fen de nei rong.",
    "first_seen": "2026-12-22",
    "id": "isbn-9787500929307",
    "isbn10": "7500929307",
@@ -13297,6 +15698,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language history and biography of Go players, titled 'Chronicle of Go Winds and Clouds', by Yutaka Hayashi (Kodansha).",
+   "summary_basis": "subjects",
    "title": "Igo fuunroku",
    "updated": "2026-12-22"
   },
@@ -15923,6 +18326,7 @@
     "Chen hui fang",
     "Huang rong"
    ],
+   "description": "Ben shu shi yi bu jiang wei qi zhuan ye ji chu zhi shi he wei qi li shi, Wei qi wen hua tong su xiang rong de wei qi jiao ke shu, Bing chuan cha le yi xie yu wei qi xiang guan de qu wei zhi shi he gu shi.",
    "first_seen": "2026-12-22",
    "id": "isbn-9787203059462",
    "isbn10": "7203059464",
@@ -16308,6 +18712,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A problem book of 100 practical tesuji by Abe Yoshiteru, published by Seibundō Shinkōsha in 1984.",
+   "summary_basis": "subjects",
    "title": "Jissen tesuji hyakutai",
    "updated": "2026-12-22",
    "year": 1984
@@ -16531,6 +18937,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games titled Jōryū shūgyokusen, published by Kodansha in 1983.",
+   "summary_basis": "subjects",
    "title": "Jyoryū shugyokusen",
    "updated": "2026-12-22",
    "year": 1983
@@ -16914,6 +19322,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a Japanese-language book of game records by Takemiya Masaki, titled Kachi o yobu kifu ('Game records that call for victory'), published by Kodansha in 1983.",
+   "summary_basis": "title",
    "title": "Kachi o yobu kifu",
    "updated": "2026-12-22",
    "year": 1983
@@ -17085,6 +19495,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games by Kajiwara Takeo, published by Kodansha in 1984.",
+   "summary_basis": "subjects",
    "title": "Kajiwara Takeo",
    "updated": "2026-12-22",
    "year": 1984
@@ -17159,6 +19571,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language Go book by Noriyuki Nakayama (Iwanami Shoten, 2003), with a title roughly meaning 'a true record of Go talks'.",
+   "summary_basis": "subjects",
    "title": "Kanpon jitsuroku igo kōdan",
    "updated": "2026-12-22",
    "year": 2003
@@ -17326,6 +19740,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A game collection by Katō Masao focused on attacking strategy (seme no senryaku), published by Seibidō Shuppan in 1983.",
+   "summary_basis": "subjects",
    "title": "Katō Masao, seme no senryaku",
    "updated": "2026-12-22",
    "year": 1983
@@ -17825,6 +20241,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games by Kobayashi Kōichi, a volume in the Modern Go Series (Gendai igo taikei), published by Kodansha in 1984.",
+   "summary_basis": "subjects",
    "title": "Kobayashi Koichi (Gendai igo taikei)",
    "updated": "2026-12-22",
    "year": 1984
@@ -18456,6 +20874,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A French-language introduction to Go, titled 'The ABCs of Go', by Hervé Dicky (1974).",
+   "summary_basis": "subjects",
    "title": "L' ABC du go",
    "updated": "2026-12-22",
    "year": 1974
@@ -18518,6 +20938,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A French-language collection of Go problems (tsumego) by Abe Yoshiteru, titled 'The Round of the Ages', published by Fayard in 2003.",
+   "summary_basis": "subjects",
    "title": "La Ronde des âges",
    "updated": "2026-12-22",
    "year": 2003
@@ -18554,6 +20976,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A French-language general book on Go, titled simply 'Go', by Pascal Reysset (Bornemann, 2009).",
+   "summary_basis": "subjects",
    "title": "Le go",
    "updated": "2026-12-22",
    "year": 2009
@@ -18590,6 +21014,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A biography of Nie Weiping, the Chinese Go player, by Zheng Chen, published in 1988, covering his life and career.",
+   "summary_basis": "subjects",
    "title": "Lei zhu Nie Weiping",
    "updated": "2026-12-22",
    "year": 1988
@@ -18713,6 +21139,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go problems by Maeda Nobuaki, published by Kodansha in 1983.",
+   "summary_basis": "subjects",
    "title": "Maeda Nobuaki",
    "updated": "2026-12-22",
    "year": 1983
@@ -19421,6 +21849,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A tsumego (life-and-death problem) book by Masaaki Fukui, published by Seibundō Shinkōsha in 2007, meant to build strength through enjoyable practice.",
+   "summary_basis": "subjects",
    "title": "Nonbiri jikkuri tanoshiminagara tsuyoku naru Tsumego",
    "updated": "2026-12-22",
    "year": 2007
@@ -19960,6 +22390,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A handbook by David Pritchard covering Oriental board games, including Go, Chinese chess and shogi, published by A & C Black in 1977.",
+   "summary_basis": "subjects",
    "title": "Oriental Board Games",
    "updated": "2026-12-22",
    "year": 1977
@@ -20012,6 +22444,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games by Otake Hideo, a volume in the Modern Go Series (Gendai igo taikei), published by Kodansha in 1984.",
+   "summary_basis": "subjects",
    "title": "Otake Hideo (Gendai igo taikei)",
    "updated": "2026-12-22",
    "year": 1984
@@ -20040,6 +22474,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of selected games by Go player Hideo Otake, published in Japanese by Asahi Shinbunsha in 1984.",
+   "summary_basis": "subjects",
    "title": "Otake Hideo uchigo senshu",
    "updated": "2026-12-22",
    "year": 1984
@@ -20294,32 +22730,6 @@
    "title": "Ping sheng ju ying",
    "updated": "2026-12-22",
    "year": 1991
-  },
-  {
-   "authors": [
-    "Mingjiu Jiang 7 dan and Adam Miller"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9781932001143",
-   "isbn10": "193200114X",
-   "isbn13": "9781932001143",
-   "language": "und",
-   "offers": [],
-   "pages": 121,
-   "publisher": "Slate & Shell",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL20835365W"
-   },
-   "review": {
-    "date": "2026-12-22",
-    "verdict": "go"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Punishing and Correcting Joseki Mistakes",
-   "updated": "2026-12-22",
-   "year": 2003
   },
   {
    "authors": [
@@ -20901,6 +23311,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of games by Sakata Eio against 20 contemporary rivals, published by Seibundō Shinkōsha in 1983.",
+   "summary_basis": "subjects",
    "title": "Sakata Eio to gendai kyōgō 20-nin",
    "updated": "2026-12-22",
    "year": 1983
@@ -20927,6 +23339,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a book about Sakata Eio and a group of leading Go players, published by Seibundō Shinkōsha in 1984.",
+   "summary_basis": "title",
    "title": "Sakata Eio to seiei kishi gunzō",
    "updated": "2026-12-22",
    "year": 1984
@@ -21049,6 +23463,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A tesuji (tactical technique) problem book by Cho Chi-hun (Chō Chikun), published by Seibidō Shuppan in Japanese.",
+   "summary_basis": "subjects",
    "title": "Sante no tesuji",
    "updated": "2026-12-22"
   },
@@ -21098,6 +23514,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Segawa Yoshio, Sumino Tsunehiro, Hisai Keishi, Hashimoto Yoshimi, Ishii Kunio",
    "updated": "2026-12-22",
    "year": 1984
@@ -21364,6 +23781,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A dictionary of life-and-death (shikatsu) terms and problems by Katō Masao, published by Seibundō Shinkōsha in 1984.",
+   "summary_basis": "subjects",
    "title": "Shikatsu shojiten",
    "updated": "2026-12-22",
    "year": 1984
@@ -22166,6 +24585,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language book on Go players, titled roughly 'Contest and Art', by Hideyuki Fujisawa (Iwanami Shoten, 1990).",
+   "summary_basis": "subjects",
    "title": "Shobu to gei",
    "updated": "2026-12-22",
    "year": 1990
@@ -22548,6 +24969,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of famous games from the Shōwa era, part of the 'Modern Go Series' (Gendai igo taikei), by Iwamoto Kaoru (Kodansha, 1981).",
+   "summary_basis": "subjects",
    "title": "Showa meikishishu (Gendai igo taikei)",
    "updated": "2026-12-22",
    "year": 1981
@@ -22597,6 +25020,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Another Japanese-language Shōwa-era Go history by Noriyuki Nakayama (Iwanami Shoten, 2014), covering tournaments and joseki.",
+   "summary_basis": "subjects",
    "title": "Shōwa igo fūunroku",
    "updated": "2026-12-22",
    "year": 2014
@@ -22969,6 +25394,39 @@
   },
   {
    "authors": [
+    "Rin Kaiho"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "format": "stitched",
+   "id": "k-a84935b00959",
+   "language": "spa",
+   "notes": "Original edition 2001. Spanish-language title as printed.",
+   "offers": [
+    {
+     "availability": "unknown",
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "stitched",
+     "notes": "listed as discontinued",
+     "price": 17.95,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/sube-a-shodan.html"
+    }
+   ],
+   "pages": 36,
+   "publisher": "Slate & Shell",
+   "refs": {},
+   "sources": [
+    "agent:Le04a94d05a"
+   ],
+   "title": "Sube a Shodan",
+   "updated": "2026-12-22",
+   "year": 2012
+  },
+  {
+   "authors": [
     "Rin, Kaihō",
     "Kaihō Rin"
    ],
@@ -22990,6 +25448,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of famous games by Rin Kaihō, re-examined in an easy-to-understand style, published by Seibundō Shinkōsha in 1983.",
+   "summary_basis": "subjects",
    "title": "Sugoku miyasui Rin Kaihō meikyoku saikai",
    "updated": "2026-12-22",
    "year": 1983
@@ -23349,6 +25809,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "Tainaka Shin, Suzuki Etsuo, Kubouchi Shūchi, Miyamoto Naoki, Honda Kunihisa",
    "updated": "2026-12-22",
    "year": 1982
@@ -23446,6 +25907,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games by Takemiya Masaki, published by Kodansha in 1983.",
+   "summary_basis": "subjects",
    "title": "Takemiya Masaki",
    "updated": "2026-12-22",
    "year": 1983
@@ -23498,6 +25961,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A game collection by Takemiya Masaki presenting his Uchū-ryū (Cosmic style) approach, published by Seibidō Shuppan in 1984.",
+   "summary_basis": "subjects",
    "title": "Takemiya Masaki Uchu-ryu no koso (Gofu o saguru)",
    "updated": "2026-12-22",
    "year": 1984
@@ -24690,6 +27155,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Chinese-language dictionary of Go openings (fuseki), published in 1990 as part of a Go dictionary series.",
+   "summary_basis": "subjects",
    "title": "Wei qi bu ju ci dian (Wei qi ci dian cong shu)",
    "updated": "2026-12-22",
    "year": 1990
@@ -24975,6 +27442,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Chinese-language dictionary of joseki, the standard corner sequences in Go, by Yoshio Ishida, published in 1990.",
+   "summary_basis": "subjects",
    "title": "Wei qi ding shi ci dian (Wei qi ci dian cong shu)",
    "updated": "2026-12-22",
    "year": 1990
@@ -25610,6 +28079,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Chinese-language dictionary of tesuji (tactical techniques) in Go by Hideyuki Fujisawa, published in 1990.",
+   "summary_basis": "subjects",
    "title": "Wei qi shou jin ci dian",
    "updated": "2026-12-22",
    "year": 1990
@@ -25709,6 +28180,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Chinese-language dictionary of life-and-death (tsumego) problems in Go, published in 1990 as part of a Go dictionary series.",
+   "summary_basis": "subjects",
    "title": "Wei qi si huo ci dian (Wei qi ci dian cong shu)",
    "updated": "2026-12-22",
    "year": 1990
@@ -26069,6 +28542,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be the first volume of a study of weiqi (Go) in Chinese culture, by Wu Songsheng (Yutopian, 2005).",
+   "summary_basis": "title",
    "title": "WeiQi in Culture, Vol. 1",
    "updated": "2026-12-22",
    "year": 2005
@@ -26122,6 +28597,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a study of joseki (corner patterns) emphasizing whole-board thinking, volume 1, by Yi-Lun Yang and Phil Straus, published by Fourth Line Press in 1995.",
+   "summary_basis": "title",
    "title": "Whole Board Thinking in Joseki Vol. 1",
    "updated": "2026-12-22",
    "year": 1995
@@ -26148,6 +28625,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a joseki study on whole-board thinking, volume two of a series by Phil Straus and Yi-Lun Yang (A Way With Words, 1997).",
+   "summary_basis": "title",
    "title": "Whole Board Thinking in Joseki Volume Two",
    "updated": "2026-12-22",
    "year": 1997
@@ -26649,6 +29128,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Chinese-language book whose subject headings link Go with Chinese art. The title, \"Yi jing\" (Book of Changes), gives no further clue to its content.",
+   "summary_basis": "subjects",
    "title": "Yi jing",
    "updated": "2026-12-22",
    "year": 2006
@@ -27761,6 +30242,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language collection of Go games by Ōhira Shūzō, published by Kodansha in 1983.",
+   "summary_basis": "subjects",
    "title": "Ōhira Shūzō",
    "updated": "2026-12-22",
    "year": 1983
@@ -27880,6 +30363,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A new interpretation of the classic Go manual \"Xuanxuan qijing\", covering endgames and Go problems, by Yan Tianzhang and Wang Runan, published in 1988.",
+   "summary_basis": "subjects",
    "title": "《玄玄棋经》新解",
    "updated": "2026-12-22",
    "year": 1988
@@ -28539,6 +31024,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language biography of Go player Wu Qingyuan and his brothers, by Keiichi Kiriyama (Iwanami Shoten, 2005).",
+   "summary_basis": "subjects",
    "title": "吳清源とその兄弟",
    "updated": "2026-12-22",
    "year": 2005
@@ -28654,6 +31141,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a Chinese-language study of how to apply the joseki developed by Go Seigen, by Guo Tisheng, published in 1988.",
+   "summary_basis": "title",
    "title": "吴清源定式的运用",
    "updated": "2026-12-22",
    "year": 1988
@@ -28806,6 +31295,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a Chinese-language book on the five great essentials (key principles) of Go, by Xun Xu, published in 1991.",
+   "summary_basis": "title",
    "title": "围棋五大要诀",
    "updated": "2026-12-22",
    "year": 1991
@@ -29261,6 +31752,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language book by Takahashi Kazu (Kodansha, 2002) about female professional Go players (joryū kishi), with a biographical focus.",
+   "summary_basis": "subjects",
    "title": "女流棋士",
    "updated": "2026-12-22",
    "year": 2002
@@ -29385,6 +31878,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a Chinese-language book on the essentials and conception of Go openings (fuseki), by Yulin Wu, published in 1988.",
+   "summary_basis": "title",
    "title": "布局要领与构思",
    "updated": "2026-12-22",
    "year": 1988
@@ -29737,6 +32232,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be an illustrated explanation of Go maxims (qijue) by Shi Xiangxia, published in Chinese in 1990.",
+   "summary_basis": "title",
    "title": "施襄夏棋诀图释",
    "updated": "2026-12-22",
    "year": 1990
@@ -29787,6 +32284,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language history of Go in the Shōwa era by Noriyuki Nakayama (Iwanami Shoten, 2003), covering tournaments and joseki.",
+   "summary_basis": "subjects",
    "title": "昭和囲碁風雲錄",
    "updated": "2026-12-22",
    "year": 2003
@@ -29980,6 +32479,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A Japanese-language book on Go players and artificial intelligence, titled 'Go Players and AI', by Wang Mingwan (Iwanami Shoten, 2018).",
+   "summary_basis": "subjects",
    "title": "棋士とAI",
    "updated": "2026-12-22",
    "year": 2018
@@ -30030,6 +32531,7 @@
    "sources": [
     "openlibrary"
    ],
+   "summary_checked": "2026-12-22",
    "title": "棋牌逍遥",
    "updated": "2026-12-22",
    "year": 1994
@@ -30405,6 +32907,8 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "Appears to be a selection of games by Ma Xiaochun, the Chinese professional player, published in Chinese in 1997.",
+   "summary_basis": "title",
    "title": "马晓春对局选",
    "updated": "2026-12-22",
    "year": 1997
@@ -30431,11 +32935,13 @@
    "sources": [
     "openlibrary"
    ],
+   "summary": "A collection of Go games by Go Seigen, titled \"Devil, Brilliant and Demon Moves\" in English, published in 1988.",
+   "summary_basis": "subjects",
    "title": "鬼手,妙手,魔手",
    "updated": "2026-12-22",
    "year": 1988
   }
  ],
- "count": 1126,
+ "count": 1177,
  "generated": "2026-12-22"
 }
