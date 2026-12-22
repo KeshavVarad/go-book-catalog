@@ -1,13 +1,15 @@
 id,title,subtitle,authors,translators,language,publisher,year,isbn13,format,pages,level,topics,in_print,n_offers,lowest_price,currency,lowest_price_seller,lowest_price_url,refs
+k-23059cea1794,100 Challenging Go Problems,,Nihon Ki-in,,eng,Yutopian Enterprises,1995,,paperback,210,,tsumego,False,1,20,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=3,
 isbn-9780964184749,100 challenging Go problems for 100 days of study,,Nihon Kiin,,eng,Yutopian Enterprises,1995,9780964184749,,210,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19227808W
 k-c0122fff2dae,1001 Life-and-Death Problems,,Richard Bozulich,,eng,Kiseido,,,,,kyu,tsumego; life and death,,1,27,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K72
-isbn-9781889554921,21st century new openings,,Kim Sung-Rae,,eng,Yutopian Enterprises,2008,9781889554921,,380,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL16129869W
+isbn-9781889554921,21st century new openings,,Kim Sung-Rae; Sung-Rae Kim,,eng,Yutopian Enterprises,2008,9781889554921,paperback,380,,fuseki,True,1,15.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,openlibrary=https://openlibrary.org/works/OL16129869W
+k-ff27dd9f9ea5,"21st Century New Openings, Vol. 2",,Sung-Rae Kim,,eng,Yutopian Enterprises,2010,,paperback,400,,fuseki,False,1,16.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 isbn-9784906574117,38 basic joseki,,Kiyoshi Kosugi; Kosugi K. Six-Dan; James Davies; Kosugi Kiyoshi,,eng,Ishi Press,1973,9784906574117,,245,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL35358078W
 k-40b5b910a116,501 Opening Problems,,Rob van Zeijst; Richard Bozulich,,eng,Kiseido,,,,,kyu,fuseki; problems,,2,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K71
 k-c4d859e240db,501 Tesuji Problems,,Richard Bozulich,,eng,Kiseido,,,,,kyu,tesuji; problems,,2,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K74
 isbn-9780964184718,A compendium of trick plays,,Nihon Kiin,,eng,Yutopian Enterprises,1995,9780964184718,,220,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL19060744W
-isbn-9781889554983,A Journey in Search of the Origins of Go,,Shirakawa Masayoshi,,eng,Yutopian Enterprises,2005,9781889554983,,244,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8907783W
-isbn-9781889554914,A Scientific Introduction to Go,,Yang Yu-Chia,,eng,Yutopian Enterprises,2003,9781889554914,,288,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8907781W
+isbn-9781889554983,A Journey in Search of the Origins of Go,,Shirakawa Masayoshi,,eng,Yutopian Enterprises,2005,9781889554983,paperback,244,,history,False,1,19.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL8907783W
+isbn-9781889554914,A Scientific Introduction to Go,,Yang Yu-Chia; Yu-Chia Yang,,eng,Yutopian Enterprises,2003,9781889554914,paperback,288,,fundamentals,False,1,24.04,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL8907781W
 k-18bfeef2a67b,A Survey of the Basic Tesujis,,Rob van Zeijst; Richard Bozulich,,eng,Kiseido,,,,,dan,tesuji,,1,24,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K85
 isbn-9784906574810,Adictionary of modern Fuseki,,,,eng,Kiseido,2004,9784906574810,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19841915W
 k-2a210966e44a,AI Horizon,,,,eng,AI Horizon,2001,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL45619443W
@@ -20,26 +22,37 @@ k-1b298160c56d,Attacking and Defending Moyos,,Rob van Zeijst; Richard Bozulich,,
 isbn-9788956602110,Baduk made fun and easy,,Chi-hyŏng Nam,,eng,EunHaeng NaMu,2007,9788956602110,,207,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL16696183W
 isbn-9784906574025,Basic techniques of go,,"Haruyama Isamu; Nagahara Yoshiaki; Haruyama, Isamu; Yoshiaki Nagahara; Isamu Haruyama",,eng,Kiseido Publishing Company,2002,9784906574025,,172,beginner,beginner; tesuji; endgame,,2,8.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K02 openlibrary=https://openlibrary.org/works/OL7058483W
 isbn-9781444132069,Be A Master At Go,,Charles Matthews,,eng,McGraw-Hill,2010,9781444132069,,240,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL17544902W
-isbn-9781889554228,Beauty and the beast,,Shen Guosun,,eng,Yutopian,1996,9781889554228,,172,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL631347W
+isbn-9781889554228,Beauty and the beast,,Shen Guosun,,eng,Yutopian,1996,9781889554228,paperback,172,,middle game,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL631347W
 isbn-9781462907564,Beginning Go,,Peter Shotwell; Susan Long,,eng,Tuttle Pub.,2008,9781462907564,,160,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5821330W
 isbn-9781889554174,Capturing Stones Sacrifice Techniques,,Yutopian Enterprises,,eng,Yutopian Enterprises,1999,9781889554174,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8907770W
+isbn-9780978887438,Catching Scent of Victory,,O. Rissei,,eng,Hinoki Press,2007,9780978887438,paperback,,,middle game,,1,45.62,USD,Mooney's bookstore (AbeBooks),https://www.abebooks.com/book-search/publisher/hinoki-press/,abebooks=https://www.abebooks.com/book-search/publisher/hinoki-press/
 isbn-9780978887452,Changing one's conceptions,,Shuzo Awaji,,eng,Hinoki Press,2007,9780978887452,,262,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL24253853W
 isbn-9781889554433,Cho Hun-hyeon's lectures on go techniques,,Hun-Hyeon Cho,,eng,Yutopian Enterprises,1996,9781889554433,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL636860W
+k-eb4fe3e74033,"Cho Hun-Hyun's Lectures on the Opening, Vol. 1",,Cho Hun-hyeon,,eng,Yutopian Enterprises,2005,,paperback,218,,fuseki,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
 isbn-9780470274668,Computer game-playing,,M. A. Bramer,,eng,Halsted Press,1983,9780470274668,,306,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL18230528W
-isbn-9781889554150,Connecting stones,,"Wu, Piao.; Piao Wu",,eng,Yutopian Enterprises,1996,9781889554150,,241,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL16975574W
+isbn-9781889554150,Connecting stones,,"Wu, Piao.; Piao Wu; Wu Piao; Yu Xing",,eng,Yutopian Enterprises,1996,9781889554150,paperback,241,,endgame; middle game; tesuji; joseki,False,2,17.5,USD,allbookstores.com,https://www.allbookstores.com/Winning-Won-Game-Volume-Seigen/9781889554150,amazon=https://www.amazon.com/Winning-Won-Game-Seigens-Lectures/dp/1889554154 openlibrary=https://openlibrary.org/works/OL16975574W
 isbn-9780923891213,Contender Joseki Tutor,,Ishi Press International,,eng,Ishi Press International,1996,9780923891213,,384,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9637861W
 isbn-9784906574698,Cosmic Go,,Sangit Chatterjee; Yang Huiren,,eng,Kiseido Publishing Co,1999,9784906574698,,176,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9039094M
 k-a51b256114d4,Cosmic Go: A Guide to Four-Stone Handicap Games,,Yang Huiren; Sangit Chatterjee,,eng,Kiseido,1999,,,174,kyu,handicap,,2,16.5,EUR,Schaak en Go,https://www.schaakengo.nl/en/go/books/entertainment/cosmic-go-a-guide-to-four-stone-handicap-games,kiseido_code=K69 niggemann=https://www.niggemann.com/en/cosmic-go.html
 isbn-9781889554877,"Dict. of Basic Fuseki, Vol. 1",,Kaiho Rin,,eng,Yutopian Enterprises,2004,9781889554877,,216,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9856031W
+k-0e3a058d52cd,Dictionary of Basic Fuseki 1,,Rin Kaiho,,eng,Yutopian Enterprises,2004,,paperback,216,,fuseki,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+k-dbf2e9b71716,Dictionary of Basic Fuseki 2,,Rin Kaiho,,eng,Yutopian Enterprises,2005,,paperback,510,,fuseki,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+k-8d1f63b248a1,Dictionary of Basic Fuseki 3,,Rin Kaiho,,eng,Yutopian Enterprises,2008,,paperback,221,,fuseki,False,1,18.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+k-dc8ed28f3931,Dictionary of Basic Fuseki 4,,Rin Kaiho,,eng,Yutopian Enterprises,2010,,paperback,290,,fuseki,True,1,18.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 isbn-9784906574223,Dictionary of basic joseki,,"Yoshio Ishida; Ishida, Yoshio",,eng,Japan Publications Trading Co,2002,9784906574223,,,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL5531133W
 isbn-9784906574216,"Dictionary of Basic Joseki, Vol. 1 (Intermediate to Advanced Go Books)",,Yoshio Ishida,,eng,Kiseido Publishing Co,1998,9784906574216,,268,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL7746647W
 k-1235800e8d14,Elementary go series,,,,eng,Ishi Press,1973,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22483543W
 isbn-9784871870245,Enclosure josekis,,"Takemiya, Masaki",,eng,Ishi Press,1983,9784871870245,,216,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5312799W
-isbn-9781889554471,Essential joseki,,"Rui, Naiwei.",,eng,Yutopian,1998,9781889554471,,228,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL649564W
+isbn-9781889554471,Essential joseki,,"Rui, Naiwei.; Rui Naiwei",,eng,Yutopian,1998,9781889554471,paperback,228,,joseki,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL649564W
+isbn-9781889554266,Even Game Joseki,,Nihon Ki-in; Kawamoto Noboru,,eng,Yutopian Enterprises,2003,9781889554266,paperback,232,,joseki,,2,3.5,USD,World of Books (AbeBooks),https://www.abebooks.com/book-search/publisher/yutopian-enterprises/,openlibrary=https://openlibrary.org/works/OL9856028W
 isbn-9780965223546,EZ-go,,Bruce Wilcox,,eng,Ki Press,1996,9780965223546,,273,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL3368466W
 k-03a87c83fe01,Fight Like a Pro: The Secrets of Kiai,,Rob van Zeijst; Richard Bozulich,,eng,Kiseido,,,,,kyu,middle game; fighting,,1,27,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K78
 isbn-9780964184732,Fighting ko,,Chiang Chin,,eng,Yutopian Enterprises,1995,9780964184732,,146,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2454418W
+k-456fd9abd27d,Fighting Ko,,Jin Jiang,,eng,Yutopian Enterprises,1995,,paperback,146,,ko,False,1,12.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+k-9f1137f9fc9c,Fuseki - Volume Two,,Nihon Ki-in,,eng,Yutopian Enterprises,2000,,paperback,252,,fuseki,False,1,21.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=3,
 isbn-9781889554235,Fuseki small encyclopedia,,"Craig R. Hutchinson; The Nihon Ki-in; Hutchinson, Craig Fujisawa Kazunari",,eng,Yutopian Enterprises,2000,9781889554235,,252,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL18587459W
+k-b09b42d213dc,Galactic Go - Vol. 1,,Chatterjee Sangit; Huiren Yang,,eng,Yutopian Enterprises,2000,,paperback,260,,middle game,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
+k-962e670a0040,Galactic Go - Vol. 2,,Chatterjee Sangit; Huiren Yang,,eng,Yutopian Enterprises,2002,,paperback,204,,middle game,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
 isbn-9780804802024,Game of Go,,"Arthur Smith; Smith, Arthur",,eng,Charles E. Tuttle Company,1963,9780804802024,,246,,,,3,,,,,openlibrary=https://openlibrary.org/works/OL18079469W
 isbn-9781858687223,Game Of Go,,Matthew MacFadyen,,eng,Carlton Books,2002,9781858687223,,128,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL8861641W
 isbn-9784906574605,Get strong at attacking,,Richard Bozulich,,eng,Kiseido,2000,9784906574605,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL27275010W
@@ -56,7 +69,6 @@ k-80d664862d59,Get Strong at Life and Death,,Richard Bozulich,,eng,Kiseido,,,,,k
 k-a41f6124cba1,Get Strong at Tesuji,,Richard Bozulich,,eng,Kiseido,,,,,kyu,tesuji; problems,,1,15,USD,Kiseido,http://www.yk.rim.or.jp/~kiseido/go_books.htm,kiseido_code=K56
 k-6465b2897000,Get Strong at the Endgame,,Richard Bozulich,,eng,Kiseido,,,,,kyu,endgame; problems,,2,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K57
 k-b83eb209a5b8,Get Strong at the Opening,,Richard Bozulich,,eng,Kiseido,,,,,kyu,fuseki; problems,,2,15,USD,Kiseido,http://www.yk.rim.or.jp/~kiseido/go_books.htm,kiseido_code=K51
-isbn-9781510722972,Ghost Island and the Mystery of Charmander,,Ken A. Moore,,eng,"Skyhorse Publishing Company, Incorporated",2016,9781510722972,,236,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL25051348W
 isbn-9780071429771,Go,,"Matthews, Charles Ph. D.",,eng,McGraw-Hill,2004,9780071429771,,224,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL17435549M
 isbn-9780804834759,Go,More Than a Game,Peter Shotwell,,eng,Tuttle Pub.,2003,9780804834759,,192,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15118903W
 isbn-9780811707404,Go,,D. Brine Pritchard,,eng,Stackpole Books,1973,9780811707404,,216,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4034156W
@@ -65,9 +77,8 @@ isbn-9780486206134,Go and Go-Moku,,Edward Lasker,,eng,Dover Pub.,1960,9780486206
 k-65e721404795,"Go and go-moku, the oriental board games",,Edward Lasker,,eng,Dover Publications,1960,,,215,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4971734W
 k-fe74fda7b5c5,"Go and go-moku, the oriental board games and their American versions",,Edward Lasker,,eng,A. A. Knopf,1934,,,212,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4971735W
 isbn-9780804836883,Go basics,concepts and strategies for new players,Peter Shotwell,,eng,Tuttle Pub.,2005,9780804836883,,157,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL25383956W
-isbn-9781453851258,Go by Example,,Neil Moffatt,,eng,CreateSpace Independent Publishing Platform,2010,9781453851258,,120,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL39857682W
-isbn-9780870401664,Go for beginners,,Iwamoto Kaoru; Kaoru Iwamoto,,eng,Pantheon Books,1972,9780870401664,,150,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL11116062W
-isbn-9781889554747,Go for kids,,Milton N. Bradley,,eng,Yutopian Enterprises,2001,9781889554747,,250,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5858968W
+isbn-9780870401664,Go for beginners,,Iwamoto Kaoru; Kaoru Iwamoto,,eng,Pantheon Books,1972,9780870401664,paperback,150,beginner,beginner,,1,,,,,openlibrary=https://openlibrary.org/works/OL11116062W
+isbn-9781889554747,Go for kids,,Milton N. Bradley,,eng,Yutopian Enterprises,2001,9781889554747,paperback,250,beginner,beginner,False,1,18.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL5858968W
 isbn-9784805310700,Go Fundamentals,,Shigemi Kishikawa,,eng,Tuttle Publishing,2009,9784805310700,,128,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL7389703W
 k-dd113939a243,Go game for beginners,,Haruko Kambayashi,,eng,Japan Publications Trading Co.,1964,,,62,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL7380463W
 isbn-9780520276321,Go Nation,,Marc L. Moskowitz,,eng,University of California Press,2013,9780520276321,,208,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL21059851W
@@ -79,6 +90,7 @@ isbn-9780571099559,Go; a guide to the game,,D. Brine Pritchard,,eng,Faber and Fa
 k-428a4c608c00,Go; the world's most fascinating game,,Nihon Kiin.,,eng,,1973,,,,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL7036888W
 k-9fefee00aa7d,Goh or wei chi,,Horace F. Cheshire,,eng,The author,1911,,,157,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL18095948W
 isbn-9781889554006,Golden Opportunities,,Yutopian Enterprises,,eng,Yutopian Enterprises,1996,9781889554006,,309,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8907771W
+k-8485c2805272,Golden Opportunities,,Rin Kaiho,,eng,Yutopian Enterprises,1996,,paperback,308,,,False,1,20.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
 isbn-9784818202283,Graded go problems for beginners,,Kano Yoshinori,,eng,Nihon Ki-in,1985,9784818202283,,226,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL19853267W
 isbn-9784871871044,Graded go problems for beginners,,Yoshinori Kanō,,eng,Ishi Press International [distributor],1985,9784871871044,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4849256W
 k-286ce40ded31,"Graded Go Problems for Beginners, Vol. 1",,Kano Yoshinori,,eng,Kiseido,,,,,beginner,beginner; tsumego,,3,6.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K46
@@ -93,12 +105,20 @@ k-7f876fc73c6a,"Graded Go Problems for Dan Players, Volume Six: 300 Joseki Probl
 k-949512f02751,"Graded Go Problems for Dan Players, Volume Three: 300 Joseki Problems 1-dan to 3-dan",,Richard Bozulich,,eng,Kiseido,,,,,dan,joseki; problems,,1,27,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K63
 k-70be3e41fa0d,"Graded Go Problems for Dan Players, Volume Two: 300 Tesuji Problems 5-kyu to 3-dan",,Richard Bozulich,,eng,Kiseido,,,,,kyu,tesuji; problems,,1,27,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K62
 isbn-9788996527015,Han'guk kojŏn paduk si,,Chong-min Kwak; Sang-dŏk Kim,,eng,Hyŏnja ŭi Tol,2010,9788996527015,,121,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22368064W
+k-4cc34326ce1c,Handbook of Go,,Nihon Ki-in,,eng,Yutopian Enterprises,2000,,paperback,236,,handbook,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
+isbn-9781889554280,Handbook of Handicap Go: Analysis of Nine Through Three Stone Handicap Game Patterns,,Nihon Ki-In,,eng,Yutopian Enterprises,2002,9781889554280,paperback,,,handicap,,1,3.5,USD,World of Books (AbeBooks),https://www.abebooks.com/book-search/publisher/yutopian-enterprises/,
+k-be8d3f851006,Handbook of Joseki,,Kawamoto Noboru,,eng,Yutopian Enterprises,2001,,paperback,232,,joseki,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 k-d38cc5f00d1e,Handicap go,,Yoshiaki Nagahara,,eng,Ishi Press,1982,,,199,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5674890W
 k-a80b9a7615f4,Handicap-Go Strategy and the Sanrensei Opening,,Rob van Zeijst; Richard Bozulich,,eng,Kiseido,,,,,kyu,handicap; fuseki,,1,22,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K82
 k-e31f057af617,How to play go,,"Takagawa, Shūkaku",,eng,,1956,,,130,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843792W
 isbn-9781889554020,Igo Hatsuyo-ron,,Inoue Dosetsu Inseki,,eng,Yutopian Enterprises,1996,9781889554020,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL650104W
+k-f3aeb50bd8d1,Igo Hatsuyo-ron 1,,Inoue Dosetsu Inseki,,eng,Yutopian Enterprises,1996,,paperback,196,,history; classics,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 isbn-9784906574100,In the beginning,,Ikuro Ishigure; Ishigure Ikuro,,eng,Ishi Press,1973,9784906574100,,152,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL7110946W
+k-704ce43f460c,In the Beginning: The Opening in the Game of Go (Elementary Go Series),,,,eng,Ishi Press,1973,,paperback,,,fuseki; opening,,1,12.99,USD,HPB Inc. (AbeBooks),https://www.abebooks.com/title/elementary-go-series,
+k-8bdad4da4f78,Ingenious Life & Death Puzzles 1,,YiLun Yang,,eng,Yutopian Enterprises,1996,,paperback,224,,tsumego; life and death,False,1,17.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+k-77765d9f32e0,Ingenious Life & Death Puzzles 2,,YiLun Yang,,eng,Yutopian Enterprises,1997,,paperback,214,,tsumego; life and death,False,1,17.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 isbn-9781889554396,Intermediate level power builder,,Runan Wang; Yutopian Enterprises,,eng,Yutopian,1997,9781889554396,,153,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL635054W
+isbn-9781889554402,"Intermediate Level Power Builder, Vol. 2",,Wang Runan,,eng,Yutopian Enterprises,2003,9781889554402,paperback,,,middle game,,1,3.5,USD,World of Books (AbeBooks),https://www.abebooks.com/book-search/publisher/yutopian-enterprises/,
 k-ad56c7cc58c7,Invincible,,Shūsaku Honʼinbō,,eng,Kiseido,1982,,,420,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5553943W
 isbn-9788888848792,Invitation to Go,,John Fairbairn,,eng,Dover Publications,1977,9788888848792,,96,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL2432083W
 k-078e2b2559ca,"Japanese game of ""Go""",,Fukumensi Mihori,,eng,"Board of Tourist Industry, Japanese Government Railway",1939,,,76,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL7642530W
@@ -108,38 +128,52 @@ isbn-9781932001471,Kamakura,,John Fairbairn,,eng,Slate & Shell,2009,978193200147
 k-53ed2766d115,Kato's attack and kill,,"Katō, Masao",,eng,Ishi Press,1978,,,215,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4813978W
 isbn-9780964184701,Killer of go,,"Sakata, Eio",,eng,Yutopian Enterprises,1994,9780964184701,,238,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450066W
 isbn-9789573250357,La Joueuse de go,,Shan Sa,,eng,Distributed by Random House,2002,9789573250357,,290,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL7923589W
-isbn-9780964184794,La mieux aimée,,Abe Yoshiteru,,eng,Fayard,1996,9780964184794,,257,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL646225W
-isbn-9781453632895,Learn to Play Go,,Janice Kim,,eng,Ishi Press International,1995,9781453632895,,197,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8802128W
+isbn-9780964184794,La mieux aimée,,Abe Yoshiteru; Yoshiteru Abe,,eng,Fayard,1996,9780964184794,paperback,257,,middle game,,2,4.2,USD,Red's Corner LLC (AbeBooks),https://www.abebooks.com/book-search/publisher/yutopian-enterprises/,openlibrary=https://openlibrary.org/works/OL646225W
+isbn-9781453632895,Learn to Play Go,,Janice Kim,,eng,Ishi Press International,1995,9781453632895,paperback,197,beginner,beginner,,1,6.52,USD,AbeBooks used seller,https://www.abebooks.com/book-search/publisher/ishi-press-international/,openlibrary=https://openlibrary.org/works/OL8802128W
+k-0f7f776d39e3,Lectures on Go Techniques - Vol. 3,,Cho Hun-hyeon,,eng,Yutopian Enterprises,2013,,paperback,219,,tesuji; middle game,False,1,19.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
+k-ab655c7d0d74,Lectures on Go Techniques 1,,Cho Hun-hyeon,,eng,Yutopian Enterprises,1998,,paperback,222,,tesuji,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
+k-a5a88a46fcd6,"Lectures on Go Techniques, Vol. 2",,Cho Hun-hyeon,,eng,Yutopian Enterprises,2009,,paperback,218,,tesuji; middle game,False,1,19.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 isbn-9781889554525,Lee Changho's (Yi Chang-ho) novel plays and shapes,,Chʻang-ho Yi,,eng,Yutopian Enterprises,2000,9781889554525,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6222096W
+k-ca17e1fd5c05,Lee Changho's Novel Plays and Shapes - Vol. I,,Lee Chang-ho,,eng,Yutopian Enterprises,2000,,paperback,230,,middle game,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
 isbn-9783940563057,Lessons in the fundamentals of go,,Kageyama Toshiro; Toshiro Kageyama; Toshirō Kageyama,,eng,Kiseido Publishing Co,1996,9783940563057,,244,beginner,beginner,,1,15,USD,Kiseido,http://www.yk.rim.or.jp/~kiseido/go_books.htm,kiseido_code=K28 openlibrary=https://openlibrary.org/works/OL6474400W
 k-8dfb1e3028d2,Lessons in the Fundamentals of Go,,Kano Yoshinori,,eng,Kiseido,,,,,beginner,beginner; fundamentals,,1,25,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K28
+isbn-9784871870283,Lessons in the Fundamentals of Go,,Kageyama,,eng,Ishi Press,1978,9784871870283,paperback,268,,fundamentals,,0,,,,,
 isbn-9784906574131,Life and death,,"Davies, James; James Davis",,eng,Ishi Press,1975,9784906574131,,159,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8018514W
 isbn-9798433788374,Life and Death Go Problems for 10-11 Kyu. You Won't Get Dumber While Thinking,,Mateusz Surma,,eng,Independently Published,2022,9798433788374,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL28909040W
 isbn-9798433773127,Life and Death Go Problems for 12-14 Kyu. You Won't Get Dumber While Thinking,,Mateusz Surma,,eng,Independently Published,2022,9798433773127,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL28910778W
 isbn-9798433160774,Life and Death Go Problems for 18-20 Kyu. You Won't Get Dumber While Thinking,,Mateusz Surma,,eng,Independently Published,2022,9798433160774,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL28852704W
+k-60ac397c01d2,Magic of Placements,,Nihon Ki-in,,eng,Yutopian Enterprises,2009,,paperback,328,,middle game,False,1,10.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
 isbn-9784906574735,Making good shape,,Rob van Zeijst; Richard Bozulich,,eng,Kiseido,2002,9784906574735,,,kyu,shape; middle game,,2,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K73 openlibrary=https://openlibrary.org/works/OL19813055W
-isbn-9780964184787,Master go in ten days,,Xu Xiang,,eng,Yutopian Enterprises,1996,9780964184787,,172,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL631306W
+isbn-9780964184787,Master go in ten days,,Xu Xiang; Jin Jiang Zheng,,eng,Yutopian Enterprises,1996,9780964184787,paperback,172,,beginner,False,2,21.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL631306W
 isbn-9781568810300,Mathematical go,,Elwyn R. Berlekamp; David Wolfe,,eng,A.K. Peters,1994,9781568810300,,234,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL3952409W
 isbn-9781568810324,Mathematical go,,,,eng,A K Peters Ltd,1997,9781568810324,,256,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL16931275W
 isbn-9780923891756,Modern Joseki and Fuseki,,"Sakata, Eio; Sakata Eio",,eng,The Ishi Press,1970,9780923891756,,175,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9179803W
+k-acd9c9f059a1,"Modern Joseki and Fuseki, Vol. 1",,Sakata Eio,,eng,Ishi Press,2007,,paperback,175,,joseki; fuseki,,1,19.95,USD,USCF Sales,https://www.uscfsales.com/products/parallel-fuseki-modern-joseki-and-fuseki-volume-1,
+k-18bfd3c88798,New Go Proverbs Illustrated,,Milton N. Bradley,,eng,Yutopian Enterprises,2006,,paperback,140,,proverbs,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
 isbn-9780964184725,Nie Weiping on go,,Wei-pʻing Nieh,,eng,Yutopian Enterprises,1995,9780964184725,,197,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2462351W
+k-713e04198886,Nie Weiping on Go,,Nie Weiping,,eng,Yutopian Enterprises,1995,,paperback,197,,middle game,False,1,20,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=3,
 k-4048bd1cbb80,Nihon-no go  =,,,,eng,Nihon Ki-in,1970,,,47,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL17910512M
 k-e0186d36f30a,Opening and Middle Game Go Problems for Kyu Players,,Richard Bozulich,,eng,Kiseido,,,,,kyu,problems; middle game; fuseki,,1,27,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K86
 k-93b322bbbeac,Opening Theory Made Easy,,Kano Yoshinori,,eng,Kiseido,,,,,kyu,fuseki; shape,,1,22,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K36
 isbn-9781939663436,Petit traité invitant à la découverte de l'art subtil du go,,Georges Perec; Pierre Lusson; Jacques Roubaud; Peter Consenstein,,eng,Wakefield Press,1986,9781939663436,,153,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15048234W
 isbn-9784871870450,"Positional judgment, high-speed game analysis",,Chiʻi-hun Cho,,eng,Kiseido,1990,9784871870450,,184,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4814595W
-isbn-9781889554082,Pro-pro handicap go,,Nihon Kiin,,eng,Yutopian Enterprises,1997,9781889554082,,220,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL18277760W
+k-42459b854234,"Power Builder, Vol. 1",,RuNan Wang,,eng,Yutopian Enterprises,1997,,paperback,150,,middle game,True,1,17.0,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+k-59a068eb2745,"Power Builder, Vol. 2",,RuNan Wang,,eng,Yutopian Enterprises,1997,,paperback,148,,middle game,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
+isbn-9781889554082,Pro-pro handicap go,,Nihon Kiin; Nihon Ki-in,,eng,Yutopian Enterprises,1997,9781889554082,paperback,220,,handicap,False,2,21.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,openlibrary=https://openlibrary.org/works/OL18277760W
+isbn-9781889554242,"Proverbs (The Handbook Series) (Nihon Ki-In Handbook, Vol. 1)",,Max Golem,,eng,Yutopian Enterprises,1999,9781889554242,paperback,,,proverbs,,1,6.56,USD,ThriftBooks-Reno (AbeBooks),https://www.abebooks.com/book-search/publisher/yutopian-enterprises/,
 isbn-9781544096322,Punishing and Correcting Joseki Mistakes,,Mingjiu Jiang; Adam Miller,,eng,CreateSpace Independent Publishing Platform,2017,9781544096322,,126,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL41074124W
+k-22c97ce61512,Pure and Simple: Takao's Astute Use of Brute Force,,Takao Shinji,,eng,Hinoki Press,,,paperback,,,middle game,,1,79.95,USD,Broad Street Books (AbeBooks),https://www.abebooks.com/book-search/publisher/hinoki-press/,
 isbn-9784871870290,Reducing territorial frameworks,,"Fujisawa, Hideyuki",,eng,Ishi Press,1986,9784871870290,,200,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843849W
-isbn-9781889554358,Rescue and capture,,Yutopian Enterprises; I-Lun Yang; Yilun Yang,,eng,Yutopian Enterprises,1997,9781889554358,,163,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23715713W
-k-1b0d5e7a612b,Six roads from Abilene: some personal recollections of Edgar Eisenhower,,Edgar Eisenhower,,eng,Wood & Reber,1960,,,132,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL7341311W
+isbn-9781889554358,Rescue and capture,,Yutopian Enterprises; I-Lun Yang; Yilun Yang; YiLun Yang,,eng,Yutopian Enterprises,1997,9781889554358,paperback,163,,life and death,False,1,13.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL23715713W
 isbn-9781889554273,Star Point Joseki,,Kawamoto Noboru,,eng,Yutopian Enterprises,2001,9781889554273,,232,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL8907777W
+k-27cc5ff7c64f,Step Up to a Higher Level,,Abe Yoshiteru,,eng,Yutopian Enterprises,2004,,paperback,155,,middle game,False,1,19.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 isbn-9781462904631,Steppingstones to Go,,Shigemi Kishikawa,,eng,Tuttle Publishing,1965,9781462904631,,159,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL7389704W
 k-fdbad613a702,Strategic concepts of go,,Yoshiaki Nagahara,,eng,Ishi Press,1972,,,140,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5674891W
 isbn-9781889554501,Strategic fundamentals in Go,,"Guo, Tisheng.",,eng,Yutopian Enterprises,1999,9781889554501,,167,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5618790W
 isbn-9784871870122,Tesuji,,"Davies, James",,eng,Ishi Press,1975,9784871870122,,199,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843800W
-isbn-9780964184756,Tesuji and anti-suji of go,,"Sakata, Eio",,eng,Yutopian Enterprises,1995,9780964184756,,224,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450075W
+isbn-9780964184756,Tesuji and anti-suji of go,,"Sakata, Eio; Eio Sakata",,eng,Yutopian Enterprises,1995,9780964184756,paperback,224,,tesuji,False,1,20,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=3,openlibrary=https://openlibrary.org/works/OL2450075W
 isbn-9784906574070,The 1971 Honinbo tournament,,Iwamoto Kaoru; James C. Davies,,eng,Kiseido Publishing Company,1972,9784906574070,,208,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6915572W
+k-0d4f36e86336,The Art of Go Series 2,,Wu Dingyuan; Yu Xing,,eng,Yutopian Enterprises,,,paperback,193,,tesuji,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 k-4caf87b11107,The Basic of Life and Death,,Rob van Zeijst; Richard Bozulich,,eng,Kiseido,,,,,dan,life and death; tsumego,,1,24,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K84
 k-2e1ba586f359,The Basics of Go Strategy,,Richard Bozulich,,eng,Kiseido,,,,,kyu,strategy,,2,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/e-books/,kiseido_code=K75
 isbn-9780806927299,The Book of Go,,William S. Cobb,,eng,Sterling,2002,9780806927299,,128,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL8451810W
@@ -155,12 +189,12 @@ k-c9981c38dc58,"The Elementary Go Series, Volume Six: The Endgame",,,,eng,Kiseid
 k-03efec4a5a97,"The Elementary Go Series, Volume Three: Tesuji",,,,eng,Kiseido,,,,,kyu,tesuji,,3,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/app.htm,kiseido_code=K12
 k-cfe4d3e37cea,"The Elementary Go Series, Volume Two: 38 Basic Josekis",,,,eng,Kiseido,,,,,kyu,joseki,,3,9.99,USD,Kiseido e-Book,https://kiseidopublishing.com/app.htm,kiseido_code=K11
 isbn-9784871870153,"The Endgame (Elementary Go Series, Vol 6)",,Tomoko Ogawa,,eng,Ishi Pr,1990,9784871870153,,211,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL4918878W
-isbn-9781571312587,The frog run,,"Elder, John",,eng,Milkweed Editions.,2001,9781571312587,,146,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2717163W
 isbn-9789971492595,The game of wei-chi,,Daniele Pecorini; Tong Shu,,eng,Graham Brash,1929,9789971492595,,128,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL33213129W
 isbn-9784871870351,The Great Joseki Debate,,Honda Kunihisa,,eng,Ishi Press International,1992,9784871870351,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9954471W
+isbn-9780978887421,The Heart of Go Discovery 1: Perceiving the Direction of Play,,Kobayashi Satoru,,eng,Hinoki Press,,9780978887421,paperback,,,middle game,,1,125.0,USD,mountain (AbeBooks),https://www.abebooks.com/book-search/publisher/hinoki-press/,
 isbn-9780964479623,The Korean Go Association's learn to play go,,"Jeong, Soo-hyun.",,eng,Good Move Pr,1995,9780964479623,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL1706199W
 isbn-9784871870412,The magic of go,,"Cho, Chʻi-hun",,eng,Ishi Press,1988,9784871870412,,174,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843810W
-isbn-9780923891770,The Middle game of Go,,"Sakata Eio; Sakata, Eio",,eng,Ishi Press,2007,9780923891770,,154,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450068W
+isbn-9780923891770,The Middle game of Go,,"Sakata Eio; Sakata, Eio",,eng,Ishi Press,2007,9780923891770,paperback,154,,middle game,,2,15.71,USD,Amazon,https://www.amazon.com/Middle-Game-Go-Ishi-Press/dp/0923891773,openlibrary=https://openlibrary.org/works/OL2450068W
 isbn-9784871870320,The power of the star-point,,"Takagawa, Shūkaku",,eng,Ishi Press,1988,9784871870320,,134,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843793W
 isbn-9780195014938,The Protracted Game,,Scott Boorman; Scott A. Boorman; Scott Archer Boorman,,eng,"Oxford University Press, USA",1971,9780195014938,,256,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL11613230W
 k-45fb28ca6eb9,The Second Book of Go,,Kano Yoshinori,,eng,Kiseido,2018,,,,beginner,beginner; strategy; tesuji; life and death; endgame,,1,24,USD,Kiseido,https://kiseidopublishing.com/book-details/,kiseido_code=K31
@@ -169,18 +203,24 @@ isbn-9781932001419,The style of Go Seigen,,Yuan Zhou,,eng,Slate & Shell,2008,978
 isbn-9781932001389,The style of Lee Changho,,Yuan Zhou,,eng,Slate & Shell,2007,9781932001389,,71,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19886060W
 isbn-9780804805728,The theory and practice of Go,,O. Korschelt; Samuel P. King; Samuel King; George Leckie,,eng,"Tuttle,Tokyo",1966,9780804805728,,269,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL176542W
 isbn-9780964184770,The thirty-six stratagems applied to go,,Hsiao-chʻun Ma,,eng,Yutopian,1996,9780964184770,,200,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15996362W
+k-dabe35576a04,The Torre Attack,,Eric Schiller,,eng,The Ishi Press,2012,,paperback,302,,opening,,1,19.5,EUR,Schachversand Niggemann (Antiquariat),https://www.schachversand.de/the_ishi_press.html,
 isbn-9784871871020,The Treasure Chest Enigma,a go miscellany,"Nakayama, Noriyuki",,eng,Ishi Press,1984,9784871871020,,191,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19769128W
 k-a8d6d12def53,The vital points of go,,"Takagawa, Shūkaku",,eng,Japanese Go Association,1958,,,244,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843797W
 isbn-9780743270748,The Way of Go,,Troy Anderson,,eng,"Simon & Schuster, Limited",2004,9780743270748,,256,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8453706W
 k-fbaed9fe29a2,The Way to Go,,Karl Baker,,eng,American Go Foundation,2008,,,,beginner,beginner; rules,,0,,,,,ymimports=https://www.ymimports.com/pages/how-to-play-go
 isbn-9781013512599,The world of Ki,,John D. Goodell,,eng,Riverside Research Press,1957,9781013512599,,215,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL7272100W
-isbn-9780934332255,Though silence,,Christopher Howell,,eng,L'Epervier Press,1981,9780934332255,,62,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL72893W
 k-c691434b6d10,Traditional art of baduk,,Kyong Sik Song,,eng,Traditional Baduk Association,2003,,,105,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2245717W
-isbn-9781889554365,Tricks in Joseki,,Yang Yilun,,eng,Yutopian Enterprises,2001,9781889554365,,163,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL8907779W
+isbn-9781889554365,Tricks in Joseki,,Yang Yilun; YiLun Yang,,eng,Yutopian Enterprises,2001,9781889554365,paperback,163,,joseki,False,1,14.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,openlibrary=https://openlibrary.org/works/OL8907779W
 isbn-9780875241463,Turbo gameworks,,Borland International,,eng,Borland International,1985,9780875241463,,143,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL22953516W
 isbn-9780964184763,Utilizing outward influence,,Chiang Chin,,eng,Yutopian Enterprises,1995,9780964184763,,140,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL2454419W
+k-3684e1f9656e,Utilizing Outward Influence,,Jin Jiang; Zao Zheng,,eng,Yutopian Enterprises,1995,,paperback,142,,middle game,False,1,20,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=3,
+k-12979b637571,Vital Points and Skillful Finesse for Sabaki,,Norimoto Yoda,,eng,Hinoki Press,2006,,paperback,,,sabaki; tesuji,,1,79.38,USD,"ABELARD (AbeBooks, Montolieu France)",https://www.abebooks.com/book-search/publisher/hinoki-press/,abebooks=https://www.abebooks.com/book-search/publisher/hinoki-press/
 isbn-9783631365045,Weigi,,Hubert Christian Ehalt; Luo Ti-Lun,,eng,"Lang GmbH, Internationaler Verlag der Wissenschaften, Peter",2002,9783631365045,,133,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23845915W
+k-b5cace2cb764,WeiQi In Culture 1,,SongSheng Wu,,eng,Yutopian Enterprises,2005,,paperback,83,,culture; history,False,1,12.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html,
 k-9220c994ccfe,What's your rating?,,Naoki Miyamoto,,eng,Ishi Press,1975,,,216,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6714551W
+k-b53594c22862,Whole Board Living Tesujis,,Chatterjee Sangit; Huiren Yang,,eng,Yutopian Enterprises,2004,,paperback,148,,tesuji,False,1,18.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=2,
+k-fc22b420c8d4,Winning A Won Game,,Go Seigen,,eng,Yutopian Enterprises,1998,,paperback,166,,endgame; middle game; game records,False,1,19.95,EUR,Schachversand Niggemann,https://www.niggemann.com/en/winning-a-won-game-18310.html,niggemann=https://www.niggemann.com/en/winning-a-won-game-18310.html
+k-c0c7202b490d,Winning A Won Game 2,,Go Seigen,,eng,Yutopian Enterprises,1998,,paperback,166,,endgame,False,1,18.5,EUR,Schachversand Niggemann,https://www.niggemann.com/en/yutopian.html?p=3,
 isbn-9781283262354,Winning Go,,Richard Bozulich; Peter Shotwell,,eng,Tuttle Publishing,2011,9781283262354,,256,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL20477388W
 isbn-9784805310724,Winning go,successful moves from the opening to the endgame,Peter Shotwell,,eng,Tuttle Pub.,2010,9784805310724,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15118904W
 isbn-9781889554075,Yang Yilun's ingenious life and death puzzles,,Yutopian Enterprises; Yilun Yang,,eng,Yutopian Enterprises,1997,9781889554075,,214,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL23715219W
@@ -208,7 +248,6 @@ isbn-9798672942483,圍棋戰聖,,Peter Hainzl,,eng,Independently Published,2020,
 k-dcf91e1d77e2,"""国手战""冠军论围棋",,聂卫平,,chi,Ren min ti yu chu ban she,1987,,,255,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44369486W
 isbn-9785986750040,10 zakonov Go i strategii,,M. G. Emelʹi︠a︡nov,,rus,Gotovai︠a︡ kniga,2011,9785986750040,,77,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL16450430W
 k-c1c513804f18,30-nen no kiseki,,,,jpn,Chūgoku Shinbunsha,1984,,,213,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL18815895W
-k-f3585bbd9928,A game of go,,Haskell Small,,und,F.E. Warren Music Service,1999,,,30,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL46985344W
 isbn-9784061807334,Aji no tsukikata neraikata,Aite no gyakuten wa ko shite tsuku (Igo kaigen shirizu),"Cho, Chi-hun; Cho, Chʻi-hun",,jpn,Kodansha,1984,9784061807334,,189,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843805W
 isbn-9784871870429,All About Life & Death,,Cho Chikun Nine-Dan,,und,Ishi Pr,1993,9784871870429,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9066440W
 isbn-9784871870344,All About Thickness,,Ishida Yoshio,,und,Ishi Pr,1990,9784871870344,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9066431W
@@ -274,17 +313,14 @@ isbn-9784906574230,"Dictionary of Basic Joseki, Volume 3",,,,und,,,9784906574230
 k-09de90ddd869,"Ding shi, bu ju shi yong ru men",,Kaihō Rin,,chi,Da fu shu ju,1979,,,202,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19943155M
 isbn-9787805482118,Dunhuang qi jing jian zheng,,Enyuan Cheng,,chi,Sichuan sheng xin hua shu dian fa xing,1990,9787805482118,,334,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL10210933W
 k-9c1b6ec95398,Dōsaku zenshū,,Dōsaku Honʼinbō,,jpn,Enkakusha,1933,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13776076W
-k-8cf896b452d9,Ege jōseki hakkutsu chōsa gaihō.,,,,jpn,Hiroshima-ken Kyōiku Iinkai,1978,,,32,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19540783M
 k-e65656d2a6b5,Ekiki ekihan,,Inshuku Hattori,,jpn,Suharaya Mohē ... [and 6 others],1809,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22120060W
 k-0ec70209e119,Ekisen,,Inseki Inoue,,jpn,Kitabatake Mohē,1800,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23517460W
 k-ab90e7dc0667,Ekizu,,Inseki Inoue,,jpn,Sūzandō,1800,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13776028W
 isbn-9789500426152,El maestro de Go,,川端康成,,spa,Emece Editores,2004,9789500426152,,205,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19565100W
 isbn-9780870403422,Elementary Go 2 ,,,,und,Japan Publications Trading Co,1992,9780870403422,,244,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL11062727M
 isbn-9787122181527,Er tong wei qi ji chu jiao cheng,,Bingtie Wu,,chi,Hua xue gong ye chu ban she,2013,9787122181527,,206,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL20655862W
-isbn-9781889554266,Even Game Joseki,,Nihon Ki-in,,und,Yutopian Enterprises,2003,9781889554266,,232,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL9856028W
 isbn-9787801702791,Fei bai ji hei,,Zhi Cheng,,chi,Dang dai Zhongguo chu ban she,2004,9787801702791,,497,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13337212W
 isbn-9784871870375,Forcing Moves,,Takagi Shoichi,,und,Ishi Press International,1996,9784871870375,,,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL9066435W
-k-3d297afce8cc,Fujimi Jōseki,,,,jpn,Komoro-shi Kyōiku Iinkai,1997,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32753410W
 isbn-9784415043357,Fujisawa Hideyuki,,"Fujisawa, Hideyuki",,jpn,Seibidō Shuppan,1982,9784415043357,,240,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843845W
 isbn-9784061449718,Fujisawa Hosai (Gendai igo taikei),,Hosai Fujisawa; Hōsai Fujisawa,,jpn,Kodansha,1980,9784061449718,,286,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15995812W
 k-3c2a7cdda892,Fuseki gairon,,Kensaku Segoe,,jpn,Sine nomine,1942,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL45969831W
@@ -351,7 +387,6 @@ isbn-9784532161033,Gouchi Shuko (Watakushi no rirekisho),,"Fujisawa, Hideyuki",,
 isbn-9784582841800,Gouchi shōgisashi no Edo,,Kōichi Masukawa,,jpn,Heibonsha,1998,9784582841800,,255,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL33611131W
 k-f4cc5bc67e16,Gu jin wei qi ming ju jian shang,,"Guo, Tisheng.",,chi,Ren min ti yu chu ban she,1982,,,370,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5618789W
 k-69c76f1b1b8e,Guan zi pu,,Bailing Guo,,chi,Zheng zhong shu ju,1963,,,484,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22828854W
-isbn-9784766921052,Habu Yoshiharu,,Junsei Oya,,jpn,Keibunsha,1994,9784766921052,,254,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9948235W
 k-c2a2d253313e,Hagi jōseki (sotobori chiku),,Yamaguchi-ken Kyōiku Zaidan,,jpn,Yamaguchi-ken Kyōiku Zaidan,2002,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23888616W
 k-1abd347ffc4e,Haichang er miao ji,,Xiping Fa,,chi,Tianjin shi gu ji shu dian,1987,,,498,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL33510264W
 isbn-9784480872500,Hajimete utsu go,,"Cho, Chʻi-hun",,jpn,Chikuma Shobō,1994,9784480872500,,206,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843809W
@@ -506,7 +541,6 @@ k-4ac391452555,Igozanmai,,Keiji Takahashi,,jpn,Kōseikaku,1938,,,376,,,,0,,,,,op
 isbn-9788971102565,Igŏt i Hangukhyŏng,,Sŭng-jun Kim,,kor,Tasan Chʻulpʻansa,2004,9788971102565,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23921520W
 k-43f211cd8fbb,Iki chūban senjutsu,,Makoto Katō,,jpn,Heibonsha,1947,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23606089W
 k-c30e7f79a0ea,Iki shintei Honʼinbō-ke hiden,,Yoshinori Murashima,,jpn,Nihon Kiin,1934,,,156,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23606087W
-k-9425d1dec8ca,"Inamura jōseki, Usui jōseki hakkutsu chōsa hōkoku",,Chiba-ken Bunkazai Sentā,,jpn,Chiba-ken Kyōiku Iinkai,1984,,,94,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22865934W
 k-5f5817a92de1,Ishida Yoshio,,"Ishida, Yoshio",,jpn,Kōdansha,1980,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5531134W
 k-82926e10590b,Ishidate tesuji kappō,,Hakusen Kita,,jpn,Seikadō Shoten,1924,,,152,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597973W
 k-e226ea2162ea,Ishikubari jizai,,Yūsetsu Hattori,,jpn,Katsumura Jiemon,1839,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22120086W
@@ -600,7 +634,6 @@ k-d45a4610c828,Kokon myōshu kishu,,"Abe, Yoshiteru",,jpn,Seibundō Shinkōsha
 k-920c066afa53,Kokon shūhei,,Jōsaku Honʼinbō,,jpn,Suharaya Ihachi,1843,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13776027W
 k-20365852b4e7,Kokon tōryū shin gokyō,,Senboku Akiyama,,jpn,Sine nomine,1720,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13776031W
 k-cc5e59e0df87,Kokubyaku jūō,,Tadashi Mihori,,jpn,Nihon Kiin,1942,,,176,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23606095W
-k-06f126e4246d,Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei,,Kokuritsu Kokkai Toshokan (Japan),,chi,Maruzen kabushiki Kaisha,1991,,,31,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL33207850W
 k-f9360d5a2666,Komaru jōseki,,Fukui-ken Takefu-shi Kyōiku Iinkai,,jpn,Fukui-ken Takefu-shi Kyōiku Iinkai,1987,,,58,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23044540W
 k-0bb7ef7dea8e,Komoku joseki no katsuyo,,Shuyo Miyashita,,jpn,Tsuru Shobo,1966,,,265,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL12160997W
 isbn-9784278082166,Konpyuta Ishida no gokai ni kimeru tesuji (Kore ga tesuji da),,"Yoshio Ishida; Ishida, Yoshio",,jpn,Oizumi Shoten,1983,9784278082166,,218,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5531135W
@@ -618,7 +651,6 @@ k-306256a36241,Kōtō igo kenkyūroku,,Shūsai Honʼinbō,,jpn,Ōurisabaki Tōky
 k-d10b69daa2f0,Kōtō igo kōgiroku,,Nihon Kiin,,jpn,Nihon Kiin,1925,,,12,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597958W
 k-1a9d632a0a69,Kōtō igo kōza,,Yoshinori Kanō,,jpn,Shūdōsha,1957,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22565388W
 isbn-9782702702277,L' ABC du go,,Hervé Dicky,,fre,"Jeulogic : diffusion, Éditions Chiron",1974,9782702702277,,119,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6851255W
-isbn-9782708109490,L' art subtil du management,,Armel Marin,,fre,Éditions d'Organisation,1988,9782708109490,,122,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6976522W
 isbn-9788989549611,La Joueuse de go,,Shan Sa,,kor,Hyŏndae Munhak Buksŭ,2002,9788989549611,,317,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL27717371W
 isbn-9782213616148,La Ronde des âges,,Abe Yoshiteru,,fre,Fayard,2003,9782213616148,,179,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL646226W
 isbn-9782851826848,Le go,,Pascal Reysset,,fre,Bornemann,2009,9782851826848,,185,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL24685747W
@@ -639,18 +671,11 @@ k-e2c8222ad879,Meika igo myōshu kurabe,,Kikuko Yoshida,,jpn,Bunshindō,1915,,,6
 k-00c7a219b387,Meikai zushiki igo daijiten,,Tamejirō Suzuki,,jpn,Nihon Kiin,1900,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23096816W
 k-5253729650b0,Meishōbu wa oshieru,,"Sakata, Eio",,jpn,Hōchi Shinbunsha,1965,,,239,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450067W
 isbn-9788960865594,Microbial still alive who did not. 2: Challenge (Korean edition),,T'ae-ho Yun,,kor,Wi Jeudeomhawooseu,2012,9788960865594,,,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL20099926W
-k-557cf91d10d8,Minakuchi Okayama jōseki shikutsu chōsa hōkokusho,,Shiga-ken Kyōiku Iinkai,,jpn,Dō Iinkai,1981,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22808287W
-k-e4f9382e0211,Minowa jōseki,,Gunma-ken Kyōiku Iinkai. Bunkazai Hogoka,,jpn,Gunma-ken Kyōiku Iinkai,1982,,,23,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22802334W
-isbn-9788960867208,Misaeng,,T'ae-ho Yun,,kor,Wijŭdŏm Hausŭ,2014,9788960867208,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32837951W
-k-5121e778ce05,Miyake Saijō jōseki hakkutsu chōsa hōkoku,,Mie-ken Kyōiku Iinkai,,jpn,Mie-ken Kyōiku Iinkai,1983,,,10,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22865619W
 k-6e2f8b9ff9cb,Miyashita igo kenkyūshitsu,,Shūyō Miyashita,,jpn,Kien Tosho,1953,,,155,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23081919W
 k-2779418f30d8,Mohan igo jōseki tsūkai,,Yasunobu Inoue,,jpn,Konryūdō,1938,,,656,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5650752W
 k-0cae1c2717ed,Mohan igo nishigo no yōketsu,,Kyūkō Masui,,jpn,Maeda Bunshindō,1926,,,130,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597940W
 isbn-9788930088725,Muhan myosu,,Ch'ŏl-su Kang,,kor,Nanam,2016,9788930088725,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32634107W
 k-408fe8d7991b,Na ŭi sŭsŭng Cho Nam-chʻŏl,,Su-yŏng Kim,,kor,Hanʻguk kiwŏn,1998,,,371,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL12889563W
-k-f90ebdd0b817,"Nagasoe iseki, Nakatsu jōseki (goyō yashiki ato), Hoyaike yōseki",,Nakatsu-shi Kyōiku Iinkai,,jpn,Nakatsu-shi Kyōiku Iinkai,1994,,,14,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23602828W
-k-a59d1f41babd,"Nakadana iseki, Nagaizaku joseki",,Gunma-ken Shōwa-mura Kyōiku Iinkai,,jpn,Gunma-ken Shōwa-mura Kyōiku Iinkai,1985,,,210,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23047166W
-k-db191f99f54a,Nakakuki jōseki,,Oyama-shi Kyōiku Iinkai,,jpn,Oyama-shi Kyōiku Iinkai,1994,,,28,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32842494W
 k-5ff712748825,Ni zhuan li di si huo yan jiu,,Kaihō Rin,,chi,Da fu shu ju,1982,,,214,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22959260W
 isbn-9787503946721,Nie Weiping,,Weiping Nie,,chi,Wen hua yi shu chu ban she,2011,9787503946721,,315,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL16670333W
 isbn-9787532314843,Nie Weiping qi sheng dui ju jing xuan,,"Nie, Weiping.",,chi,Xin hua shu dian Shanghai fa xing suo fa xing,1990,9787532314843,,402,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6113436W
@@ -659,14 +684,11 @@ isbn-9787810516167,Nie Weiping wei qi jiao shi,,Weiping Nie,,chi,Beijing ti yu d
 k-5be4e3d25ff5,Nihon Kiin annai,,Nihon Kiin,,jpn,Nihon Kiin,1949,,,36,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23560029W
 k-d454bd6c93b7,Nihon Kiin igo kiyaku,,Nihon kiin,,jpn,Nihon Kiin,1949,,,59,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23478977W
 k-0f01b16ad97b,Nihon Kiin Kansai Kiin,,Masayoshi Fujii,,jpn,Kyōikusha,1978,,,152,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL12731178W
-k-a948a7f7c95a,Nihon oyobi Nihonjin,,,,jpn,Seikyōsha,1908,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL18730847W
 k-b0bcdf87c8ab,Nihon zenkoku igo dankyū jinmeiroku,,Sōkichi Fujita,,jpn,Igo Kurabu,1908,,,191,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23515601W
 k-22c5208aafaf,Nishi sanshi shinshiki fuseki kōwa,,Kamesaburō Nakagawa,,jpn,Shibunkan,1923,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597938W
-k-f4f69f7002fd,"Nishihara iseki, Nedo jōseki",,Abiko-shi Kyōiku Iinkai,,jpn,Abiko-shi Kyōiku Iinkai,1986,,,103,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23005062W
 k-ad765d9745de,Nitchū igo seisuishi,,"Sakakiyama, Jun",,jpn,Keisō Shobō,1967,,,3328,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL17518119M
 isbn-9784416507018,Nonbiri jikkuri tanoshiminagara tsuyoku naru Tsumego,,Masaaki Fukui,,jpn,Seibundō Shinkōsha,2007,9784416507018,,238,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL19931034W
 k-ba61f6a4bc3e,Nugu na chaemi itke apeunŭn Cho Chʻi-hun  paduk chʻŏt kŏrŭm,,"Cho, Chʻi-hun",,kor,Minsŏ Chʻulpʻansa,1983,,,222,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843811W
-k-cb46f4d75466,Ogawa jōseki hakkutsu chōsa hōkokusho,,,,jpn,Dō Iinkai,1980,,,26,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22695610W
 k-e436763c6214,Okigo fuseki semeai to uchigo,,Hōjirō Nakane,,jpn,Hakata Seishōdō,1920,,,129,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597934W
 k-ae71ab0f38c9,Okigo fuseki tsūkai,,Kei Iwasa,,jpn,Kikai Shinpōsha,1916,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23509029W
 k-3cd90a09997e,Okigo hiden kusanagi no maki,,Junʼichi Karigane,,jpn,Tomi no Nihonsha,1911,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597951W
@@ -688,7 +710,6 @@ k-8dbfabb97e7b,Okigo uchikata myōshu hyakuban,,Hōjirō Nakane,,jpn,Hakata Seis
 k-0866f9c39861,Okigo yonshi kara kyūshi hisshōhō,,Kei Iwasa,,jpn,Seibundō,1934,,,210,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597946W
 isbn-9788975272011,Ol in,,Sŭng-il No,,jpn,Tŭllyŏk,2000,9788975272011,,306,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL12662044W
 isbn-9780715805244,Oriental Board Games,,David Pritchard,,und,A & C Black Publishers Ltd,1977,9780715805244,,40,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL4855571W
-k-a4414c3f6773,"Oshio iseki, nagano jinja iseki, dainichiji iseki, eboshigata jōseki, mikkaichi iseki, kamigaoka kinseibo",,,,jpn,Kawachinagano-shi kyōiku iinkai,1997,,,23,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32792661W
 k-328341490c00,Oshiro gofu,,Kensaku Segoe,,jpn,Oshiro Gofu Hanpu Iinkai,1951,,,10,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL18638275W
 isbn-9784061449862,Otake Hideo (Gendai igo taikei),,"Hideo Otake; Ōtake, Hideo; Hideo Ōtake",,jpn,Kodansha,1984,9784061449862,,285,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5564555W
 isbn-9784022552518,Otake Hideo uchigo senshu,,"Hideo Otake; Ōtake, Hideo; Hideo Ōtake",,jpn,Asahi Shinbunsha,1984,9784022552518,,285,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5564554W
@@ -727,15 +748,12 @@ k-8779e1ac63c8,Saishin igo jōseki shōkai,,Kinzaburō Amano,,jpn,Gakujutsu Shup
 k-6f185d5ceff0,Saishin igo zensho,,Kaoru Iwamoto,,jpn,Sōgensha,1952,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22510651W
 k-f5636209ef2c,Saishin kōhyō okigo ishidate kihan,,Kamesaburō Nakagawa; Kei Iwasa; Kōhei Inoue; Senji Nakagawa,,jpn,Ōno Banzaikan,1911,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597949W
 k-33a4aaa72309,Saishin kōhyō tagaisen ishidate kihan,,Kamesaburō Nakagawa; Kei Iwasa; Senji Nakagawa,,jpn,Ōno Banzaikan,1913,,,96,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597950W
-k-4c28afca81a6,Sakado jōseki kashin yashikiato kakunin chōsa hōkokuso,,,,jpn,Muika-machi Kyōiku Iinkai,2004,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32755307W
 isbn-9784416683101,Sakata Eio to gendai kyōgō 20-nin,,"Sakata, Eio",,jpn,Seibundō Shinkōsha,1983,9784416683101,,210,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450070W
 isbn-9784416684085,Sakata Eio to seiei kishi gunzō,,"Sakata, Eio",,jpn,Seibundō Shinkōsha,1984,9784416684085,,202,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450072W
 isbn-9784818202146,Sakata ichidai,,"Sakata, Eio",,jpn,Nihon Kiin,,9784818202146,,300,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL2450073W
 k-4754b2dcb46e,Sakata kihon jōseki 100-ban,,"Sakata, Eio",,jpn,Kōyūsha,1956,,,199,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23490517W
-isbn-9784022566201,Sakka ga mita Masuda shōgi,,Asahi Shinbunsha. Tōkyō Honsha. Gakugeibu,,jpn,Asahi Shinbunsha,1993,9784022566201,,259,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL18550102W
 k-463fc9c45e5c,Sangyō senshi no igo hikkei,,Shūkaku Takagawa,,jpn,Shibunkan,1944,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23606005W
 k-7a06f5be1d30,Sanmoku yori nimoku ni itaru okigo hisshō ishidateshū,,Yasunobu Inoue,,jpn,Yoshikawa Kōbunkan,1911,,,64,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23513864W
-k-88a2ac777b98,Sano jōseki (Kasugaokajō),,,,jpn,Sano-shi,2000,,,146,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23757200W
 isbn-9784415043401,Sante no tesuji,,"Cho, Chi-hun",,jpn,Seibido Shuppan,,9784415043401,,190,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5542568W
 k-4d086a816488,Satō Shōzō tsuitōroku,,Shōzō Satō,,jpn,Sine nomine,1957,,,323,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23096763W
 isbn-9784061449657,"Segawa Yoshio, Sumino Tsunehiro, Hisai Keishi, Hashimoto Yoshimi, Ishii Kunio",,Yoshio Segawa,,jpn,Kōdansha,1984,9784061449657,,286,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15995875W
@@ -780,11 +798,6 @@ k-eb5bac091512,Shinʼan igo tsūkai,,Kentarō Inagaki,,jpn,Bunkōdō,1916,,,78,,
 k-ca0515858a8b,Shinʼan igo zusetsu,,Genrei Kumagai,,jpn,Bunshindō,1925,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23096809W
 k-c264f8f2324b,Shinʼan jōseki igo dokushū shinpō,,Torasaburō Takahama,,jpn,Ōtsuka Usaburō,1911,,,186,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23508874W
 k-b6d1fea7b44b,Shinʼan tsumego shikatsu myōki,,Shūsai Honʼinbō,,jpn,Ōsakayagō,1931,,,94,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23096744W
-k-732a5ac17c1c,Shiseki hozon seibi jigyō shiseki Okayama jōseki honmaru shita no dan hakkutsu chōsa hōkoku,,Okayama-shi Kyōiku Iinkai,,jpn,Okayama-shi Kyōiku Iinkai,2001,,,341,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23815093W
-k-5e7467a21df7,Shiseki Kannonji jōseki ishigaki kiso chōsa hōkokusho,,Shiga-ken Kyōiku Iinkai,,jpn,Shiga-ken Kyōiku Iinkai,2012,,,269,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23190572W
-k-75d08c047862,Shiseki Mōri-shi jōseki (Kōriyamajō ato Tajii Sarugakejō ato) hozon kanri keikaku sakutei hōkokusho,,Japan) Yoshida-chō Kyōiku Iinkai (Hiroshima-ken,,jpn,Yoshida-chō Kyōiku Iinkai,1988,,,142,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23069363W
-k-fad63b8df796,"Shiseki Mōri-shi jōseki, Kōriyamajō ato",,Hiroshima-ken Kyōiku Iinkai. Bunkaka,,jpn,Hiroshimakenkyōikuiinkai,1994,,,47,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32109861W
-k-c25238bf8399,Shiseki Tsugaru-shi jōseki (Hirosakijō ato) Shinomaru hakkutsu chōsa hōkokusho,,Hirosaki-shi Kyōiku Iinkai,,jpn,Hirosaki-shi Kyōiku Iinkai,1996,,,22,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32786897W
 isbn-9784255890531,Sho nidan ni nareru igo kyoshitsu,,"Takemiya, Masaki",,jpn,,1989,9784255890531,,158,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL29257972W
 isbn-9784004301066,Shobu to gei,,"Fujisawa, Hideyuki",,jpn,Iwanami Shoten,1990,9784004301066,,198,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843851W
 isbn-9784415022567,Shodan o mezasu igo,,,,jpn,Seibidō Shuppan,2003,9784415022567,,175,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL18216068W
@@ -803,9 +816,7 @@ k-9316bab75e8b,Shoho no igo,,Shunsaku Hirata,,jpn,Nihon Bungei Sha,1966,,,254,,,
 k-1bea4abab397,Shoshin tebiki igo no uchikata to kangaekata,,Hōseki Yamashiro,,jpn,Sanseisha,1924,,,115,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23598014W
 k-d7e4e1a07108,Shotō igo kōza,,Shūkaku Takagawa,,jpn,Shūdōsha,1956,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23081804W
 isbn-9784061449534,Showa meikishishu (Gendai igo taikei),,Iwamoto Kaoru,,jpn,Kodansha,1981,9784061449534,,290,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL6915574W
-k-f932e0fd127b,Shuri jōseki,,Okinawa Kenritsu Maizō Bunkazai Sentā,,jpn,Okinawa Kenritsu Maizō Bunkazai Sentā,2001,,,216,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23888684W
 isbn-9784818202139,Shūkaku urourobanashi,,"Takagawa, Shūkaku",,jpn,Nihon Kiin,1982,9784818202139,,254,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843794W
-isbn-9784381005984,Shōgi jōseki no kagi,,Teruichi Aono,,jpn,Sankaidō,1983,9784381005984,,200,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13705546W
 k-322639279f99,Shōkai igo jōseki,,Kentarō Kobayashi,,jpn,Ōkura Shoten,1919,,,126,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597981W
 isbn-9784006022495,Shōwa igo fūunroku,,"Nakayama, Noriyuki",,jpn,Iwanami Shoten,2014,9784006022495,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL32674257W
 k-1af62365adcc,"Shōwa no Gokyō shūmyō, ichimei, Igo jōtatsu no hikōki",,Tokujirō Kaneda,,jpn,Shinshindō Shuppanbu,1930,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23606136W
@@ -822,14 +833,11 @@ isbn-9787514605273,Su cheng wei qi,,Jin long tian,,chi,Zhong guo hua bao chu ban
 isbn-9787543637016,Su cheng wei qi,,Huang yan; Yan Huang; Chenglai Jin,,chi,Qing dao chu ban she,2006,9787543637016,,123,,,,3,,,,,openlibrary=https://openlibrary.org/works/OL20596587W
 isbn-9784416683118,Sugoku miyasui Rin Kaihō meikyoku saikai,,"Rin, Kaihō; Kaihō Rin",,jpn,Seibundō Shinkōsha,1983,9784416683118,,12,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL5413788W
 k-898d1ab7ee9e,Sugu kateru gendai okigo shinfusekihō,,Minoru Kitani,,jpn,Ōsakayagō,1936,,,191,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23605857W
-k-b7b28a11b828,"Sumano iseki (Ugashimadai Kurohamaki dokaku), Shimosatori iseki (Kikōki jūkyoato), Shukuanaijō ato (jōseki)",,Gunma-ken Kyōiku Iinkai. Bunkazai Hogoka,,jpn,Gunma-ken Kyōiku Iinkai,1983,,,28,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22845349W
 k-2d961cb52d19,Sumi no henka,,Utarō Hashimoto,,jpn,Sanseidō,1942,,,212,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23034427W
-k-4950836a6647,Susohanagawa senjōchi isekigun Owari jōseki,,Nagano-shi Kyōiku Iinkai,,jpn,Nagano-shi Maizō Bunkazai Sentā,1998,,,84,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23929610W
 k-65750d0ba968,Sōgō igo-dokuhon,,Kaoru Iwamoto,,jpn,Kien Tosho,1953,,,154,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23096858W
 k-7cc6087e8d04,Sōji Niso Gasan Jōseki Zenji,,Hakudō Tajima,,jpn,Daihōrinkaku,1965,,,190,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL33592214W
 k-63895e26d0df,Sōtei taisha jōsekihō,,Taketomo Nozawa,,jpn,Shibunkan,1917,,,223,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597986W
 k-74865ee6d256,Sūgakuteki kaisetsu kidō kyōhon,,Kōjirō Morita,,jpn,Kyōdō Shuppansha,1916,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597932W
-k-aaa461a61860,Taga jōseki,,Miyagi-ken Taga Jōseki Chōsa Kenkyūjo,,jpn,Miyagi-ken Kyōiku Iinkai,1982,,,499,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL22863037W
 k-c773d33bfb24,Tagaisaki jōseki,,Shūsai Honʼinbō,,jpn,Shūsai Meijin Igo Zenshū Kankōkai,1949,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23097471W
 k-ef835bd4a40e,Tagaisaki jōseki,,Masahiro Kōhara,,jpn,Hakubunkan,1942,,,211,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23693933W
 k-feccbff1b50b,Tagaisaki jōseki to senryaku,,Kōjirō Morita,,jpn,Sine nomine,1937,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44301767W
@@ -838,7 +846,6 @@ k-7e874d04c8a9,Tagaisen jōseki ikkenbasami seihō,,Taketomo Nozawa,,jpn,Ōsakay
 k-7786c4132604,Tagaisen jōseki shōkai,,Junʼichi Karigane,,jpn,Igo Zasshisha,1915,,,146,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597942W
 k-bc236a3777cd,"Tagaisen jōseki takamoku, mokuhazushi, taisha seihō",,Taketomo Nozawa,,jpn,Ōsakayagō,1932,,,135,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23096958W
 k-a82047b748ea,Tagaisen nishi haijin to semeai,,Kamesaburō Nakagawa,,jpn,Shibunkan,1922,,,105,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23597967W
-isbn-9784895636292,Taikyokusuru kotoba,,Yoshiharu Habu,,jpn,Mainichi Komyunikeshonzu,1995,9784895636292,,254,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL9690090W
 isbn-9784061449664,"Tainaka Shin, Suzuki Etsuo, Kubouchi Shūchi, Miyamoto Naoki, Honda Kunihisa",,"Tainaka, Shin",,jpn,Kōdansha,1982,9784061449664,,286,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15995839W
 k-5e02d0bd0edd,Taishu hyakudan,,Chisei Suzuki,,jpn,Sūzandō,1824,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL13776061W
 k-60c44c5d2abe,Takagawa jōseki kyōshitsu,,"Takagawa, Shūkaku",,jpn,Tengen Shobō,1961,,,218,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL4843795W
@@ -853,7 +860,6 @@ k-1093e5197896,Tatsunokuchi-machi Kokuzōyama jōseki,,Tatsunokuchi-machi Kyōik
 k-ef69e0c1d532,Tenka no Shūkō,,Hideo Kyōno,,jpn,Tōkyō Keizai,1984,,,219,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL11795407W
 k-4a59535293ab,Tenuki no maki,,Shūsai Honʼinbō,,jpn,Tomi no Nihonsha,1912,,,148,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23514106W
 k-bbe5ba5cf831,Tesuji kaisetsu,,Itsurō Tsuyamori,,jpn,Kikai Shinpōsha,1912,,,110,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL23514364W
-isbn-9780852239193,The Complete A. to Z. Guide of Good Sex,,David Delvin,,und,Ebury Press,1990,9780852239193,,288,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL3910781W
 isbn-9784906574704,The World of Chinese Go,,Guo Juan,,und,Kiseido Publishing Co,2000,9784906574704,,162,,,,1,,,,,openlibrary=https://openlibrary.org/works/OL9066959W
 isbn-9787540207717,Tian wai you tian,,"Go, Seigen",,chi,Beijing Yanshan chu ban she,1996,9787540207717,,269,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL15198674W
 isbn-9787806169964,Tian ya qi ke,,"Rui, Naiwei.",,chi,Xue lin chu ban she,2001,9787806169964,,435,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL649565W
@@ -1094,7 +1100,6 @@ isbn-9784000233804,昭和囲碁風雲錄,,Noriyuki Nakayama,,jpn,Iwanami Shoten,
 isbn-9787500914570,曹薰铉对局选,,程晓流,,chi,Ren min ti yu chu ban she,1997,9787500914570,,561,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44688020W
 k-e6418b20ee08,最新圍棋定石,,温世春,,chi,Tai hua tang chu ban she,1974,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44147822W
 k-0bf733f2a92c,林海峯的人和棋,,黄天才,,chi,Zong he yue kan she,1971,,,197,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL43644351W
-isbn-9784140162026,桂馬の両アタリ,,先崎学,,jpn,NHK Shuppan,2012,9784140162026,,222,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL42989229W
 k-c408ae6cc0dc,桃花泉奕譜,,范西屛; China). 圖書館 復旦大學 (Shanghai; 復旦大學中華古籍保護研究院,,chi,Shanghai gu ji chu ban she,1765,,,55,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44226081W
 k-0dda54997939,桃花泉碁譜,,范西〓,,chi,Wei jing tang,1873,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL42923576W
 k-0cbc4702c567,梅會里周鄭二家傳譜,,,,chi,Sine nomine,1716,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL39379589W
@@ -1112,10 +1117,8 @@ k-fc7dfa1ed2a7,玄玄碁經,,晏天章; 嚴德甫; 汪德敬,,chi,Wang Dejing,15
 k-71b5dfd2e2e9,玉局鈎玄,,Shifang Xiang,,chi,Beijing ai ru sheng shu zi hua ji shu yan jiu zhong xin,2009,,,,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL41658136W
 isbn-9784582613117,現代定石事典,,堀田護; 山部俊郎,,jpn,Heibonsha,1985,9784582613117,,888,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL45330314W
 isbn-9784487796106,百人の棋士、この一手,,田中寅彦,,jpn,Tōkyō Shoseki,2000,9784487796106,,413,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44165126W
-k-cf14f9a2ba07,盘河马探秘,,刘殿中,,chi,Hebei ren min chu ban she,1986,,,220,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44957601W
 k-da47fbd5db51,碁の打ち方,,相田隆太郎,,jpn,Ōizumi Shoten,1952,,,316,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL43991349W
 k-08176dba0c17,碁の科学,,安永一,,jpn,Igo Shunjūsha,1959,,,252,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL42616621W
-isbn-9784584191286,羽生善治神様が愛した青年,,田中寅彦,,jpn,KK Besuto Serāzu,1996,9784584191286,,222,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL44711842W
 isbn-9787500914167,聂卫平对局选,,晓军; 聂卫平,,chi,Ren min ti yu chu ban she,1997,9787500914167,,497,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL43613198W
 k-f192f89746f6,韓國圍棋史,,Yong-guk Kim,,kor,Sŏmundang,1975,,,327,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL45086770W
 isbn-9787500913603,马晓春对局选,,晓军,,chi,Ren min ti yu chu ban she,1997,9787500913603,,425,,,,0,,,,,openlibrary=https://openlibrary.org/works/OL43591867W

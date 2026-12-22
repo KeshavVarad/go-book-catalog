@@ -1,25 +1,27 @@
 # Go / Weiqi / Baduk Book Catalog
 
-1121 books · 137 with sourcing info · 48 with a price.
+1124 books · 192 with sourcing info · 107 with a price.
 
-By language: Japanese 587, Chinese 263, English 206, Korean 30, Unknown 18, French 6, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
+By language: Japanese 557, Chinese 261, English 246, Korean 29, Unknown 15, French 5, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
 
 Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 
 
-## English (206)
+## English (246)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
+| 100 Challenging Go Problems | Nihon Ki-in | 1995 |  | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=3) |
 | 100 challenging Go problems for 100 days of study | Nihon Kiin | 1995 | 9780964184749 |  |  |
 | 1001 Life-and-Death Problems | Richard Bozulich |  |  | 27 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
-| 21st century new openings | Kim Sung-Rae | 2008 | 9781889554921 |  |  |
+| 21st century new openings | Kim Sung-Rae, Sung-Rae Kim | 2008 | 9781889554921 | 15.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| 21st Century New Openings, Vol. 2 | Sung-Rae Kim | 2010 |  | 16.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | 38 basic joseki | Kiyoshi Kosugi, Kosugi K. Six-Dan, James Davies, Kosugi Kiyo | 1973 | 9784906574117 |  |  |
 | 501 Opening Problems | Rob van Zeijst, Richard Bozulich |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
 | 501 Tesuji Problems | Richard Bozulich |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
 | A compendium of trick plays | Nihon Kiin | 1995 | 9780964184718 |  |  |
-| A Journey in Search of the Origins of Go | Shirakawa Masayoshi | 2005 | 9781889554983 |  |  |
-| A Scientific Introduction to Go | Yang Yu-Chia | 2003 | 9781889554914 |  |  |
+| A Journey in Search of the Origins of Go | Shirakawa Masayoshi | 2005 | 9781889554983 | 19.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| A Scientific Introduction to Go | Yang Yu-Chia, Yu-Chia Yang | 2003 | 9781889554914 | 24.04 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | A Survey of the Basic Tesujis | Rob van Zeijst, Richard Bozulich |  |  | 24 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Adictionary of modern Fuseki |  | 2004 | 9784906574810 |  |  |
 | AI Horizon |  | 2001 |  |  |  |
@@ -32,26 +34,37 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Baduk made fun and easy | Chi-hyŏng Nam | 2007 | 9788956602110 |  |  |
 | Basic techniques of go | Haruyama Isamu, Nagahara Yoshiaki, Haruyama, Isamu, Yoshiaki | 2002 | 9784906574025 | 8.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
 | Be A Master At Go | Charles Matthews | 2010 | 9781444132069 |  |  |
-| Beauty and the beast | Shen Guosun | 1996 | 9781889554228 |  |  |
+| Beauty and the beast | Shen Guosun | 1996 | 9781889554228 | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Beginning Go | Peter Shotwell, Susan Long | 2008 | 9781462907564 |  |  |
 | Capturing Stones Sacrifice Techniques | Yutopian Enterprises | 1999 | 9781889554174 |  |  |
+| Catching Scent of Victory | O. Rissei | 2007 | 9780978887438 | 45.62 USD | [Mooney's bookstore (AbeBooks)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |
 | Changing one's conceptions | Shuzo Awaji | 2007 | 9780978887452 |  |  |
 | Cho Hun-hyeon's lectures on go techniques | Hun-Hyeon Cho | 1996 | 9781889554433 |  |  |
+| Cho Hun-Hyun's Lectures on the Opening, Vol. 1 | Cho Hun-hyeon | 2005 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Computer game-playing | M. A. Bramer | 1983 | 9780470274668 |  |  |
-| Connecting stones | Wu, Piao., Piao Wu | 1996 | 9781889554150 |  |  |
+| Connecting stones | Wu, Piao., Piao Wu, Wu Piao, Yu Xing | 1996 | 9781889554150 | 17.5 USD | [allbookstores.com](https://www.allbookstores.com/Winning-Won-Game-Volume-Seigen/9781889554150) |
 | Contender Joseki Tutor | Ishi Press International | 1996 | 9780923891213 |  |  |
 | Cosmic Go | Sangit Chatterjee, Yang Huiren | 1999 | 9784906574698 |  |  |
 | Cosmic Go: A Guide to Four-Stone Handicap Games | Yang Huiren, Sangit Chatterjee | 1999 |  | 16.5 EUR | [Schaak en Go](https://www.schaakengo.nl/en/go/books/entertainment/cosmic-go-a-guide-to-four-stone-handicap-games) |
 | Dict. of Basic Fuseki, Vol. 1 | Kaiho Rin | 2004 | 9781889554877 |  |  |
+| Dictionary of Basic Fuseki 1 | Rin Kaiho | 2004 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Dictionary of Basic Fuseki 2 | Rin Kaiho | 2005 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Dictionary of Basic Fuseki 3 | Rin Kaiho | 2008 |  | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Dictionary of Basic Fuseki 4 | Rin Kaiho | 2010 |  | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Dictionary of basic joseki | Yoshio Ishida, Ishida, Yoshio | 2002 | 9784906574223 |  |  |
 | Dictionary of Basic Joseki, Vol. 1 (Intermediate to Advanced Go Books) | Yoshio Ishida | 1998 | 9784906574216 |  |  |
 | Elementary go series |  | 1973 |  |  |  |
 | Enclosure josekis | Takemiya, Masaki | 1983 | 9784871870245 |  |  |
-| Essential joseki | Rui, Naiwei. | 1998 | 9781889554471 |  |  |
+| Essential joseki | Rui, Naiwei., Rui Naiwei | 1998 | 9781889554471 | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| Even Game Joseki | Nihon Ki-in, Kawamoto Noboru | 2003 | 9781889554266 | 3.5 USD | [World of Books (AbeBooks)](https://www.abebooks.com/book-search/publisher/yutopian-enterprises/) |
 | EZ-go | Bruce Wilcox | 1996 | 9780965223546 |  |  |
 | Fight Like a Pro: The Secrets of Kiai | Rob van Zeijst, Richard Bozulich |  |  | 27 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Fighting ko | Chiang Chin | 1995 | 9780964184732 |  |  |
+| Fighting Ko | Jin Jiang | 1995 |  | 12.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Fuseki - Volume Two | Nihon Ki-in | 2000 |  | 21.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=3) |
 | Fuseki small encyclopedia | Craig R. Hutchinson, The Nihon Ki-in, Hutchinson, Craig Fuji | 2000 | 9781889554235 |  |  |
+| Galactic Go - Vol. 1 | Chatterjee Sangit, Huiren Yang | 2000 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| Galactic Go - Vol. 2 | Chatterjee Sangit, Huiren Yang | 2002 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Game of Go | Arthur Smith, Smith, Arthur | 1963 | 9780804802024 |  |  |
 | Game Of Go | Matthew MacFadyen | 2002 | 9781858687223 |  |  |
 | Get strong at attacking | Richard Bozulich | 2000 | 9784906574605 |  |  |
@@ -68,7 +81,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Get Strong at Tesuji | Richard Bozulich |  |  | 15 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | Get Strong at the Endgame | Richard Bozulich |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
 | Get Strong at the Opening | Richard Bozulich |  |  | 15 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
-| Ghost Island and the Mystery of Charmander | Ken A. Moore | 2016 | 9781510722972 |  |  |
 | Go | Matthews, Charles Ph. D. | 2004 | 9780071429771 |  |  |
 | Go | Peter Shotwell | 2003 | 9780804834759 |  |  |
 | Go | D. Brine Pritchard | 1973 | 9780811707404 |  |  |
@@ -77,9 +89,8 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Go and go-moku, the oriental board games | Edward Lasker | 1960 |  |  |  |
 | Go and go-moku, the oriental board games and their American versions | Edward Lasker | 1934 |  |  |  |
 | Go basics | Peter Shotwell | 2005 | 9780804836883 |  |  |
-| Go by Example | Neil Moffatt | 2010 | 9781453851258 |  |  |
 | Go for beginners | Iwamoto Kaoru, Kaoru Iwamoto | 1972 | 9780870401664 |  |  |
-| Go for kids | Milton N. Bradley | 2001 | 9781889554747 |  |  |
+| Go for kids | Milton N. Bradley | 2001 | 9781889554747 | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Go Fundamentals | Shigemi Kishikawa | 2009 | 9784805310700 |  |  |
 | Go game for beginners | Haruko Kambayashi | 1964 |  |  |  |
 | Go Nation | Marc L. Moskowitz | 2013 | 9780520276321 |  |  |
@@ -91,6 +102,7 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Go; the world's most fascinating game | Nihon Kiin. | 1973 |  |  |  |
 | Goh or wei chi | Horace F. Cheshire | 1911 |  |  |  |
 | Golden Opportunities | Yutopian Enterprises | 1996 | 9781889554006 |  |  |
+| Golden Opportunities | Rin Kaiho | 1996 |  | 20.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Graded go problems for beginners | Kano Yoshinori | 1985 | 9784818202283 |  |  |
 | Graded go problems for beginners | Yoshinori Kanō | 1985 | 9784871871044 |  |  |
 | Graded Go Problems for Beginners, Vol. 1 | Kano Yoshinori |  |  | 6.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
@@ -105,12 +117,20 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Graded Go Problems for Dan Players, Volume Three: 300 Joseki Problems 1-dan to 3-dan | Richard Bozulich |  |  | 27 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Graded Go Problems for Dan Players, Volume Two: 300 Tesuji Problems 5-kyu to 3-dan | Richard Bozulich |  |  | 27 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Han'guk kojŏn paduk si | Chong-min Kwak, Sang-dŏk Kim | 2010 | 9788996527015 |  |  |
+| Handbook of Go | Nihon Ki-in | 2000 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| Handbook of Handicap Go: Analysis of Nine Through Three Stone Handicap Game Patterns | Nihon Ki-In | 2002 | 9781889554280 | 3.5 USD | [World of Books (AbeBooks)](https://www.abebooks.com/book-search/publisher/yutopian-enterprises/) |
+| Handbook of Joseki | Kawamoto Noboru | 2001 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Handicap go | Yoshiaki Nagahara | 1982 |  |  |  |
 | Handicap-Go Strategy and the Sanrensei Opening | Rob van Zeijst, Richard Bozulich |  |  | 22 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | How to play go | Takagawa, Shūkaku | 1956 |  |  |  |
 | Igo Hatsuyo-ron | Inoue Dosetsu Inseki | 1996 | 9781889554020 |  |  |
+| Igo Hatsuyo-ron 1 | Inoue Dosetsu Inseki | 1996 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | In the beginning | Ikuro Ishigure, Ishigure Ikuro | 1973 | 9784906574100 |  |  |
+| In the Beginning: The Opening in the Game of Go (Elementary Go Series) |  | 1973 |  | 12.99 USD | [HPB Inc. (AbeBooks)](https://www.abebooks.com/title/elementary-go-series) |
+| Ingenious Life & Death Puzzles 1 | YiLun Yang | 1996 |  | 17.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Ingenious Life & Death Puzzles 2 | YiLun Yang | 1997 |  | 17.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Intermediate level power builder | Runan Wang, Yutopian Enterprises | 1997 | 9781889554396 |  |  |
+| Intermediate Level Power Builder, Vol. 2 | Wang Runan | 2003 | 9781889554402 | 3.5 USD | [World of Books (AbeBooks)](https://www.abebooks.com/book-search/publisher/yutopian-enterprises/) |
 | Invincible | Shūsaku Honʼinbō | 1982 |  |  |  |
 | Invitation to Go | John Fairbairn | 1977 | 9788888848792 |  |  |
 | Japanese game of "Go" | Fukumensi Mihori | 1939 |  |  |  |
@@ -120,38 +140,52 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Kato's attack and kill | Katō, Masao | 1978 |  |  |  |
 | Killer of go | Sakata, Eio | 1994 | 9780964184701 |  |  |
 | La Joueuse de go | Shan Sa | 2002 | 9789573250357 |  |  |
-| La mieux aimée | Abe Yoshiteru | 1996 | 9780964184794 |  |  |
-| Learn to Play Go | Janice Kim | 1995 | 9781453632895 |  |  |
+| La mieux aimée | Abe Yoshiteru, Yoshiteru Abe | 1996 | 9780964184794 | 4.2 USD | [Red's Corner LLC (AbeBooks)](https://www.abebooks.com/book-search/publisher/yutopian-enterprises/) |
+| Learn to Play Go | Janice Kim | 1995 | 9781453632895 | 6.52 USD | [AbeBooks used seller](https://www.abebooks.com/book-search/publisher/ishi-press-international/) |
+| Lectures on Go Techniques - Vol. 3 | Cho Hun-hyeon | 2013 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| Lectures on Go Techniques 1 | Cho Hun-hyeon | 1998 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| Lectures on Go Techniques, Vol. 2 | Cho Hun-hyeon | 2009 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Lee Changho's (Yi Chang-ho) novel plays and shapes | Chʻang-ho Yi | 2000 | 9781889554525 |  |  |
+| Lee Changho's Novel Plays and Shapes - Vol. I | Lee Chang-ho | 2000 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Lessons in the fundamentals of go | Kageyama Toshiro, Toshiro Kageyama, Toshirō Kageyama | 1996 | 9783940563057 | 15 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | Lessons in the Fundamentals of Go | Kano Yoshinori |  |  | 25 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
+| Lessons in the Fundamentals of Go | Kageyama | 1978 | 9784871870283 |  |  |
 | Life and death | Davies, James, James Davis | 1975 | 9784906574131 |  |  |
 | Life and Death Go Problems for 10-11 Kyu. You Won't Get Dumber While Thinking | Mateusz Surma | 2022 | 9798433788374 |  |  |
 | Life and Death Go Problems for 12-14 Kyu. You Won't Get Dumber While Thinking | Mateusz Surma | 2022 | 9798433773127 |  |  |
 | Life and Death Go Problems for 18-20 Kyu. You Won't Get Dumber While Thinking | Mateusz Surma | 2022 | 9798433160774 |  |  |
+| Magic of Placements | Nihon Ki-in | 2009 |  | 10.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Making good shape | Rob van Zeijst, Richard Bozulich | 2002 | 9784906574735 | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
-| Master go in ten days | Xu Xiang | 1996 | 9780964184787 |  |  |
+| Master go in ten days | Xu Xiang, Jin Jiang Zheng | 1996 | 9780964184787 | 21.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Mathematical go | Elwyn R. Berlekamp, David Wolfe | 1994 | 9781568810300 |  |  |
 | Mathematical go |  | 1997 | 9781568810324 |  |  |
 | Modern Joseki and Fuseki | Sakata, Eio, Sakata Eio | 1970 | 9780923891756 |  |  |
+| Modern Joseki and Fuseki, Vol. 1 | Sakata Eio | 2007 |  | 19.95 USD | [USCF Sales](https://www.uscfsales.com/products/parallel-fuseki-modern-joseki-and-fuseki-volume-1) |
+| New Go Proverbs Illustrated | Milton N. Bradley | 2006 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Nie Weiping on go | Wei-pʻing Nieh | 1995 | 9780964184725 |  |  |
+| Nie Weiping on Go | Nie Weiping | 1995 |  | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=3) |
 | Nihon-no go  = |  | 1970 |  |  |  |
 | Opening and Middle Game Go Problems for Kyu Players | Richard Bozulich |  |  | 27 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Opening Theory Made Easy | Kano Yoshinori |  |  | 22 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Petit traité invitant à la découverte de l'art subtil du go | Georges Perec, Pierre Lusson, Jacques Roubaud, Peter Consens | 1986 | 9781939663436 |  |  |
 | Positional judgment, high-speed game analysis | Chiʻi-hun Cho | 1990 | 9784871870450 |  |  |
-| Pro-pro handicap go | Nihon Kiin | 1997 | 9781889554082 |  |  |
+| Power Builder, Vol. 1 | RuNan Wang | 1997 |  | 17.0 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Power Builder, Vol. 2 | RuNan Wang | 1997 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Pro-pro handicap go | Nihon Kiin, Nihon Ki-in | 1997 | 9781889554082 | 21.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
+| Proverbs (The Handbook Series) (Nihon Ki-In Handbook, Vol. 1) | Max Golem | 1999 | 9781889554242 | 6.56 USD | [ThriftBooks-Reno (AbeBooks)](https://www.abebooks.com/book-search/publisher/yutopian-enterprises/) |
 | Punishing and Correcting Joseki Mistakes | Mingjiu Jiang, Adam Miller | 2017 | 9781544096322 |  |  |
+| Pure and Simple: Takao's Astute Use of Brute Force | Takao Shinji |  |  | 79.95 USD | [Broad Street Books (AbeBooks)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |
 | Reducing territorial frameworks | Fujisawa, Hideyuki | 1986 | 9784871870290 |  |  |
-| Rescue and capture | Yutopian Enterprises, I-Lun Yang, Yilun Yang | 1997 | 9781889554358 |  |  |
-| Six roads from Abilene: some personal recollections of Edgar Eisenhower | Edgar Eisenhower | 1960 |  |  |  |
+| Rescue and capture | Yutopian Enterprises, I-Lun Yang, Yilun Yang, YiLun Yang | 1997 | 9781889554358 | 13.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Star Point Joseki | Kawamoto Noboru | 2001 | 9781889554273 |  |  |
+| Step Up to a Higher Level | Abe Yoshiteru | 2004 |  | 19.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Steppingstones to Go | Shigemi Kishikawa | 1965 | 9781462904631 |  |  |
 | Strategic concepts of go | Yoshiaki Nagahara | 1972 |  |  |  |
 | Strategic fundamentals in Go | Guo, Tisheng. | 1999 | 9781889554501 |  |  |
 | Tesuji | Davies, James | 1975 | 9784871870122 |  |  |
-| Tesuji and anti-suji of go | Sakata, Eio | 1995 | 9780964184756 |  |  |
+| Tesuji and anti-suji of go | Sakata, Eio, Eio Sakata | 1995 | 9780964184756 | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=3) |
 | The 1971 Honinbo tournament | Iwamoto Kaoru, James C. Davies | 1972 | 9784906574070 |  |  |
+| The Art of Go Series 2 | Wu Dingyuan, Yu Xing |  |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | The Basic of Life and Death | Rob van Zeijst, Richard Bozulich |  |  | 24 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | The Basics of Go Strategy | Richard Bozulich |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
 | The Book of Go | William S. Cobb | 2002 | 9780806927299 |  |  |
@@ -167,12 +201,12 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | The Elementary Go Series, Volume Three: Tesuji |  |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
 | The Elementary Go Series, Volume Two: 38 Basic Josekis |  |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
 | The Endgame (Elementary Go Series, Vol 6) | Tomoko Ogawa | 1990 | 9784871870153 |  |  |
-| The frog run | Elder, John | 2001 | 9781571312587 |  |  |
 | The game of wei-chi | Daniele Pecorini, Tong Shu | 1929 | 9789971492595 |  |  |
 | The Great Joseki Debate | Honda Kunihisa | 1992 | 9784871870351 |  |  |
+| The Heart of Go Discovery 1: Perceiving the Direction of Play | Kobayashi Satoru |  | 9780978887421 | 125.0 USD | [mountain (AbeBooks)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |
 | The Korean Go Association's learn to play go | Jeong, Soo-hyun. | 1995 | 9780964479623 |  |  |
 | The magic of go | Cho, Chʻi-hun | 1988 | 9784871870412 |  |  |
-| The Middle game of Go | Sakata Eio, Sakata, Eio | 2007 | 9780923891770 |  |  |
+| The Middle game of Go | Sakata Eio, Sakata, Eio | 2007 | 9780923891770 | 15.71 USD | [Amazon](https://www.amazon.com/Middle-Game-Go-Ishi-Press/dp/0923891773) |
 | The power of the star-point | Takagawa, Shūkaku | 1988 | 9784871870320 |  |  |
 | The Protracted Game | Scott Boorman, Scott A. Boorman, Scott Archer Boorman | 1971 | 9780195014938 |  |  |
 | The Second Book of Go | Kano Yoshinori | 2018 |  | 24 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
@@ -181,18 +215,24 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | The style of Lee Changho | Yuan Zhou | 2007 | 9781932001389 |  |  |
 | The theory and practice of Go | O. Korschelt, Samuel P. King, Samuel King, George Leckie | 1966 | 9780804805728 |  |  |
 | The thirty-six stratagems applied to go | Hsiao-chʻun Ma | 1996 | 9780964184770 |  |  |
+| The Torre Attack | Eric Schiller | 2012 |  | 19.5 EUR | [Schachversand Niggemann (Antiquariat)](https://www.schachversand.de/the_ishi_press.html) |
 | The Treasure Chest Enigma | Nakayama, Noriyuki | 1984 | 9784871871020 |  |  |
 | The vital points of go | Takagawa, Shūkaku | 1958 |  |  |  |
 | The Way of Go | Troy Anderson | 2004 | 9780743270748 |  |  |
 | The Way to Go | Karl Baker | 2008 |  |  |  |
 | The world of Ki | John D. Goodell | 1957 | 9781013512599 |  |  |
-| Though silence | Christopher Howell | 1981 | 9780934332255 |  |  |
 | Traditional art of baduk | Kyong Sik Song | 2003 |  |  |  |
-| Tricks in Joseki | Yang Yilun | 2001 | 9781889554365 |  |  |
+| Tricks in Joseki | Yang Yilun, YiLun Yang | 2001 | 9781889554365 | 14.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
 | Turbo gameworks | Borland International | 1985 | 9780875241463 |  |  |
 | Utilizing outward influence | Chiang Chin | 1995 | 9780964184763 |  |  |
+| Utilizing Outward Influence | Jin Jiang, Zao Zheng | 1995 |  | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=3) |
+| Vital Points and Skillful Finesse for Sabaki | Norimoto Yoda | 2006 |  | 79.38 USD | [ABELARD (AbeBooks, Montolieu France)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |
 | Weigi | Hubert Christian Ehalt, Luo Ti-Lun | 2002 | 9783631365045 |  |  |
+| WeiQi In Culture 1 | SongSheng Wu | 2005 |  | 12.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | What's your rating? | Naoki Miyamoto | 1975 |  |  |  |
+| Whole Board Living Tesujis | Chatterjee Sangit, Huiren Yang | 2004 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
+| Winning A Won Game | Go Seigen | 1998 |  | 19.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/winning-a-won-game-18310.html) |
+| Winning A Won Game 2 | Go Seigen | 1998 |  | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=3) |
 | Winning Go | Richard Bozulich, Peter Shotwell | 2011 | 9781283262354 |  |  |
 | Winning go | Peter Shotwell | 2010 | 9784805310724 |  |  |
 | Yang Yilun's ingenious life and death puzzles | Yutopian Enterprises, Yilun Yang | 1997 | 9781889554075 |  |  |
@@ -218,14 +258,13 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | ヒカルの碁 8 | Yumi Hotta, Takeshi Obata | 2000 | 9781421506425 |  |  |
 | 圍棋戰聖 | Peter Hainzl | 2020 | 9798672942483 |  |  |
 
-## Other languages (915)
+## Other languages (878)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
 | "国手战"冠军论围棋 (Chinese) | 聂卫平 | 1987 |  |  |  |
 | 10 zakonov Go i strategii (Russian) | M. G. Emelʹi︠a︡nov | 2011 | 9785986750040 |  |  |
 | 30-nen no kiseki (Japanese) |  | 1984 |  |  |  |
-| A game of go (Unknown) | Haskell Small | 1999 |  |  |  |
 | Aji no tsukikata neraikata (Japanese) | Cho, Chi-hun, Cho, Chʻi-hun | 1984 | 9784061807334 |  |  |
 | All About Life & Death (Unknown) | Cho Chikun Nine-Dan | 1993 | 9784871870429 |  |  |
 | All About Thickness (Unknown) | Ishida Yoshio | 1990 | 9784871870344 |  |  |
@@ -291,17 +330,14 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Ding shi, bu ju shi yong ru men (Chinese) | Kaihō Rin | 1979 |  |  |  |
 | Dunhuang qi jing jian zheng (Chinese) | Enyuan Cheng | 1990 | 9787805482118 |  |  |
 | Dōsaku zenshū (Japanese) | Dōsaku Honʼinbō | 1933 |  |  |  |
-| Ege jōseki hakkutsu chōsa gaihō. (Japanese) |  | 1978 |  |  |  |
 | Ekiki ekihan (Japanese) | Inshuku Hattori | 1809 |  |  |  |
 | Ekisen (Japanese) | Inseki Inoue | 1800 |  |  |  |
 | Ekizu (Japanese) | Inseki Inoue | 1800 |  |  |  |
 | El maestro de Go (Spanish) | 川端康成 | 2004 | 9789500426152 |  |  |
 | Elementary Go 2  (Unknown) |  | 1992 | 9780870403422 |  |  |
 | Er tong wei qi ji chu jiao cheng (Chinese) | Bingtie Wu | 2013 | 9787122181527 |  |  |
-| Even Game Joseki (Unknown) | Nihon Ki-in | 2003 | 9781889554266 |  |  |
 | Fei bai ji hei (Chinese) | Zhi Cheng | 2004 | 9787801702791 |  |  |
 | Forcing Moves (Unknown) | Takagi Shoichi | 1996 | 9784871870375 |  |  |
-| Fujimi Jōseki (Japanese) |  | 1997 |  |  |  |
 | Fujisawa Hideyuki (Japanese) | Fujisawa, Hideyuki | 1982 | 9784415043357 |  |  |
 | Fujisawa Hosai (Gendai igo taikei) (Japanese) | Hosai Fujisawa, Hōsai Fujisawa | 1980 | 9784061449718 |  |  |
 | Fuseki gairon (Japanese) | Kensaku Segoe | 1942 |  |  |  |
@@ -368,7 +404,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Gouchi shōgisashi no Edo (Japanese) | Kōichi Masukawa | 1998 | 9784582841800 |  |  |
 | Gu jin wei qi ming ju jian shang (Chinese) | Guo, Tisheng. | 1982 |  |  |  |
 | Guan zi pu (Chinese) | Bailing Guo | 1963 |  |  |  |
-| Habu Yoshiharu (Japanese) | Junsei Oya | 1994 | 9784766921052 |  |  |
 | Hagi jōseki (sotobori chiku) (Japanese) | Yamaguchi-ken Kyōiku Zaidan | 2002 |  |  |  |
 | Haichang er miao ji (Chinese) | Xiping Fa | 1987 |  |  |  |
 | Hajimete utsu go (Japanese) | Cho, Chʻi-hun | 1994 | 9784480872500 |  |  |
@@ -523,7 +558,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Igŏt i Hangukhyŏng (Korean) | Sŭng-jun Kim | 2004 | 9788971102565 |  |  |
 | Iki chūban senjutsu (Japanese) | Makoto Katō | 1947 |  |  |  |
 | Iki shintei Honʼinbō-ke hiden (Japanese) | Yoshinori Murashima | 1934 |  |  |  |
-| Inamura jōseki, Usui jōseki hakkutsu chōsa hōkoku (Japanese) | Chiba-ken Bunkazai Sentā | 1984 |  |  |  |
 | Ishida Yoshio (Japanese) | Ishida, Yoshio | 1980 |  |  |  |
 | Ishidate tesuji kappō (Japanese) | Hakusen Kita | 1924 |  |  |  |
 | Ishikubari jizai (Japanese) | Yūsetsu Hattori | 1839 |  |  |  |
@@ -617,7 +651,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Kokon shūhei (Japanese) | Jōsaku Honʼinbō | 1843 |  |  |  |
 | Kokon tōryū shin gokyō (Japanese) | Senboku Akiyama | 1720 |  |  |  |
 | Kokubyaku jūō (Japanese) | Tadashi Mihori | 1942 |  |  |  |
-| Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei (Chinese) | Kokuritsu Kokkai Toshokan (Japan) | 1991 |  |  |  |
 | Komaru jōseki (Japanese) | Fukui-ken Takefu-shi Kyōiku Iinkai | 1987 |  |  |  |
 | Komoku joseki no katsuyo (Japanese) | Shuyo Miyashita | 1966 |  |  |  |
 | Konpyuta Ishida no gokai ni kimeru tesuji (Kore ga tesuji da) (Japanese) | Yoshio Ishida, Ishida, Yoshio | 1983 | 9784278082166 |  |  |
@@ -635,7 +668,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Kōtō igo kōgiroku (Japanese) | Nihon Kiin | 1925 |  |  |  |
 | Kōtō igo kōza (Japanese) | Yoshinori Kanō | 1957 |  |  |  |
 | L' ABC du go (French) | Hervé Dicky | 1974 | 9782702702277 |  |  |
-| L' art subtil du management (French) | Armel Marin | 1988 | 9782708109490 |  |  |
 | La Joueuse de go (Korean) | Shan Sa | 2002 | 9788989549611 |  |  |
 | La Ronde des âges (French) | Abe Yoshiteru | 2003 | 9782213616148 |  |  |
 | Le go (French) | Pascal Reysset | 2009 | 9782851826848 |  |  |
@@ -656,18 +688,11 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Meikai zushiki igo daijiten (Japanese) | Tamejirō Suzuki | 1900 |  |  |  |
 | Meishōbu wa oshieru (Japanese) | Sakata, Eio | 1965 |  |  |  |
 | Microbial still alive who did not. 2: Challenge (Korean edition) (Korean) | T'ae-ho Yun | 2012 | 9788960865594 |  |  |
-| Minakuchi Okayama jōseki shikutsu chōsa hōkokusho (Japanese) | Shiga-ken Kyōiku Iinkai | 1981 |  |  |  |
-| Minowa jōseki (Japanese) | Gunma-ken Kyōiku Iinkai. Bunkazai Hogoka | 1982 |  |  |  |
-| Misaeng (Korean) | T'ae-ho Yun | 2014 | 9788960867208 |  |  |
-| Miyake Saijō jōseki hakkutsu chōsa hōkoku (Japanese) | Mie-ken Kyōiku Iinkai | 1983 |  |  |  |
 | Miyashita igo kenkyūshitsu (Japanese) | Shūyō Miyashita | 1953 |  |  |  |
 | Mohan igo jōseki tsūkai (Japanese) | Yasunobu Inoue | 1938 |  |  |  |
 | Mohan igo nishigo no yōketsu (Japanese) | Kyūkō Masui | 1926 |  |  |  |
 | Muhan myosu (Korean) | Ch'ŏl-su Kang | 2016 | 9788930088725 |  |  |
 | Na ŭi sŭsŭng Cho Nam-chʻŏl (Korean) | Su-yŏng Kim | 1998 |  |  |  |
-| Nagasoe iseki, Nakatsu jōseki (goyō yashiki ato), Hoyaike yōseki (Japanese) | Nakatsu-shi Kyōiku Iinkai | 1994 |  |  |  |
-| Nakadana iseki, Nagaizaku joseki (Japanese) | Gunma-ken Shōwa-mura Kyōiku Iinkai | 1985 |  |  |  |
-| Nakakuki jōseki (Japanese) | Oyama-shi Kyōiku Iinkai | 1994 |  |  |  |
 | Ni zhuan li di si huo yan jiu (Chinese) | Kaihō Rin | 1982 |  |  |  |
 | Nie Weiping (Chinese) | Weiping Nie | 2011 | 9787503946721 |  |  |
 | Nie Weiping qi sheng dui ju jing xuan (Chinese) | Nie, Weiping. | 1990 | 9787532314843 |  |  |
@@ -676,14 +701,11 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Nihon Kiin annai (Japanese) | Nihon Kiin | 1949 |  |  |  |
 | Nihon Kiin igo kiyaku (Japanese) | Nihon kiin | 1949 |  |  |  |
 | Nihon Kiin Kansai Kiin (Japanese) | Masayoshi Fujii | 1978 |  |  |  |
-| Nihon oyobi Nihonjin (Japanese) |  | 1908 |  |  |  |
 | Nihon zenkoku igo dankyū jinmeiroku (Japanese) | Sōkichi Fujita | 1908 |  |  |  |
 | Nishi sanshi shinshiki fuseki kōwa (Japanese) | Kamesaburō Nakagawa | 1923 |  |  |  |
-| Nishihara iseki, Nedo jōseki (Japanese) | Abiko-shi Kyōiku Iinkai | 1986 |  |  |  |
 | Nitchū igo seisuishi (Japanese) | Sakakiyama, Jun | 1967 |  |  |  |
 | Nonbiri jikkuri tanoshiminagara tsuyoku naru Tsumego (Japanese) | Masaaki Fukui | 2007 | 9784416507018 |  |  |
 | Nugu na chaemi itke apeunŭn Cho Chʻi-hun  paduk chʻŏt kŏrŭm (Korean) | Cho, Chʻi-hun | 1983 |  |  |  |
-| Ogawa jōseki hakkutsu chōsa hōkokusho (Japanese) |  | 1980 |  |  |  |
 | Okigo fuseki semeai to uchigo (Japanese) | Hōjirō Nakane | 1920 |  |  |  |
 | Okigo fuseki tsūkai (Japanese) | Kei Iwasa | 1916 |  |  |  |
 | Okigo hiden kusanagi no maki (Japanese) | Junʼichi Karigane | 1911 |  |  |  |
@@ -705,7 +727,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Okigo yonshi kara kyūshi hisshōhō (Japanese) | Kei Iwasa | 1934 |  |  |  |
 | Ol in (Japanese) | Sŭng-il No | 2000 | 9788975272011 |  |  |
 | Oriental Board Games (Unknown) | David Pritchard | 1977 | 9780715805244 |  |  |
-| Oshio iseki, nagano jinja iseki, dainichiji iseki, eboshigata jōseki, mikkaichi iseki, kamigaoka kinseibo (Japanese) |  | 1997 |  |  |  |
 | Oshiro gofu (Japanese) | Kensaku Segoe | 1951 |  |  |  |
 | Otake Hideo (Gendai igo taikei) (Japanese) | Hideo Otake, Ōtake, Hideo, Hideo Ōtake | 1984 | 9784061449862 |  |  |
 | Otake Hideo uchigo senshu (Japanese) | Hideo Otake, Ōtake, Hideo, Hideo Ōtake | 1984 | 9784022552518 |  |  |
@@ -744,15 +765,12 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Saishin igo zensho (Japanese) | Kaoru Iwamoto | 1952 |  |  |  |
 | Saishin kōhyō okigo ishidate kihan (Japanese) | Kamesaburō Nakagawa, Kei Iwasa, Kōhei Inoue, Senji Nakagawa | 1911 |  |  |  |
 | Saishin kōhyō tagaisen ishidate kihan (Japanese) | Kamesaburō Nakagawa, Kei Iwasa, Senji Nakagawa | 1913 |  |  |  |
-| Sakado jōseki kashin yashikiato kakunin chōsa hōkokuso (Japanese) |  | 2004 |  |  |  |
 | Sakata Eio to gendai kyōgō 20-nin (Japanese) | Sakata, Eio | 1983 | 9784416683101 |  |  |
 | Sakata Eio to seiei kishi gunzō (Japanese) | Sakata, Eio | 1984 | 9784416684085 |  |  |
 | Sakata ichidai (Japanese) | Sakata, Eio |  | 9784818202146 |  |  |
 | Sakata kihon jōseki 100-ban (Japanese) | Sakata, Eio | 1956 |  |  |  |
-| Sakka ga mita Masuda shōgi (Japanese) | Asahi Shinbunsha. Tōkyō Honsha. Gakugeibu | 1993 | 9784022566201 |  |  |
 | Sangyō senshi no igo hikkei (Japanese) | Shūkaku Takagawa | 1944 |  |  |  |
 | Sanmoku yori nimoku ni itaru okigo hisshō ishidateshū (Japanese) | Yasunobu Inoue | 1911 |  |  |  |
-| Sano jōseki (Kasugaokajō) (Japanese) |  | 2000 |  |  |  |
 | Sante no tesuji (Japanese) | Cho, Chi-hun |  | 9784415043401 |  |  |
 | Satō Shōzō tsuitōroku (Japanese) | Shōzō Satō | 1957 |  |  |  |
 | Segawa Yoshio, Sumino Tsunehiro, Hisai Keishi, Hashimoto Yoshimi, Ishii Kunio (Japanese) | Yoshio Segawa | 1984 | 9784061449657 |  |  |
@@ -797,11 +815,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Shinʼan igo zusetsu (Japanese) | Genrei Kumagai | 1925 |  |  |  |
 | Shinʼan jōseki igo dokushū shinpō (Japanese) | Torasaburō Takahama | 1911 |  |  |  |
 | Shinʼan tsumego shikatsu myōki (Japanese) | Shūsai Honʼinbō | 1931 |  |  |  |
-| Shiseki hozon seibi jigyō shiseki Okayama jōseki honmaru shita no dan hakkutsu chōsa hōkoku (Japanese) | Okayama-shi Kyōiku Iinkai | 2001 |  |  |  |
-| Shiseki Kannonji jōseki ishigaki kiso chōsa hōkokusho (Japanese) | Shiga-ken Kyōiku Iinkai | 2012 |  |  |  |
-| Shiseki Mōri-shi jōseki (Kōriyamajō ato Tajii Sarugakejō ato) hozon kanri keikaku sakutei hōkokusho (Japanese) | Japan) Yoshida-chō Kyōiku Iinkai (Hiroshima-ken | 1988 |  |  |  |
-| Shiseki Mōri-shi jōseki, Kōriyamajō ato (Japanese) | Hiroshima-ken Kyōiku Iinkai. Bunkaka | 1994 |  |  |  |
-| Shiseki Tsugaru-shi jōseki (Hirosakijō ato) Shinomaru hakkutsu chōsa hōkokusho (Japanese) | Hirosaki-shi Kyōiku Iinkai | 1996 |  |  |  |
 | Sho nidan ni nareru igo kyoshitsu (Japanese) | Takemiya, Masaki | 1989 | 9784255890531 |  |  |
 | Shobu to gei (Japanese) | Fujisawa, Hideyuki | 1990 | 9784004301066 |  |  |
 | Shodan o mezasu igo (Japanese) |  | 2003 | 9784415022567 |  |  |
@@ -820,9 +833,7 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Shoshin tebiki igo no uchikata to kangaekata (Japanese) | Hōseki Yamashiro | 1924 |  |  |  |
 | Shotō igo kōza (Japanese) | Shūkaku Takagawa | 1956 |  |  |  |
 | Showa meikishishu (Gendai igo taikei) (Japanese) | Iwamoto Kaoru | 1981 | 9784061449534 |  |  |
-| Shuri jōseki (Japanese) | Okinawa Kenritsu Maizō Bunkazai Sentā | 2001 |  |  |  |
 | Shūkaku urourobanashi (Japanese) | Takagawa, Shūkaku | 1982 | 9784818202139 |  |  |
-| Shōgi jōseki no kagi (Japanese) | Teruichi Aono | 1983 | 9784381005984 |  |  |
 | Shōkai igo jōseki (Japanese) | Kentarō Kobayashi | 1919 |  |  |  |
 | Shōwa igo fūunroku (Japanese) | Nakayama, Noriyuki | 2014 | 9784006022495 |  |  |
 | Shōwa no Gokyō shūmyō, ichimei, Igo jōtatsu no hikōki (Japanese) | Tokujirō Kaneda | 1930 |  |  |  |
@@ -839,14 +850,11 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Su cheng wei qi (Chinese) | Huang yan, Yan Huang, Chenglai Jin | 2006 | 9787543637016 |  |  |
 | Sugoku miyasui Rin Kaihō meikyoku saikai (Japanese) | Rin, Kaihō, Kaihō Rin | 1983 | 9784416683118 |  |  |
 | Sugu kateru gendai okigo shinfusekihō (Japanese) | Minoru Kitani | 1936 |  |  |  |
-| Sumano iseki (Ugashimadai Kurohamaki dokaku), Shimosatori iseki (Kikōki jūkyoato), Shukuanaijō ato (jōseki) (Japanese) | Gunma-ken Kyōiku Iinkai. Bunkazai Hogoka | 1983 |  |  |  |
 | Sumi no henka (Japanese) | Utarō Hashimoto | 1942 |  |  |  |
-| Susohanagawa senjōchi isekigun Owari jōseki (Japanese) | Nagano-shi Kyōiku Iinkai | 1998 |  |  |  |
 | Sōgō igo-dokuhon (Japanese) | Kaoru Iwamoto | 1953 |  |  |  |
 | Sōji Niso Gasan Jōseki Zenji (Japanese) | Hakudō Tajima | 1965 |  |  |  |
 | Sōtei taisha jōsekihō (Japanese) | Taketomo Nozawa | 1917 |  |  |  |
 | Sūgakuteki kaisetsu kidō kyōhon (Japanese) | Kōjirō Morita | 1916 |  |  |  |
-| Taga jōseki (Japanese) | Miyagi-ken Taga Jōseki Chōsa Kenkyūjo | 1982 |  |  |  |
 | Tagaisaki jōseki (Japanese) | Shūsai Honʼinbō | 1949 |  |  |  |
 | Tagaisaki jōseki (Japanese) | Masahiro Kōhara | 1942 |  |  |  |
 | Tagaisaki jōseki to senryaku (Japanese) | Kōjirō Morita | 1937 |  |  |  |
@@ -855,7 +863,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Tagaisen jōseki shōkai (Japanese) | Junʼichi Karigane | 1915 |  |  |  |
 | Tagaisen jōseki takamoku, mokuhazushi, taisha seihō (Japanese) | Taketomo Nozawa | 1932 |  |  |  |
 | Tagaisen nishi haijin to semeai (Japanese) | Kamesaburō Nakagawa | 1922 |  |  |  |
-| Taikyokusuru kotoba (Japanese) | Yoshiharu Habu | 1995 | 9784895636292 |  |  |
 | Tainaka Shin, Suzuki Etsuo, Kubouchi Shūchi, Miyamoto Naoki, Honda Kunihisa (Japanese) | Tainaka, Shin | 1982 | 9784061449664 |  |  |
 | Taishu hyakudan (Japanese) | Chisei Suzuki | 1824 |  |  |  |
 | Takagawa jōseki kyōshitsu (Japanese) | Takagawa, Shūkaku | 1961 |  |  |  |
@@ -870,7 +877,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Tenka no Shūkō (Japanese) | Hideo Kyōno | 1984 |  |  |  |
 | Tenuki no maki (Japanese) | Shūsai Honʼinbō | 1912 |  |  |  |
 | Tesuji kaisetsu (Japanese) | Itsurō Tsuyamori | 1912 |  |  |  |
-| The Complete A. to Z. Guide of Good Sex (Unknown) | David Delvin | 1990 | 9780852239193 |  |  |
 | The World of Chinese Go (Unknown) | Guo Juan | 2000 | 9784906574704 |  |  |
 | Tian wai you tian (Chinese) | Go, Seigen | 1996 | 9787540207717 |  |  |
 | Tian ya qi ke (Chinese) | Rui, Naiwei. | 2001 | 9787806169964 |  |  |
@@ -1111,7 +1117,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | 曹薰铉对局选 (Chinese) | 程晓流 | 1997 | 9787500914570 |  |  |
 | 最新圍棋定石 (Chinese) | 温世春 | 1974 |  |  |  |
 | 林海峯的人和棋 (Chinese) | 黄天才 | 1971 |  |  |  |
-| 桂馬の両アタリ (Japanese) | 先崎学 | 2012 | 9784140162026 |  |  |
 | 桃花泉奕譜 (Chinese) | 范西屛, China). 圖書館 復旦大學 (Shanghai, 復旦大學中華古籍保護研究院 | 1765 |  |  |  |
 | 桃花泉碁譜 (Chinese) | 范西〓 | 1873 |  |  |  |
 | 梅會里周鄭二家傳譜 (Chinese) |  | 1716 |  |  |  |
@@ -1129,10 +1134,8 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | 玉局鈎玄 (Chinese) | Shifang Xiang | 2009 |  |  |  |
 | 現代定石事典 (Japanese) | 堀田護, 山部俊郎 | 1985 | 9784582613117 |  |  |
 | 百人の棋士、この一手 (Japanese) | 田中寅彦 | 2000 | 9784487796106 |  |  |
-| 盘河马探秘 (Chinese) | 刘殿中 | 1986 |  |  |  |
 | 碁の打ち方 (Japanese) | 相田隆太郎 | 1952 |  |  |  |
 | 碁の科学 (Japanese) | 安永一 | 1959 |  |  |  |
-| 羽生善治神様が愛した青年 (Japanese) | 田中寅彦 | 1996 | 9784584191286 |  |  |
 | 聂卫平对局选 (Chinese) | 晓军, 聂卫平 | 1997 | 9787500914167 |  |  |
 | 韓國圍棋史 (Korean) | Yong-guk Kim | 1975 |  |  |  |
 | 马晓春对局选 (Chinese) | 晓军 | 1997 | 9787500913603 |  |  |

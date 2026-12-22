@@ -1,0 +1,33 @@
+[
+ {
+  "finished": "2026-12-22T14:07:43Z",
+  "github_run_id": "51076177876",
+  "model": "anthropic/claude-haiku-5.5",
+  "budget_usd": 0.5,
+  "harvest": false,
+  "spent_usd": 0.0698,
+  "llm_calls": 14,
+  "searches": 3,
+  "minutes": 2.4,
+  "catalog": {
+   "books": 1124,
+   "with_offers": 192,
+   "with_price": 107
+  },
+  "leads_queue": {
+   "open": 31,
+   "done": 1
+  },
+  "leads_worked": [
+   {
+    "lead": "Lc9c41c41ed",
+    "status": "partial",
+    "summary": "Covered Hinoki Press (AbeBooks listing, 4 used copies recorded), Yutopian Enterprises (AbeBooks listing plus all 54 Yutopian items on Schachversand Niggemann, mostly discontinued with EUR prices), and Ishi Press (AbeBooks listing, which turned out to be almost entirely non-Go titles, so nothing added from it). Also recorded a few Ishi Press Go titles seen in search snippets (Sakata, Iwamoto, Kageyama, Janice Kim, Elementary Go Series, Schiller's Torre Attack); these are less verified than the Niggemann and AbeBooks records. Caveats: some first-batch entries (Hinoki ISBNs and prices, Ishi Press offers) were taken from search snippets and listing text rather than full product pages, and I did not re-verify them. A repeat fetch of the Hinoki AbeBooks page was blocked as a duplicate. Remaining: verify Ishi Press Go titles on retailer pages, find a full Hinoki catalog beyond AbeBooks, and check which Yutopian titles are still in print at yutopian.com. Leads queued for each.",
+    "added": 44,
+    "merged": 20,
+    "offers_added": 61,
+    "new_leads": 3
+   }
+  ]
+ }
+]

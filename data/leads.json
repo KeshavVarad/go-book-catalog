@@ -45,7 +45,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Covered Hinoki Press (AbeBooks listing, 4 used copies recorded), Yutopian Enterprises (AbeBooks listing plus all 54 Yutopian items on Schachversand Niggemann, mostly discontinued with EUR prices), and Ishi Press (AbeBooks listing, which turned out to be almost entirely non-Go titles, so nothing added from it). Also recorded a few Ishi Press Go titles seen in search snippets (Sakata, Iwamoto, Kageyama, Janice Kim, Elementary Go Series, Schiller's Torre Attack); these are less verified than the Niggemann and AbeBooks records. Caveats: some first-batch entries (Hinoki ISBNs and prices, Ishi Press offers) were taken from search snippets and listing text rather than full product pages, and I did not re-verify them. A repeat fetch of the Hinoki AbeBooks page was blocked as a duplicate. Remaining: verify Ishi Press Go titles on retailer pages, find a full Hinoki catalog beyond AbeBooks, and check which Yutopian titles are still in print at yutopian.com. Leads queued for each.",
+  "last_run": "2026-12-22",
+  "result": {
+   "added": 44,
+   "merged": 20,
+   "offers_added": 61,
+   "new_leads": 3,
+   "tool_calls": 19
+  }
  },
  {
   "id": "Le04a94d05a",
@@ -193,6 +202,36 @@
   "priority": 25,
   "kind": "periodicals",
   "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L13eeb295b4",
+  "text": "Catalog Hinoki Press Go books (The Heart of Go Discovery series, Yoda, Takao, Rissei) from hinokipress or other retailer pages, with ISBNs and prices; AbeBooks publisher page only lists 4 used copies.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:Lc9c41c41ed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Le5a6ae6a3d",
+  "text": "Verify and complete Ishi Press Go titles (Sakata Modern Joseki and Fuseki, The Middle Game of Go, Ishi Press Go Series, Elementary Go Series, Torre Attack) using publisher or retailer pages such as anusha.com and uscfsales.com, with current prices.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:Lc9c41c41ed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L0577fa5117",
+  "text": "Catalog Yutopian Enterprises titles still in print from yutopian.com or other retailers (Go Seigen Winning a Won Game series, Art of Go Series, Dictionary of Basic Fuseki, Nihon Ki-in Handbook series) with current prices.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:Lc9c41c41ed",
   "status": "open",
   "added": "2026-12-22",
   "attempts": 0

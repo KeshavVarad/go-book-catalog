@@ -1,5 +1,185 @@
 [
  {
+  "id": "isbn-9780852239193",
+  "title": "The Complete A. to Z. Guide of Good Sex",
+  "authors": [
+   "David Delvin"
+  ],
+  "language": "und",
+  "isbn13": "9780852239193",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL3910781W"
+  },
+  "reason": "Sex guide; unrelated subject",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9780934332255",
+  "title": "Though silence",
+  "authors": [
+   "Christopher Howell"
+  ],
+  "language": "eng",
+  "isbn13": "9780934332255",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL72893W"
+  },
+  "reason": "Poetry collection; unrelated to Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9781453851258",
+  "title": "Go by Example",
+  "authors": [
+   "Neil Moffatt"
+  ],
+  "language": "eng",
+  "isbn13": "9781453851258",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL39857682W"
+  },
+  "reason": "'Go by Example' is a tutorial for the Go programming language",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9781510722972",
+  "title": "Ghost Island and the Mystery of Charmander",
+  "authors": [
+   "Ken A. Moore"
+  ],
+  "language": "eng",
+  "isbn13": "9781510722972",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL25051348W"
+  },
+  "reason": "Pokémon book, unrelated to Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9781571312587",
+  "title": "The frog run",
+  "authors": [
+   "Elder, John"
+  ],
+  "language": "eng",
+  "isbn13": "9781571312587",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL2717163W"
+  },
+  "reason": "Literary/nature book (The Frog Run); not about Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9782708109490",
+  "title": "L' art subtil du management",
+  "authors": [
+   "Armel Marin"
+  ],
+  "language": "fre",
+  "isbn13": "9782708109490",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL6976522W"
+  },
+  "reason": "Management book; Go at most a metaphor",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9784022566201",
+  "title": "Sakka ga mita Masuda shōgi",
+  "authors": [
+   "Asahi Shinbunsha. Tōkyō Honsha. Gakugeibu"
+  ],
+  "language": "jpn",
+  "isbn13": "9784022566201",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL18550102W"
+  },
+  "reason": "Shogi (Masuda shogi)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9784140162026",
+  "title": "桂馬の両アタリ",
+  "authors": [
+   "先崎学"
+  ],
+  "language": "jpn",
+  "isbn13": "9784140162026",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL42989229W"
+  },
+  "reason": "About shogi (桂馬 knight piece); author is a shogi writer",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9784381005984",
+  "title": "Shōgi jōseki no kagi",
+  "authors": [
+   "Teruichi Aono"
+  ],
+  "language": "jpn",
+  "isbn13": "9784381005984",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL13705546W"
+  },
+  "reason": "Shōgi (shogi) joseki book",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9784584191286",
+  "title": "羽生善治神様が愛した青年",
+  "authors": [
+   "田中寅彦"
+  ],
+  "language": "jpn",
+  "isbn13": "9784584191286",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL44711842W"
+  },
+  "reason": "About Hanyu Yoshiharu, a shogi player",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9784766921052",
+  "title": "Habu Yoshiharu",
+  "authors": [
+   "Junsei Oya"
+  ],
+  "language": "jpn",
+  "isbn13": "9784766921052",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL9948235W"
+  },
+  "reason": "Biography of shogi player Habu Yoshiharu",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9784895636292",
+  "title": "Taikyokusuru kotoba",
+  "authors": [
+   "Yoshiharu Habu"
+  ],
+  "language": "jpn",
+  "isbn13": "9784895636292",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL9690090W"
+  },
+  "reason": "Habu Yoshiharu's book on shogi (taikyoku = shogi game)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
   "id": "isbn-9787500916734",
   "title": "Jian ming tu jie wu zi qi",
   "authors": [
@@ -30,6 +210,122 @@
   "date": "2026-12-22"
  },
  {
+  "id": "isbn-9788960867208",
+  "title": "Misaeng",
+  "authors": [
+   "T'ae-ho Yun"
+  ],
+  "language": "kor",
+  "isbn13": "9788960867208",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32837951W"
+  },
+  "reason": "Office-life drama (Misaeng), not about Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-06f126e4246d",
+  "title": "Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei",
+  "authors": [
+   "Kokuritsu Kokkai Toshokan (Japan)"
+  ],
+  "language": "chi",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL33207850W"
+  },
+  "reason": "General microfiche collection of Meiji-era books from the National Diet Library, not specifically about Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-1b0d5e7a612b",
+  "title": "Six roads from Abilene: some personal recollections of Edgar Eisenhower",
+  "authors": [
+   "Edgar Eisenhower"
+  ],
+  "language": "eng",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL7341311W"
+  },
+  "reason": "Personal recollections of Edgar Eisenhower; unrelated to Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-3d297afce8cc",
+  "title": "Fujimi Jōseki",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32753410W"
+  },
+  "reason": "Archaeological report on jōseki (foundation stones) in Fujimi",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-4950836a6647",
+  "title": "Susohanagawa senjōchi isekigun Owari jōseki",
+  "authors": [
+   "Nagano-shi Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23929610W"
+  },
+  "reason": "Jōseki means castle ruins (Owari castle site)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-4c28afca81a6",
+  "title": "Sakado jōseki kashin yashikiato kakunin chōsa hōkokuso",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32755307W"
+  },
+  "reason": "Jōseki here means castle stone wall (site survey report)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-5121e778ce05",
+  "title": "Miyake Saijō jōseki hakkutsu chōsa hōkoku",
+  "authors": [
+   "Mie-ken Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22865619W"
+  },
+  "reason": "Jōseki here means castle ruins (Miyake Saijō castle)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-557cf91d10d8",
+  "title": "Minakuchi Okayama jōseki shikutsu chōsa hōkokusho",
+  "authors": [
+   "Shiga-ken Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22808287W"
+  },
+  "reason": "Jōseki here means castle ruins (Okayama castle survey)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
   "id": "k-5924a3563518",
   "title": "A program of master strength to play five-in-a-row",
   "authors": [
@@ -45,6 +341,51 @@
   "date": "2026-12-22"
  },
  {
+  "id": "k-5e7467a21df7",
+  "title": "Shiseki Kannonji jōseki ishigaki kiso chōsa hōkokusho",
+  "authors": [
+   "Shiga-ken Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23190572W"
+  },
+  "reason": "Jōseki here means castle stone wall (Kannonji site survey)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-732a5ac17c1c",
+  "title": "Shiseki hozon seibi jigyō shiseki Okayama jōseki honmaru shita no dan hakkutsu chōsa hōkoku",
+  "authors": [
+   "Okayama-shi Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23815093W"
+  },
+  "reason": "Jōseki here means castle stone wall (Okayama site report)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-75d08c047862",
+  "title": "Shiseki Mōri-shi jōseki (Kōriyamajō ato Tajii Sarugakejō ato) hozon kanri keikaku sakutei hōkokusho",
+  "authors": [
+   "Japan) Yoshida-chō Kyōiku Iinkai (Hiroshima-ken"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23069363W"
+  },
+  "reason": "Jōseki means castle ruins (Mōri-shi castle site preservation report)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
   "id": "k-7e7e3ad051a9",
   "title": "Wu zi qi ru men",
   "authors": [
@@ -57,6 +398,266 @@
   },
   "reason": "title is about another game (rule filter)",
   "by": "rule",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-88a2ac777b98",
+  "title": "Sano jōseki (Kasugaokajō)",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23757200W"
+  },
+  "reason": "Jōseki here means castle stone wall (Kasugaokajō)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-8cf896b452d9",
+  "title": "Ege jōseki hakkutsu chōsa gaihō.",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL19540783M"
+  },
+  "reason": "Archaeological report on jōseki (foundation stones), not Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-9425d1dec8ca",
+  "title": "Inamura jōseki, Usui jōseki hakkutsu chōsa hōkoku",
+  "authors": [
+   "Chiba-ken Bunkazai Sentā"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22865934W"
+  },
+  "reason": "Inamura and Usui jōseki are castle ruins (archaeological excavation report), not Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-a4414c3f6773",
+  "title": "Oshio iseki, nagano jinja iseki, dainichiji iseki, eboshigata jōseki, mikkaichi iseki, kamigaoka kinseibo",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32792661W"
+  },
+  "reason": "Archaeological site survey; 'jōseki' is a place name",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-a59d1f41babd",
+  "title": "Nakadana iseki, Nagaizaku joseki",
+  "authors": [
+   "Gunma-ken Shōwa-mura Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23047166W"
+  },
+  "reason": "Jōseki here means castle ruins (Nagaizaku castle site survey)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-a948a7f7c95a",
+  "title": "Nihon oyobi Nihonjin",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL18730847W"
+  },
+  "reason": "General 1908 book on Japan and the Japanese, not Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-aaa461a61860",
+  "title": "Taga jōseki",
+  "authors": [
+   "Miyagi-ken Taga Jōseki Chōsa Kenkyūjo"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22863037W"
+  },
+  "reason": "Taga jōseki is Taga castle ruins survey",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-b7b28a11b828",
+  "title": "Sumano iseki (Ugashimadai Kurohamaki dokaku), Shimosatori iseki (Kikōki jūkyoato), Shukuanaijō ato (jōseki)",
+  "authors": [
+   "Gunma-ken Kyōiku Iinkai. Bunkazai Hogoka"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22845349W"
+  },
+  "reason": "Jōseki/iseki means archaeological site ruins",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-c25238bf8399",
+  "title": "Shiseki Tsugaru-shi jōseki (Hirosakijō ato) Shinomaru hakkutsu chōsa hōkokusho",
+  "authors": [
+   "Hirosaki-shi Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32786897W"
+  },
+  "reason": "Jōseki means castle ruins (Hirosaki castle excavation report)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-cb46f4d75466",
+  "title": "Ogawa jōseki hakkutsu chōsa hōkokusho",
+  "authors": [],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22695610W"
+  },
+  "reason": "Archaeological excavation report; 'Ogawa jōseki' is a site name",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-cf14f9a2ba07",
+  "title": "盘河马探秘",
+  "authors": [
+   "刘殿中"
+  ],
+  "language": "chi",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL44957601W"
+  },
+  "reason": "About 盤河馬, a Chinese chess-style game, not Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-db191f99f54a",
+  "title": "Nakakuki jōseki",
+  "authors": [
+   "Oyama-shi Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32842494W"
+  },
+  "reason": "Jōseki here means castle ruins (Nakakuki castle site)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-e4f9382e0211",
+  "title": "Minowa jōseki",
+  "authors": [
+   "Gunma-ken Kyōiku Iinkai. Bunkazai Hogoka"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL22802334W"
+  },
+  "reason": "Jōseki here means castle ruins (Minowa castle)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-f3585bbd9928",
+  "title": "A game of go",
+  "authors": [
+   "Haskell Small"
+  ],
+  "language": "und",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL46985344W"
+  },
+  "reason": "Haskell Small's 'A Game of Go' is a music score, not a book about Go",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-f4f69f7002fd",
+  "title": "Nishihara iseki, Nedo jōseki",
+  "authors": [
+   "Abiko-shi Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23005062W"
+  },
+  "reason": "Archaeological site report (Nishihara and Nedo sites in Abiko); 'jōseki' here is a place name, not Go joseki",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-f90ebdd0b817",
+  "title": "Nagasoe iseki, Nakatsu jōseki (goyō yashiki ato), Hoyaike yōseki",
+  "authors": [
+   "Nakatsu-shi Kyōiku Iinkai"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23602828W"
+  },
+  "reason": "Jōseki here means castle ruins (Nakatsu castle site survey)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-f932e0fd127b",
+  "title": "Shuri jōseki",
+  "authors": [
+   "Okinawa Kenritsu Maizō Bunkazai Sentā"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL23888684W"
+  },
+  "reason": "Jōseki here means ruins of Shuri castle (Okinawa cultural properties)",
+  "by": "llm-review",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-fad63b8df796",
+  "title": "Shiseki Mōri-shi jōseki, Kōriyamajō ato",
+  "authors": [
+   "Hiroshima-ken Kyōiku Iinkai. Bunkaka"
+  ],
+  "language": "jpn",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL32109861W"
+  },
+  "reason": "Jōseki here means castle ruins (Mōri-shi castle site survey), not Go joseki",
+  "by": "llm-review",
   "date": "2026-12-22"
  }
 ]
