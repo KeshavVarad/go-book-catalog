@@ -12,7 +12,7 @@ import re
 from typing import Any, Callable, Dict, List, Optional
 
 from .catalog import Catalog, today
-from .llm import BudgetExceeded, OpenRouter
+from .llm import BudgetExceeded, OpenRouter, parse_json_items
 from .web import http_get
 
 PROMPT = """Write a short English summary for each Go (weiqi/baduk/igo) book below, for a catalog aimed at Go players and collectors.
@@ -97,7 +97,8 @@ def summarize_catalog(llm: OpenRouter, catalog: Catalog, limit: int = 400, batch
         except BudgetExceeded:
             log("  summaries stopped: budget used")
             break
-        answers = {int(x["n"]): x for x in _parse(choice["message"].get("content") or "")}
+        answers = {int(x["n"]): x for x in parse_json_items(choice["message"].get("content") or "", log)
+                   if str(x.get("n", "")).isdigit()}
         for n, b in enumerate(chunk, start=1):
             a: Optional[Dict[str, Any]] = answers.get(n)
             if a is None:

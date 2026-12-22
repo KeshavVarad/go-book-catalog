@@ -106,3 +106,27 @@ def parse_args(raw: str) -> Dict[str, Any]:
         return v if isinstance(v, dict) else {}
     except json.JSONDecodeError:
         return {"__invalid_json__": raw[:200]}
+
+
+def parse_json_items(text: str, log=None) -> List[Dict[str, Any]]:
+    """Pull a list of {"n": ...} objects out of a model reply, tolerating code fences, stray prose,
+    truncation and individual malformed objects (each object is parsed on its own as a fallback)."""
+    text = re.sub(r"```(?:json)?", "", text or "")
+    m = re.search(r"\[.*\]", text, re.S)
+    if m:
+        try:
+            v = json.loads(m.group())
+            items = [x for x in v if isinstance(x, dict)] if isinstance(v, list) else []
+            if items:
+                return items
+        except json.JSONDecodeError:
+            pass
+    items = []
+    for obj in re.findall(r"\{[^{}]*\}", text, re.S):
+        try:
+            items.append(json.loads(obj))
+        except json.JSONDecodeError:
+            continue
+    if not items and log:
+        log("  could not parse model reply: " + text[:300].replace("\n", " "))
+    return items

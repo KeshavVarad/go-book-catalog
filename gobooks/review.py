@@ -6,7 +6,7 @@ import re
 from typing import Any, Callable, Dict, List
 
 from .catalog import Catalog, today
-from .llm import BudgetExceeded, OpenRouter
+from .llm import BudgetExceeded, OpenRouter, parse_json_items
 
 PROMPT = """Below is a numbered list of catalog entries collected for a bibliography of books about the board game Go (weiqi 围棋/圍棋, baduk 바둑, igo 囲碁). Library subject tags are sometimes wrong, so some entries are about other things.
 
@@ -58,7 +58,7 @@ def review_catalog(llm: OpenRouter, catalog: Catalog, batch: int = 60, log: Call
         except BudgetExceeded:
             log("  review stopped: budget used")
             break
-        verdicts = {int(x["n"]): x for x in _parse(choice["message"].get("content") or "") if str(x.get("n")).isdigit()}
+        verdicts = {int(x["n"]): x for x in parse_json_items(choice["message"].get("content") or "", log) if str(x.get("n")).isdigit()}
         for n, b in enumerate(chunk, start=1):
             v = verdicts.get(n)
             if not v or v.get("verdict") not in ("go", "mixed", "unsure", "not_go"):
