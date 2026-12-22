@@ -108,7 +108,7 @@ function filtered() {
     if (has === "offers" && !(b.offers || []).length) return false;
     if (has === "priced" && !bestOffer(b)) return false;
     if (terms.length) {
-      const hay = (b._hay ??= [b.title, b.subtitle, b.original_title, ...(b.authors || []), b.publisher, b.isbn13, b.isbn10, b.year]
+      const hay = (b._hay ??= [b.title, b.subtitle, b.original_title, b.summary, ...(b.authors || []), b.publisher, b.isbn13, b.isbn10, b.year]
         .filter(Boolean).join(" ").toLowerCase());
       return terms.every((t) => hay.includes(t));
     }
@@ -155,6 +155,7 @@ function renderList() {
       <div class="t">${esc(b.title)}${b.subtitle ? `<span class="a">: ${esc(b.subtitle)}</span>` : ""}</div>
       <div class="price">${o ? esc(money(o.price, o.currency)) : ""}</div>
       <div class="a">${esc((b.authors || []).slice(0, 3).join(", ") || "Unknown author")}</div>
+      ${b.summary ? `<div class="sum">${esc(b.summary)}</div>` : ""}
       <div class="meta">
         <span class="chip">${esc(langName(b.language))}</span>
         ${b.year ? `<span class="chip">${esc(b.year)}</span>` : ""}
@@ -165,6 +166,14 @@ function renderList() {
   $("#more").hidden = list.length <= state.shown;
   $("#more").textContent = `Show more (${nf.format(list.length - state.shown)} left)`;
 }
+
+// How each summary was produced (see gobooks/summarize.py), so readers know how far to trust it.
+const SUMMARY_BASIS = {
+  page: "Summary from the publisher or seller's page",
+  description: "Summary condensed from a library description",
+  subjects: "Summary inferred from library subject headings",
+  title: "Summary inferred from the title only",
+};
 
 function openBook(b) {
   const rows = [
@@ -179,6 +188,8 @@ function openBook(b) {
     <button class="close" aria-label="Close">✕</button>
     <h3>${esc(b.title)}</h3>
     ${b.subtitle ? `<div class="sub">${esc(b.subtitle)}</div>` : ""}
+    ${b.summary ? `<p class="summary">${esc(b.summary)}</p>
+      <div class="basis">${esc(SUMMARY_BASIS[b.summary_basis] || "Summary")}</div>` : ""}
     <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
     <h2>Offers</h2>
     ${offers.length ? offers.map((o) => {
