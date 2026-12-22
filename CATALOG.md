@@ -1,13 +1,13 @@
 # Go / Weiqi / Baduk Book Catalog
 
-1125 books · 192 with sourcing info · 107 with a price.
+1126 books · 192 with sourcing info · 107 with a price.
 
-By language: Japanese 557, Chinese 261, English 246, Korean 30, Unknown 15, French 5, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
+By language: Japanese 557, Chinese 261, English 247, Korean 30, Unknown 15, French 5, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
 
 Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 
 
-## English (246)
+## English (247)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
@@ -201,6 +201,7 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | The Elementary Go Series, Volume Three: Tesuji |  |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
 | The Elementary Go Series, Volume Two: 38 Basic Josekis |  |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
 | The Endgame (Elementary Go Series, Vol 6) | Tomoko Ogawa | 1990 | 9784871870153 |  |  |
+| The frog run | Elder, John | 2001 | 9781571312587 |  |  |
 | The game of wei-chi | Daniele Pecorini, Tong Shu | 1929 | 9789971492595 |  |  |
 | The Great Joseki Debate | Honda Kunihisa | 1992 | 9784871870351 |  |  |
 | The Heart of Go Discovery 1: Perceiving the Direction of Play | Kobayashi Satoru |  | 9780978887421 | 125.0 USD | [mountain (AbeBooks)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |

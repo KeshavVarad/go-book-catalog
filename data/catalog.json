@@ -6692,6 +6692,38 @@
   },
   {
    "authors": [
+    "Elder, John"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9781571312587",
+   "isbn13": "9781571312587",
+   "language": "eng",
+   "notes": "Nature memoir about maple sugaring in Vermont; Go is one of its threads (publisher: 'moving from the game of Go to the Psalms and Bashō'). LC subject heading 'Go (Game)'.",
+   "offers": [],
+   "publisher": "Milkweed Editions",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL2717163W"
+   },
+   "review": {
+    "by": "user",
+    "date": "2026-12-22",
+    "verdict": "mixed"
+   },
+   "sources": [
+    "restored"
+   ],
+   "subtitle": "Words and Wildness in the Vermont Woods",
+   "title": "The frog run",
+   "topics": [
+    "memoir",
+    "nature writing",
+    "Go culture"
+   ],
+   "updated": "2026-12-22",
+   "year": 2001
+  },
+  {
+   "authors": [
     "Daniele Pecorini",
     "Tong Shu"
    ],
@@ -30404,6 +30436,6 @@
    "year": 1988
   }
  ],
- "count": 1125,
+ "count": 1126,
  "generated": "2026-12-22"
 }
