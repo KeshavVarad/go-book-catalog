@@ -1,8 +1,8 @@
 # Go / Weiqi / Baduk Book Catalog
 
-1124 books · 192 with sourcing info · 107 with a price.
+1125 books · 192 with sourcing info · 107 with a price.
 
-By language: Japanese 557, Chinese 261, English 246, Korean 29, Unknown 15, French 5, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
+By language: Japanese 557, Chinese 261, English 246, Korean 30, Unknown 15, French 5, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
 
 Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 
@@ -258,7 +258,7 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | ヒカルの碁 8 | Yumi Hotta, Takeshi Obata | 2000 | 9781421506425 |  |  |
 | 圍棋戰聖 | Peter Hainzl | 2020 | 9798672942483 |  |  |
 
-## Other languages (878)
+## Other languages (879)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
@@ -688,6 +688,7 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Meikai zushiki igo daijiten (Japanese) | Tamejirō Suzuki | 1900 |  |  |  |
 | Meishōbu wa oshieru (Japanese) | Sakata, Eio | 1965 |  |  |  |
 | Microbial still alive who did not. 2: Challenge (Korean edition) (Korean) | T'ae-ho Yun | 2012 | 9788960865594 |  |  |
+| Misaeng (Korean) | T'ae-ho Yun |  | 9788960867208 |  |  |
 | Miyashita igo kenkyūshitsu (Japanese) | Shūyō Miyashita | 1953 |  |  |  |
 | Mohan igo jōseki tsūkai (Japanese) | Yasunobu Inoue | 1938 |  |  |  |
 | Mohan igo nishigo no yōketsu (Japanese) | Kyūkō Masui | 1926 |  |  |  |

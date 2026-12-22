@@ -18957,6 +18957,29 @@
   },
   {
    "authors": [
+    "T'ae-ho Yun"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9788960867208",
+   "isbn13": "9788960867208",
+   "language": "kor",
+   "offers": [],
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL32837951W"
+   },
+   "review": {
+    "by": "user",
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
+   "sources": [
+    "restored"
+   ],
+   "title": "Misaeng",
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
     "Shūyō Miyashita"
    ],
    "first_seen": "2026-12-22",
@@ -30381,6 +30404,6 @@
    "year": 1988
   }
  ],
- "count": 1124,
+ "count": 1125,
  "generated": "2026-12-22"
 }

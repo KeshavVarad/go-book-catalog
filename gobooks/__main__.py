@@ -1,4 +1,4 @@
-"""CLI: python -m gobooks {harvest,review,agent,export,stats,leads,run}"""
+"""CLI: python -m gobooks {harvest,review,restore,agent,export,stats,leads,run}"""
 from __future__ import annotations
 
 import argparse
@@ -23,6 +23,8 @@ def main(argv=None) -> int:
                        help="Tool-calling turns per lead")
         p.add_argument("--model", default=os.environ.get("GOBOOKS_MODEL", "anthropic/claude-haiku-5.5"))
     sub.choices["run"].add_argument("--harvest", action="store_true")
+    rs = sub.add_parser("restore", help="Put back a book the review removed (by id or title substring).")
+    rs.add_argument("query")
     rv = sub.add_parser("review", help="LLM check that every unreviewed book is really about Go; removes the rest.")
     rv.add_argument("--budget", type=float, default=0.25)
     rv.add_argument("--model", default=os.environ.get("GOBOOKS_MODEL", "anthropic/claude-haiku-5.5"))
@@ -48,9 +50,20 @@ def main(argv=None) -> int:
         res = run_agent(max(0.0, args.budget - review_spent), args.max_leads, args.max_steps, args.model)
         _log_run(res, args)
         print(json.dumps({k: v for k, v in res.items() if k != "leads_worked"}, indent=1, ensure_ascii=False))
+    if args.cmd == "restore":
+        cat = Catalog()
+        found = cat.restore(args.query)
+        if len(found) == 1:
+            cat.save()
+            print(f"Restored: {found[0]['title']} -> {found[0]['restored_id']}")
+        else:
+            print(f"{len(found)} excluded entries match; give an exact id:" if found else "No excluded entry matches.")
+            for e in found:
+                print(f"  {e['id']}  {e.get('title')}  ({e.get('reason')})")
+            return 1
     if args.cmd == "review":
         _review(args.budget, args.model)
-    if args.cmd in ("export", "run", "harvest", "review"):
+    if args.cmd in ("export", "run", "harvest", "review", "restore"):
         from .export import export_all
         print(json.dumps(export_all(Catalog()), indent=1))
     if args.cmd == "stats":

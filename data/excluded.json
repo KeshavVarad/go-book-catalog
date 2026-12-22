@@ -210,21 +210,6 @@
   "date": "2026-12-22"
  },
  {
-  "id": "isbn-9788960867208",
-  "title": "Misaeng",
-  "authors": [
-   "T'ae-ho Yun"
-  ],
-  "language": "kor",
-  "isbn13": "9788960867208",
-  "refs": {
-   "openlibrary": "https://openlibrary.org/works/OL32837951W"
-  },
-  "reason": "Office-life drama (Misaeng), not about Go",
-  "by": "llm-review",
-  "date": "2026-12-22"
- },
- {
   "id": "k-06f126e4246d",
   "title": "Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei",
   "authors": [

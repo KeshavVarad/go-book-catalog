@@ -190,13 +190,35 @@ class Catalog:
         b = self.books.pop(bid)
         self._remember_exclusion({"id": bid, "title": b.get("title"), "authors": b.get("authors", []),
                                   "language": b.get("language"), "isbn13": b.get("isbn13"),
-                                  "refs": b.get("refs", {}), "reason": reason, "by": by, "date": today()})
+                                  "refs": b.get("refs", {}), "reason": reason, "by": by, "date": today(),
+                                  "record": b})
         for idx in (self.isbn_index, self.key_index):
             for k in [k for k, v in idx.items() if v == bid]:
                 del idx[k]
         for ids in self.title_index.values():
             if bid in ids:
                 ids.remove(bid)
+
+    def restore(self, query: str) -> List[Dict[str, Any]]:
+        """Put excluded entries back, matched by exact id or title substring. Returns the matches; only
+        restores when exactly one entry matches (or the query is an exact id)."""
+        q = query.strip().lower()
+        matches = [e for e in self.excluded if e["id"].lower() == q] or \
+                  [e for e in self.excluded if q in (e.get("title") or "").lower()]
+        if len(matches) != 1:
+            return matches
+        e = matches[0]
+        self.excluded.remove(e)
+        self.excluded_keys = set()
+        for other in self.excluded:
+            self.excluded_keys.update(self._exclusion_keys(other))
+        rec = dict(e.get("record") or {k: e.get(k) for k in ("title", "authors", "language", "isbn13", "refs")})
+        srcs = rec.pop("sources", None) or ["restored"]
+        res = self.upsert(rec, source=srcs[0])
+        b = self.books[res["id"]]
+        b["review"] = {"verdict": "go", "by": "user", "date": today()}  # never auto-removed again
+        e["restored_id"] = res["id"]
+        return [e]
 
     # ------------------------------------------------------------------ mutation
     def upsert(self, rec: Dict[str, Any], source: str) -> Dict[str, Any]:
