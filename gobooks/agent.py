@@ -26,6 +26,9 @@ Rules:
 - Never invent data. Prices, ISBNs and years must come from a page or search result you actually saw in this task. If you only know a title and author, record just that.
 - Only Go books. Skip chess, the Go programming language, general board-game compendiums with a short Go chapter, and Go-themed merchandise that is not a book. Go-themed fiction and Go magazines/yearbooks count.
 - English books matter most: be exhaustive there. Books in every other language are wanted too.
+- Authors: only record an author the page shows for that specific book. If unsure, leave authors out rather than guess. Before adding books without an ISBN, use catalog_search: if the catalog already has the same book, reuse its exact title and authors so the records merge.
+- Old or archived pages (e.g. a personal-site copy of a price list, a page with an old copyright date) may show outdated prices: still record them, but say so in the offer's notes (e.g. "archived price list, c. 2005") and set availability to "unknown".
+- Record the books from each page with add_books right after reading it, before fetching the next page: older page contents are dropped from your context, so re-reading a page you already processed wastes the budget.
 - Record books in batches of up to 25 as you go (don't hold everything until the end). The catalog merges duplicates by ISBN or title+author, so re-adding a known book with new offers or fields is useful, not wasteful.
 - Paginate: when a shop or list has multiple pages or categories, go through all of them (fetch_page with include_links=true shows the navigation).
 - Prefer fetching the actual retailer/publisher page over relying on search snippets for prices.
@@ -95,7 +98,7 @@ TOOLS: List[Dict[str, Any]] = [
             "summary": {"type": "string"}}}}},
 ]
 
-KEEP_RECENT_TOOL_RESULTS = 4  # older page/search dumps are elided to keep context (and cost) small
+KEEP_RECENT_TOOL_RESULTS = 6  # older page/search dumps are elided to keep context (and cost) small
 
 
 class LeadRun:
@@ -104,6 +107,7 @@ class LeadRun:
         self.stats = {"added": 0, "merged": 0, "offers_added": 0, "new_leads": 0, "tool_calls": 0}
         self.finished: Dict[str, str] = {}
         self.fetch_failures: Dict[str, int] = {}
+        self.fetched: set = set()
 
     # ------------------------------------------------------------------ tool implementations
     def t_web_search(self, query: str, num_results: int = 8) -> Any:
@@ -112,6 +116,11 @@ class LeadRun:
     def t_fetch_page(self, url: str, include_links: bool = False, offset: int = 0) -> Any:
         if self.fetch_failures.get(url, 0) >= 2:
             return {"error": "this URL already failed twice; move on"}
+        seen_key = (url.rstrip("/"), offset)
+        if seen_key in self.fetched:
+            return {"note": "You already fetched this exact page section in this task and should have recorded its books. "
+                            "Move on to a different page or offset, or call finish."}
+        self.fetched.add(seen_key)
         try:
             return web.fetch_page(url, include_links=include_links, offset=offset)
         except (requests.RequestException, PermissionError) as e:

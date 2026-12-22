@@ -94,7 +94,7 @@
    "pages": 245,
    "publisher": "Ishi Press",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL4843863W"
+    "openlibrary": "https://openlibrary.org/works/OL35358078W"
    },
    "sources": [
     "openlibrary"
@@ -425,11 +425,21 @@
    "isbn10": "4871870308",
    "isbn13": "9784871870306",
    "language": "eng",
-   "offers": [],
+   "offers": [
+    {
+     "availability": "borrow",
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 0,
+     "seller": "Open Library / Internet Archive",
+     "url": "https://openlibrary.org/works/OL17672255W"
+    }
+   ],
    "pages": 92,
    "publisher": "Ishi Press",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL4843798W"
+    "openlibrary": "https://openlibrary.org/works/OL17672255W"
    },
    "sources": [
     "openlibrary"
@@ -539,63 +549,14 @@
    "authors": [
     "Haruyama Isamu",
     "Nagahara Yoshiaki",
-    "Haruyama, Isamu"
+    "Haruyama, Isamu",
+    "Yoshiaki Nagahara",
+    "Isamu Haruyama"
    ],
    "first_seen": "2026-12-22",
    "id": "isbn-9784906574025",
    "isbn10": "4906574025",
    "isbn13": "9784906574025",
-   "language": "eng",
-   "offers": [],
-   "pages": 172,
-   "publisher": "Kiseido Publishing Company",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL7058483W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Basic techniques of go",
-   "updated": "2026-12-22",
-   "year": 2002
-  },
-  {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-9f633f82c5f9",
-   "language": "eng",
-   "level": "beginner",
-   "offers": [
-    {
-     "checked": "2026-12-22",
-     "condition": "new",
-     "currency": "USD",
-     "price": 12,
-     "seller": "Kiseido",
-     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K02"
-   },
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "Basic Techniques of Go",
-   "topics": [
-    "beginner",
-    "tesuji"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
-   "authors": [
-    "Yoshiaki Nagahara",
-    "Isamu Haruyama"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-20cd96decc0f",
    "language": "eng",
    "level": "beginner",
    "offers": [
@@ -606,22 +567,34 @@
      "price": 8.99,
      "seller": "Kiseido e-Book",
      "url": "https://kiseidopublishing.com/e-books/"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 12,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
     }
    ],
-   "publisher": "Kiseido",
+   "pages": 172,
+   "publisher": "Kiseido Publishing Company",
    "refs": {
-    "kiseido_code": "K02"
+    "kiseido_code": "K02",
+    "openlibrary": "https://openlibrary.org/works/OL7058483W"
    },
    "sources": [
+    "openlibrary",
     "agent:L202e657c6b"
    ],
-   "title": "Basic Techniques of Go",
+   "title": "Basic techniques of go",
    "topics": [
     "beginner",
     "tesuji",
     "endgame"
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-22",
+   "year": 2002
   },
   {
    "authors": [
@@ -935,13 +908,26 @@
   },
   {
    "authors": [
+    "Yoshio Ishida",
     "Ishida, Yoshio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-bae9f5350bc3",
+   "id": "isbn-9784906574223",
+   "isbn10": "490657422X",
+   "isbn13": "9784906574223",
    "language": "eng",
-   "offers": [],
-   "publisher": "Ishi Press",
+   "offers": [
+    {
+     "availability": "borrow",
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 0,
+     "seller": "Open Library / Internet Archive",
+     "url": "https://openlibrary.org/works/OL16916095W"
+    }
+   ],
+   "publisher": "Japan Publications Trading Co",
    "refs": {
     "openlibrary": "https://openlibrary.org/works/OL5531133W"
    },
@@ -950,7 +936,7 @@
    ],
    "title": "Dictionary of basic joseki",
    "updated": "2026-12-22",
-   "year": 1977
+   "year": 2002
   },
   {
    "authors": [
@@ -1404,7 +1390,7 @@
    ],
    "edition": "2nd",
    "first_seen": "2026-12-22",
-   "id": "k-6b1347e3bccc",
+   "id": "k-a6cf5f707af5",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -1460,7 +1446,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-2681355e7bc0",
+   "id": "k-b2a684a193c3",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -1505,7 +1491,7 @@
     "Kazunari Furuyama"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-ee6d6529d0dd",
+   "id": "k-66e7eb676daa",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -1730,6 +1716,28 @@
   },
   {
    "authors": [
+    "Matthews, Charles Ph. D."
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9780071429771",
+   "isbn10": "0071429778",
+   "isbn13": "9780071429771",
+   "language": "eng",
+   "offers": [],
+   "pages": 224,
+   "publisher": "McGraw-Hill",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL17435549M"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Go",
+   "updated": "2026-12-22",
+   "year": 2004
+  },
+  {
+   "authors": [
     "Peter Shotwell"
    ],
    "first_seen": "2026-12-22",
@@ -1750,45 +1758,6 @@
    "title": "Go",
    "updated": "2026-12-22",
    "year": 2003
-  },
-  {
-   "authors": [
-    "Cho Chikun"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9784906574506",
-   "isbn10": "4906574505",
-   "isbn13": "9784906574506",
-   "language": "eng",
-   "offers": [],
-   "pages": 138,
-   "publisher": "Kiseido Publishing Co",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL9066437W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Go",
-   "updated": "2026-12-22",
-   "year": 1997
-  },
-  {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-f9abaebc8314",
-   "language": "eng",
-   "offers": [],
-   "publisher": "Nihon Kiin",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL17435549M"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Go",
-   "updated": "2026-12-22",
-   "year": 1973
   },
   {
    "authors": [
@@ -1814,25 +1783,25 @@
   },
   {
    "authors": [
-    "Matthews, Charles Ph. D."
+    "Cho Chikun"
    ],
    "first_seen": "2026-12-22",
-   "id": "isbn-9780071429771",
-   "isbn10": "0071429778",
-   "isbn13": "9780071429771",
+   "id": "isbn-9784906574506",
+   "isbn10": "4906574505",
+   "isbn13": "9784906574506",
    "language": "eng",
    "offers": [],
-   "pages": 224,
-   "publisher": "McGraw-Hill",
+   "pages": 138,
+   "publisher": "Kiseido Publishing Co",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL5730577W"
+    "openlibrary": "https://openlibrary.org/works/OL9066437W"
    },
    "sources": [
     "openlibrary"
    ],
    "title": "Go",
    "updated": "2026-12-22",
-   "year": 2004
+   "year": 1997
   },
   {
    "authors": [
@@ -2336,10 +2305,18 @@
     "Kano Yoshinori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-a6771f3b724c",
+   "id": "k-286ce40ded31",
    "language": "eng",
    "level": "beginner",
    "offers": [
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 6.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    },
     {
      "checked": "2026-12-22",
      "condition": "new",
@@ -2375,40 +2352,11 @@
    "updated": "2026-12-22"
   },
   {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-913b4ee83ae7",
-   "language": "eng",
-   "offers": [
-    {
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 6.99,
-     "seller": "Kiseido e-Book",
-     "url": "https://kiseidopublishing.com/e-books/"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K46"
-   },
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "Graded Go Problems for Beginners, Vol. 1",
-   "topics": [
-    "beginner",
-    "tsumego"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
    "authors": [
     "Kano Yoshinori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-bac4962190f6",
+   "id": "k-b546db0eab0d",
    "language": "eng",
    "level": "beginner",
    "offers": [
@@ -2450,7 +2398,7 @@
     "Kano Yoshinori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-18b3b15e858b",
+   "id": "k-6983a22b1d60",
    "language": "eng",
    "level": "beginner",
    "offers": [
@@ -2492,7 +2440,7 @@
     "Kano Yoshinori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-b2bf6e22229f",
+   "id": "k-de3fb96c4add",
    "language": "eng",
    "level": "beginner",
    "offers": [
@@ -2534,7 +2482,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-84b722e0b121",
+   "id": "k-2fe1895b4a51",
    "language": "eng",
    "level": "dan",
    "offers": [
@@ -2568,7 +2516,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-64a9498bcf57",
+   "id": "k-7f4707028b8b",
    "language": "eng",
    "level": "dan",
    "offers": [
@@ -2602,7 +2550,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-472d20ab1f84",
+   "id": "k-173884b71569",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -2636,7 +2584,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-8845f1280fd9",
+   "id": "k-226a7878c2d1",
    "language": "eng",
    "level": "dan",
    "offers": [
@@ -2671,7 +2619,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-57b3141d471b",
+   "id": "k-7f876fc73c6a",
    "language": "eng",
    "level": "dan",
    "offers": [
@@ -2705,7 +2653,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-37f16b453f29",
+   "id": "k-949512f02751",
    "language": "eng",
    "level": "dan",
    "offers": [
@@ -2739,7 +2687,7 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d469a33aa0f9",
+   "id": "k-70be3e41fa0d",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -3051,24 +2999,6 @@
     "Toshirō Kageyama"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d7114f08902e",
-   "language": "eng",
-   "offers": [],
-   "pages": 204,
-   "publisher": "Ishi Press",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL6474399W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Kage's secret chronicles of handicap go",
-   "updated": "2026-12-22",
-   "year": 1975
-  },
-  {
-   "authors": [],
-   "first_seen": "2026-12-22",
    "id": "k-c92ac6d69f22",
    "language": "eng",
    "level": "beginner",
@@ -3082,18 +3012,22 @@
      "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
     }
    ],
+   "pages": 204,
    "publisher": "Kiseido",
    "refs": {
-    "kiseido_code": "K17"
+    "kiseido_code": "K17",
+    "openlibrary": "https://openlibrary.org/works/OL6474399W"
    },
    "sources": [
-    "agent:L202e657c6b"
+    "agent:L202e657c6b",
+    "openlibrary"
    ],
    "title": "Kage's Secret Chronicles of Handicap Go",
    "topics": [
     "handicap"
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-22",
+   "year": 1975
   },
   {
    "authors": [
@@ -3278,51 +3212,14 @@
   },
   {
    "authors": [
-    "Toshirō Kageyama"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-08e5a11ba4e4",
-   "language": "eng",
-   "offers": [],
-   "pages": 268,
-   "publisher": "Ishi Press",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL6474400W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Lessons in the fundamentals of go",
-   "updated": "2026-12-22",
-   "year": 1978
-  },
-  {
-   "authors": [
     "Kageyama Toshiro",
-    "Toshiro Kageyama"
+    "Toshiro Kageyama",
+    "Toshirō Kageyama"
    ],
    "first_seen": "2026-12-22",
    "id": "isbn-9783940563057",
    "isbn10": "3940563056",
    "isbn13": "9783940563057",
-   "language": "eng",
-   "offers": [],
-   "pages": 244,
-   "publisher": "Kiseido Publishing Co",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL32107983W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Lessons in the fundamentals of go",
-   "updated": "2026-12-22",
-   "year": 1996
-  },
-  {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-18259632c2b5",
    "language": "eng",
    "level": "beginner",
    "offers": [
@@ -3335,18 +3232,22 @@
      "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
     }
    ],
-   "publisher": "Kiseido",
+   "pages": 244,
+   "publisher": "Kiseido Publishing Co",
    "refs": {
-    "kiseido_code": "K28"
+    "kiseido_code": "K28",
+    "openlibrary": "https://openlibrary.org/works/OL6474400W"
    },
    "sources": [
+    "openlibrary",
     "agent:L202e657c6b"
    ],
-   "title": "Lessons in the Fundamentals of Go",
+   "title": "Lessons in the fundamentals of go",
    "topics": [
     "beginner"
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-22",
+   "year": 1996
   },
   {
    "authors": [
@@ -3465,31 +3366,14 @@
    "year": 2022
   },
   {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9784906574735",
-   "isbn10": "4906574734",
-   "isbn13": "9784906574735",
-   "language": "eng",
-   "offers": [],
-   "publisher": "Kiseido",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL19813055W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Making good shape",
-   "updated": "2026-12-22",
-   "year": 2002
-  },
-  {
    "authors": [
     "Rob van Zeijst",
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-fcd916587cec",
+   "id": "isbn-9784906574735",
+   "isbn10": "4906574734",
+   "isbn13": "9784906574735",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -3513,18 +3397,21 @@
    ],
    "publisher": "Kiseido",
    "refs": {
-    "kiseido_code": "K73"
+    "kiseido_code": "K73",
+    "openlibrary": "https://openlibrary.org/works/OL19813055W"
    },
    "series": "Mastering the Basics",
    "sources": [
+    "openlibrary",
     "agent:L202e657c6b"
    ],
-   "title": "Making Good Shape",
+   "title": "Making good shape",
    "topics": [
     "shape",
     "middle game"
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-22",
+   "year": 2002
   },
   {
    "authors": [
@@ -3607,7 +3494,7 @@
     "Sakata Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-625cf7c15abc",
+   "id": "isbn-9780923891756",
    "isbn10": "0923891765",
    "isbn13": "9780923891756",
    "language": "eng",
@@ -3649,7 +3536,7 @@
   {
    "authors": [],
    "first_seen": "2026-12-22",
-   "id": "k-41a5ac9dfd8b",
+   "id": "k-4048bd1cbb80",
    "language": "eng",
    "offers": [],
    "pages": 47,
@@ -4287,9 +4174,12 @@
    "year": 1979
   },
   {
-   "authors": [],
+   "authors": [
+    "Akira Ishida",
+    "James Davies"
+   ],
    "first_seen": "2026-12-22",
-   "id": "k-4d7ec55e639f",
+   "id": "k-5ad8c9a06a7d",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4301,32 +4191,7 @@
      "price": 15,
      "seller": "Kiseido",
      "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K14"
-   },
-   "series": "Elementary Go Series",
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "The Elementary Go Series, Volume Five: Attack and Defense",
-   "topics": [
-    "middle game"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
-   "authors": [
-    "Akira Ishida",
-    "James Davies"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-bdd2904c726d",
-   "language": "eng",
-   "level": "kyu",
-   "offers": [
+    },
     {
      "checked": "2026-12-22",
      "condition": "new",
@@ -4361,43 +4226,11 @@
    "updated": "2026-12-22"
   },
   {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-568a84ac0088",
-   "language": "eng",
-   "level": "kyu",
-   "offers": [
-    {
-     "checked": "2026-12-22",
-     "condition": "new",
-     "currency": "USD",
-     "notes": "1550 yen",
-     "price": 13,
-     "seller": "Kiseido",
-     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K13"
-   },
-   "series": "Elementary Go Series",
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "The Elementary Go Series, Volume Four: Life and Death",
-   "topics": [
-    "life and death",
-    "tsumego"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
    "authors": [
     "James Davies"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-194d706544c4",
+   "id": "k-62eb19bf73b1",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4427,6 +4260,15 @@
      "price": 22,
      "seller": "Kiseido",
      "url": "https://kiseidopublishing.com/book-details/"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1550 yen",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
     }
    ],
    "publisher": "Kiseido",
@@ -4445,42 +4287,11 @@
    "updated": "2026-12-22"
   },
   {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-fc77720f3f73",
-   "language": "eng",
-   "level": "beginner",
-   "offers": [
-    {
-     "checked": "2026-12-22",
-     "condition": "new",
-     "currency": "USD",
-     "notes": "1550 yen",
-     "price": 13,
-     "seller": "Kiseido",
-     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K10"
-   },
-   "series": "Elementary Go Series",
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "The Elementary Go Series, Volume One: In the Beginning",
-   "topics": [
-    "fundamentals"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
    "authors": [
     "Ikuro Ishigure"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-7c9dc2253395",
+   "id": "k-64544337282e",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4502,6 +4313,15 @@
      "price": 9.99,
      "seller": "Kiseido e-Book",
      "url": "https://kiseidopublishing.com/app.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1550 yen",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
     }
    ],
    "publisher": "Kiseido",
@@ -4516,14 +4336,18 @@
    "title": "The Elementary Go Series, Volume One: In the Beginning",
    "topics": [
     "fuseki",
-    "opening"
+    "opening",
+    "fundamentals"
    ],
    "updated": "2026-12-22"
   },
   {
-   "authors": [],
+   "authors": [
+    "Yoshiaki Nagahara",
+    "Richard Bozulich"
+   ],
    "first_seen": "2026-12-22",
-   "id": "k-a30be91ccf89",
+   "id": "k-d89fca0e79a7",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4535,32 +4359,7 @@
      "price": 15,
      "seller": "Kiseido",
      "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K16"
-   },
-   "series": "Elementary Go Series",
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "The Elementary Go Series, Volume Seven: Handicap Go",
-   "topics": [
-    "handicap"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
-   "authors": [
-    "Yoshiaki Nagahara",
-    "Richard Bozulich"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-c391d00506ef",
-   "language": "eng",
-   "level": "kyu",
-   "offers": [
+    },
     {
      "checked": "2026-12-22",
      "condition": "new",
@@ -4589,7 +4388,7 @@
   {
    "authors": [],
    "first_seen": "2026-12-22",
-   "id": "k-b53f96ab9083",
+   "id": "k-c9981c38dc58",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4638,7 +4437,7 @@
   {
    "authors": [],
    "first_seen": "2026-12-22",
-   "id": "k-95000e5566eb",
+   "id": "k-03efec4a5a97",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4687,7 +4486,7 @@
   {
    "authors": [],
    "first_seen": "2026-12-22",
-   "id": "k-1c72d259bcfa",
+   "id": "k-cfe4d3e37cea",
    "language": "eng",
    "level": "kyu",
    "offers": [
@@ -4921,47 +4720,9 @@
   },
   {
    "authors": [
-    "Scott A. Boorman"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-65d86b78ddce",
-   "language": "eng",
-   "offers": [],
-   "pages": 242,
-   "publisher": "Oxford University Press",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL18526413W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "The protracted game",
-   "updated": "2026-12-22",
-   "year": 1969
-  },
-  {
-   "authors": [
+    "Scott Boorman",
+    "Scott A. Boorman",
     "Scott Archer Boorman"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-f5d57617f978",
-   "language": "eng",
-   "offers": [],
-   "pages": 242,
-   "publisher": "Oxford University Press",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL11613230W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "The protracted game",
-   "updated": "2026-12-22",
-   "year": 1969
-  },
-  {
-   "authors": [
-    "Scott Boorman"
    ],
    "first_seen": "2026-12-22",
    "id": "isbn-9780195014938",
@@ -4972,7 +4733,7 @@
    "pages": 256,
    "publisher": "Oxford University Press, USA",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL8001729W"
+    "openlibrary": "https://openlibrary.org/works/OL11613230W"
    },
    "sources": [
     "openlibrary"
@@ -4982,41 +4743,12 @@
    "year": 1971
   },
   {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-1e3e6d0bf12c",
-   "language": "eng",
-   "level": "beginner",
-   "offers": [
-    {
-     "checked": "2026-12-22",
-     "condition": "new",
-     "currency": "USD",
-     "price": 13,
-     "seller": "Kiseido",
-     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
-    }
-   ],
-   "publisher": "Kiseido",
-   "refs": {
-    "kiseido_code": "K31"
-   },
-   "sources": [
-    "agent:L202e657c6b"
-   ],
-   "title": "The Second Book of Go",
-   "topics": [
-    "beginner"
-   ],
-   "updated": "2026-12-22"
-  },
-  {
    "authors": [
     "Kano Yoshinori"
    ],
    "edition": "Revised (2018)",
    "first_seen": "2026-12-22",
-   "id": "k-090205cf1b45",
+   "id": "k-45fb28ca6eb9",
    "language": "eng",
    "level": "beginner",
    "offers": [
@@ -5057,6 +4789,7 @@
    "isbn10": "4906574319",
    "isbn13": "9784906574315",
    "language": "eng",
+   "level": "beginner",
    "offers": [
     {
      "availability": "borrow",
@@ -5066,17 +4799,30 @@
      "price": 0,
      "seller": "Open Library / Internet Archive",
      "url": "https://openlibrary.org/works/OL4843840W"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
     }
    ],
    "pages": 156,
    "publisher": "Kiseido Publishing Company",
    "refs": {
+    "kiseido_code": "K31",
     "openlibrary": "https://openlibrary.org/works/OL4843840W"
    },
    "sources": [
-    "openlibrary"
+    "openlibrary",
+    "agent:L202e657c6b"
    ],
    "title": "The Second Book of Go (Beginner and Elementary Go Books)",
+   "topics": [
+    "beginner"
+   ],
    "updated": "2026-12-22",
    "year": 1998
   },
@@ -5250,11 +4996,14 @@
    "authors": [
     "Karl Baker"
    ],
+   "edition": "Revised Seventh Edition",
    "first_seen": "2026-12-22",
    "id": "k-fbaed9fe29a2",
    "language": "eng",
+   "level": "beginner",
    "notes": "CORRECTION: the publisher, edition and year fields in my earlier record came from memory, not from a page I saw, and should be disregarded. The only thing verified is that ymimports.com hosts a page titled 'How to Play Go' credited to Karl Baker (https://www.ymimports.com/pages/how-to-play-go); I did not read the full page text. Not a for-sale listing.",
    "offers": [],
+   "publisher": "American Go Foundation",
    "refs": {
     "ymimports": "https://www.ymimports.com/pages/how-to-play-go"
    },
@@ -5262,7 +5011,12 @@
     "agent:L4888b923c1"
    ],
    "title": "The Way to Go",
-   "updated": "2026-12-22"
+   "topics": [
+    "beginner",
+    "rules"
+   ],
+   "updated": "2026-12-22",
+   "year": 2008
   },
   {
    "authors": [
@@ -6109,7 +5863,7 @@
   {
    "authors": [],
    "first_seen": "2026-12-22",
-   "id": "k-bd1f1db1931e",
+   "id": "k-c1c513804f18",
    "language": "jpn",
    "offers": [],
    "pages": 213,
@@ -6123,21 +5877,6 @@
    "title": "30-nen no kiseki",
    "updated": "2026-12-22",
    "year": 1984
-  },
-  {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-b2e106468a8b",
-   "language": "und",
-   "offers": [],
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL35358078W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "38 Basic Joseki",
-   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -6226,33 +5965,6 @@
    "year": 1990
   },
   {
-   "authors": [
-    "Davies, James"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-8245e32afb07",
-   "language": "und",
-   "offers": [
-    {
-     "availability": "borrow",
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 0,
-     "seller": "Open Library / Internet Archive",
-     "url": "https://openlibrary.org/works/OL17672255W"
-    }
-   ],
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL17672255W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "An introduction to Go",
-   "updated": "2026-12-22"
-  },
-  {
    "authors": [],
    "first_seen": "2026-12-22",
    "id": "k-d0a054d80d31",
@@ -6274,7 +5986,7 @@
     "Shuyo Miyashita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-81180c8a004e",
+   "id": "k-d8c0feb04ed2",
    "language": "jpn",
    "offers": [],
    "pages": 232,
@@ -6294,7 +6006,7 @@
     "Hajime Yasunaga"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-8d24ae56a653",
+   "id": "k-ef69c12445b1",
    "language": "jpn",
    "offers": [],
    "pages": 152,
@@ -6679,7 +6391,7 @@
     "Kensaku Segoe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-0a92be90b850",
+   "id": "k-e63b38e30548",
    "language": "jpn",
    "offers": [],
    "pages": 160,
@@ -6891,7 +6603,7 @@
     "Cho, Chʻi-hun"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-31760d440cae",
+   "id": "k-f6d8d0bc9122",
    "language": "jpn",
    "offers": [],
    "pages": 194,
@@ -6933,7 +6645,7 @@
     "Chʼi-hun Cho"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-857d8485a1e0",
+   "id": "k-482757a89bc9",
    "language": "jpn",
    "offers": [],
    "pages": 240,
@@ -6993,7 +6705,7 @@
     "Shūkaku Takagawa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3837e95f6b8a",
+   "id": "k-5de368e8f97c",
    "language": "jpn",
    "offers": [],
    "pages": 96,
@@ -7525,37 +7237,6 @@
    "updated": "2026-12-22"
   },
   {
-   "authors": [
-    "Yoshio Ishida"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9784906574223",
-   "isbn10": "490657422X",
-   "isbn13": "9784906574223",
-   "language": "und",
-   "offers": [
-    {
-     "availability": "borrow",
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 0,
-     "seller": "Open Library / Internet Archive",
-     "url": "https://openlibrary.org/works/OL16916095W"
-    }
-   ],
-   "publisher": "Japan Publications Trading Co",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL16916095W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Dictionary of basic joseki",
-   "updated": "2026-12-22",
-   "year": 2002
-  },
-  {
    "authors": [],
    "first_seen": "2026-12-22",
    "id": "isbn-9784906574230",
@@ -7973,7 +7654,7 @@
     "Kensaku Segoe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-b79b5cf123d7",
+   "id": "k-acc6eae888ec",
    "language": "jpn",
    "offers": [],
    "pages": 160,
@@ -8051,7 +7732,7 @@
     "Minoru Kitani"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-11d24b190cf8",
+   "id": "k-63f9a73d7472",
    "language": "jpn",
    "offers": [],
    "pages": 188,
@@ -8211,7 +7892,7 @@
     "Shūsai Honʼinbō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-61ef11c91b06",
+   "id": "k-e4514225662d",
    "language": "jpn",
    "offers": [],
    "pages": 147,
@@ -8455,7 +8136,7 @@
     "Sakata, Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-8f639ae34dbd",
+   "id": "k-cf505b0da4b3",
    "language": "jpn",
    "offers": [],
    "pages": 220,
@@ -8475,7 +8156,7 @@
     "Michihira Takabe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-2308bd4b86bb",
+   "id": "k-ff7d87956531",
    "language": "jpn",
    "offers": [],
    "pages": 200,
@@ -8495,7 +8176,7 @@
     "Katsukiyo Kubomatsu"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3a674c240e1b",
+   "id": "k-6578cd730280",
    "language": "jpn",
    "offers": [],
    "pages": 100,
@@ -8515,7 +8196,7 @@
     "Tadashi Mihori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-48c782bb3b64",
+   "id": "k-5b30623ee252",
    "language": "jpn",
    "offers": [],
    "pages": 117,
@@ -8535,7 +8216,7 @@
     "Utarō Hashimoto"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d47908926dfe",
+   "id": "k-ba293ee2c095",
    "language": "jpn",
    "offers": [],
    "publisher": "Seibundō Shinkōsha",
@@ -8554,7 +8235,7 @@
     "Sakata, Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-558dd7c621ab",
+   "id": "k-c8c27c26ba20",
    "language": "jpn",
    "offers": [],
    "pages": 220,
@@ -8574,7 +8255,7 @@
     "Utarō Hashimoto"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-29a44edc56f0",
+   "id": "k-ddaf98a5eaf5",
    "language": "jpn",
    "offers": [],
    "publisher": "Sanseidō",
@@ -8593,7 +8274,7 @@
     "Udō, Toshio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-4e88306d0c29",
+   "id": "k-9f22be1d6a7e",
    "language": "jpn",
    "offers": [],
    "pages": 227,
@@ -8613,7 +8294,7 @@
     "Sakata, Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-c42b3710193f",
+   "id": "k-24aa58fad980",
    "language": "jpn",
    "offers": [],
    "pages": 220,
@@ -8633,7 +8314,7 @@
     "Katsukiyo Kubomatsu"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d32690946a15",
+   "id": "k-32bb1755314c",
    "language": "jpn",
    "offers": [],
    "publisher": "Seibundō Shinkōsha",
@@ -8652,7 +8333,7 @@
     "Sakata, Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-b7477266dc65",
+   "id": "k-6ad27ff67742",
    "language": "jpn",
    "offers": [],
    "pages": 220,
@@ -8672,7 +8353,7 @@
     "Sakata, Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-87f38480a1e7",
+   "id": "k-e6594428713c",
    "language": "jpn",
    "offers": [],
    "pages": 220,
@@ -8692,7 +8373,7 @@
     "Genʾichirō Shimoda"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-2342898eed06",
+   "id": "k-38fa246aa533",
    "language": "jpn",
    "offers": [],
    "pages": 224,
@@ -8835,7 +8516,7 @@
     "Zekken Hirotsuki"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-73a5eee99e23",
+   "id": "k-d44048d758ec",
    "language": "jpn",
    "offers": [],
    "pages": 88,
@@ -8913,7 +8594,7 @@
     "Kensaku Segoe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-34bf8971e848",
+   "id": "k-8635ccf35040",
    "language": "jpn",
    "offers": [],
    "pages": 100,
@@ -9050,7 +8731,7 @@
     "Makoto Katō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-b55d3149b580",
+   "id": "k-63e94ba60173",
    "language": "jpn",
    "offers": [],
    "publisher": "Nihon Kiin",
@@ -9569,7 +9250,7 @@
     "Shūkaku Takagawa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-67b22836a033",
+   "id": "k-6b547352345a",
    "language": "jpn",
    "offers": [],
    "publisher": "Shibunkan",
@@ -9668,7 +9349,7 @@
     "Sakata, Eio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-f41379c3e249",
+   "id": "k-21d41a320963",
    "language": "jpn",
    "offers": [],
    "publisher": "Jitsugyō no Nihonsha",
@@ -9803,7 +9484,7 @@
     "Go, Seigen"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-fc3b7f5b43ec",
+   "id": "k-dbb65bd10b5e",
    "language": "jpn",
    "offers": [],
    "pages": 120,
@@ -9844,7 +9525,7 @@
     "Shuyo Miyashita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-af28bab27afd",
+   "id": "k-1e8c1968a1a3",
    "language": "jpn",
    "offers": [],
    "pages": 256,
@@ -10396,7 +10077,7 @@
     "Heijirō Hirose"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-fe391bac8b8e",
+   "id": "k-39b5f7eff607",
    "language": "jpn",
    "offers": [],
    "pages": 86,
@@ -10534,7 +10215,7 @@
     "Kyūkō Masui"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-6e3ac5f40840",
+   "id": "k-b75dcf4d4d44",
    "language": "jpn",
    "offers": [],
    "pages": 146,
@@ -10673,7 +10354,7 @@
     "Hōjirō Nakane"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-6e132593b6c2",
+   "id": "k-eb53527cc8cf",
    "language": "jpn",
    "offers": [],
    "pages": 100,
@@ -10732,7 +10413,7 @@
     "Kazuo Ueda"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-2ab04470df88",
+   "id": "k-845157ebfb3e",
    "language": "jpn",
    "offers": [],
    "pages": 94,
@@ -11029,7 +10710,7 @@
     "Kensaku Segoe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-9ce4e66cee01",
+   "id": "k-01be165a0630",
    "language": "jpn",
    "offers": [],
    "pages": 39,
@@ -11225,7 +10906,7 @@
     "Tamejirō Suzuki"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-40c27d8f6edc",
+   "id": "k-c7d763cda131",
    "language": "jpn",
    "offers": [],
    "pages": 77,
@@ -11245,7 +10926,7 @@
     "Osamu Miura"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-0235af61f68f",
+   "id": "k-437e23609675",
    "language": "jpn",
    "offers": [],
    "pages": 259,
@@ -11265,7 +10946,7 @@
     "Chōjirō Soga"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-6d61bbb9d608",
+   "id": "k-a9a42baf35e1",
    "language": "jpn",
    "offers": [],
    "publisher": "Hatsubaimoto, Amano Osamu Shōten",
@@ -11284,7 +10965,7 @@
     "Nobuaki Maeda"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-9387e1b3e44a",
+   "id": "k-4a30f16e6cc5",
    "language": "jpn",
    "offers": [],
    "publisher": "Sōkōsha",
@@ -11303,7 +10984,7 @@
     "Kikuko Yoshida"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3b4b5358248c",
+   "id": "k-2f1652f8cda2",
    "language": "jpn",
    "offers": [],
    "pages": 91,
@@ -11323,7 +11004,7 @@
     "Shūkaku Takagawa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-39e065f6a95b",
+   "id": "k-448fff7f8505",
    "language": "jpn",
    "offers": [],
    "pages": 200,
@@ -11343,7 +11024,7 @@
     "Yasunobu Inoue"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-8f0085945ffa",
+   "id": "k-280fb9e4fd1c",
    "language": "jpn",
    "offers": [],
    "pages": 61,
@@ -11363,7 +11044,7 @@
     "Nakayama, Noriyuki"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-33563791eb0d",
+   "id": "k-899eb107f146",
    "language": "jpn",
    "offers": [],
    "pages": 232,
@@ -11383,7 +11064,7 @@
     "Hanjūrō Yoshida"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-481548764e73",
+   "id": "k-3a17c22f3332",
    "language": "jpn",
    "offers": [],
    "pages": 92,
@@ -11403,7 +11084,7 @@
     "Kikuchi, Yasurō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3e059a2bae01",
+   "id": "k-8acbf5c95c99",
    "language": "jpn",
    "offers": [],
    "pages": 222,
@@ -11423,7 +11104,7 @@
     "Seichi Takahashi"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-82e480c1ad6e",
+   "id": "k-0844ffb175fd",
    "language": "jpn",
    "offers": [],
    "pages": 98,
@@ -11443,7 +11124,7 @@
     "Kei Iwasa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3d0fbeff8d15",
+   "id": "k-0907a74fa71e",
    "language": "jpn",
    "offers": [],
    "pages": 130,
@@ -11635,26 +11316,6 @@
   },
   {
    "authors": [
-    "Hōenkai"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-f4b561f655b8",
-   "language": "jpn",
-   "offers": [],
-   "pages": 148,
-   "publisher": "Seikadō Shoten",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL23096837W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Igo shinʼan jōseki",
-   "updated": "2026-12-22",
-   "year": 1915
-  },
-  {
-   "authors": [
     "Genkichi Seki"
    ],
    "first_seen": "2026-12-22",
@@ -11672,6 +11333,26 @@
    "title": "Igo shinʼan jōseki",
    "updated": "2026-12-22",
    "year": 1912
+  },
+  {
+   "authors": [
+    "Hōenkai"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-f4b561f655b8",
+   "language": "jpn",
+   "offers": [],
+   "pages": 148,
+   "publisher": "Seikadō Shoten",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL23096837W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Igo shinʼan jōseki",
+   "updated": "2026-12-22",
+   "year": 1915
   },
   {
    "authors": [
@@ -11718,7 +11399,7 @@
     "Kamejirō Abe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-f08e970da699",
+   "id": "k-dbc67466f3ea",
    "language": "jpn",
    "offers": [],
    "pages": 123,
@@ -12053,7 +11734,7 @@
     "Itsurō Tsuyamori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-dabff9b8fa95",
+   "id": "k-4a059b0fa61a",
    "language": "jpn",
    "offers": [],
    "pages": 110,
@@ -12155,7 +11836,7 @@
     "Hideki Hōjō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-48f261e9e381",
+   "id": "k-3d050084c35f",
    "language": "jpn",
    "offers": [],
    "pages": 224,
@@ -12196,7 +11877,7 @@
     "Itsurō Toyamori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-081478fd20bc",
+   "id": "k-5814fc23805c",
    "language": "jpn",
    "offers": [
     {
@@ -12494,28 +12175,6 @@
   },
   {
    "authors": [
-    "Qiu, Xin."
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9789868141100",
-   "isbn10": "9868141109",
-   "isbn13": "9789868141100",
-   "language": "chi",
-   "offers": [],
-   "pages": 254,
-   "publisher": "Xing yi wen hua shi ye you xian gong si",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL5503830W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Jiao hai zi xue wei qi",
-   "updated": "2026-12-22",
-   "year": 2005
-  },
-  {
-   "authors": [
     "Li chang gao wei qi ji chu jiao yan shi"
    ],
    "first_seen": "2026-12-22",
@@ -12545,6 +12204,28 @@
    "title": "Jiao hai zi xue wei qi",
    "updated": "2026-12-22",
    "year": 2007
+  },
+  {
+   "authors": [
+    "Qiu, Xin."
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9789868141100",
+   "isbn10": "9868141109",
+   "isbn13": "9789868141100",
+   "language": "chi",
+   "offers": [],
+   "pages": 254,
+   "publisher": "Xing yi wen hua shi ye you xian gong si",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL5503830W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Jiao hai zi xue wei qi",
+   "updated": "2026-12-22",
+   "year": 2005
   },
   {
    "authors": [
@@ -12583,7 +12264,7 @@
     "Shuyo Miyashita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-c396f6903746",
+   "id": "k-ac24dc5e2864",
    "language": "jpn",
    "offers": [],
    "pages": 268,
@@ -13149,7 +12830,7 @@
     "Go, Seigen"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-06bb71d9be6b",
+   "id": "k-ab2b956f304c",
    "language": "jpn",
    "offers": [],
    "publisher": "Bungei Shunjū Shinsha",
@@ -13168,7 +12849,7 @@
     "Makoto Katō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-4218f93c0e42",
+   "id": "k-4f74ff5e8295",
    "language": "jpn",
    "offers": [],
    "pages": 206,
@@ -13287,7 +12968,7 @@
     "Yoshinori Kanō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d8e8b69210b2",
+   "id": "k-2e522695563c",
    "language": "jpn",
    "offers": [],
    "pages": 190,
@@ -13327,7 +13008,7 @@
     "Kensaku Segoe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-72cd80aec964",
+   "id": "k-ddc54a2b900f",
    "language": "jpn",
    "offers": [],
    "pages": 168,
@@ -13430,7 +13111,7 @@
     "Kyūkō Masui"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-5774fe723f80",
+   "id": "k-6465629a95bb",
    "language": "jpn",
    "offers": [],
    "publisher": "Ōsakayagō",
@@ -13449,7 +13130,7 @@
     "Zekken Hirotsuki"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-c94047b05f27",
+   "id": "k-cfd17d246874",
    "language": "jpn",
    "offers": [],
    "pages": 206,
@@ -13929,7 +13610,7 @@
     "Hajime Yasunaga"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-9e5273f5b240",
+   "id": "k-bd387a53414a",
    "language": "jpn",
    "offers": [],
    "pages": 120,
@@ -14009,7 +13690,7 @@
     "Esaki, Masanori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-66550d16007b",
+   "id": "k-1e2e3a9f8e33",
    "language": "jpn",
    "offers": [],
    "pages": 235,
@@ -14154,7 +13835,7 @@
     "Yoshimichi Watanabe"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d163633bbc7d",
+   "id": "k-3deae91f5ba7",
    "language": "jpn",
    "offers": [],
    "pages": 508,
@@ -14191,7 +13872,7 @@
     "Heijirō Hirose"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-a88a75f72eb5",
+   "id": "k-ac3112630979",
    "language": "jpn",
    "offers": [],
    "pages": 86,
@@ -14367,7 +14048,7 @@
     "Shuyo Miyashita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-f85825f79338",
+   "id": "k-0bb7ef7dea8e",
    "language": "jpn",
    "offers": [],
    "pages": 265,
@@ -14410,7 +14091,7 @@
     "Ishida, Yoshio"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d8991f0321cf",
+   "id": "k-6adf8cd8dafc",
    "language": "jpn",
    "offers": [],
    "pages": 218,
@@ -14482,7 +14163,7 @@
     "Go, Seigen"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-58b35f764d9b",
+   "id": "k-911c713cdfca",
    "language": "jpn",
    "offers": [],
    "pages": 124,
@@ -15003,7 +14684,7 @@
     "Shūsai Honʼinbō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3380a2d32d99",
+   "id": "k-9e480358b8c5",
    "language": "jpn",
    "offers": [],
    "pages": 266,
@@ -15290,7 +14971,7 @@
     "Kyūkō Masui"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-579ded8e6d81",
+   "id": "k-0cae1c2717ed",
    "language": "jpn",
    "offers": [],
    "pages": 130,
@@ -15771,7 +15452,7 @@
     "Junʼichi Karigane"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d05c6ee01da2",
+   "id": "k-3cd90a09997e",
    "language": "jpn",
    "offers": [],
    "publisher": "Tomi no Nihonsha",
@@ -15929,7 +15610,7 @@
     "Kyūkō Masui"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-053e38024469",
+   "id": "k-59c37eb78e54",
    "language": "jpn",
    "offers": [],
    "pages": 125,
@@ -15989,7 +15670,7 @@
     "Kazuo Sometani"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-5d283ec5557e",
+   "id": "k-30c7e2fe1e09",
    "language": "jpn",
    "offers": [],
    "pages": 138,
@@ -16009,7 +15690,7 @@
     "Kyūkō Masui"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-bf65e57d78c3",
+   "id": "k-1a9ead1d435a",
    "language": "jpn",
    "offers": [],
    "pages": 150,
@@ -16049,7 +15730,7 @@
     "Junʼichi Karigane"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-fce19d5d8f9b",
+   "id": "k-140b76c4b177",
    "language": "jpn",
    "offers": [],
    "pages": 167,
@@ -16791,7 +16472,7 @@
     "Sōji Ogishi"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-9afab7a551c4",
+   "id": "k-b1bf096bde4f",
    "language": "jpn",
    "offers": [],
    "pages": 111,
@@ -16830,7 +16511,7 @@
     "Minoru Kitani"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-a9dfbd64e36b",
+   "id": "k-968cd697ea40",
    "language": "jpn",
    "offers": [],
    "publisher": "Nihon Kiin",
@@ -17076,7 +16757,7 @@
     "Shūkaku Takagawa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-d571c0b76b1a",
+   "id": "k-463fc9c45e5c",
    "language": "jpn",
    "offers": [],
    "publisher": "Shibunkan",
@@ -17484,7 +17165,7 @@
     "Minoru Kitani"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-5200a0067688",
+   "id": "k-aab6e091a764",
    "language": "jpn",
    "offers": [],
    "pages": 175,
@@ -17544,7 +17225,7 @@
     "Shūkaku Takagawa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-3a46d486f2f0",
+   "id": "k-6dd9256aa7a7",
    "language": "jpn",
    "offers": [],
    "pages": 179,
@@ -17602,7 +17283,7 @@
     "Kentarō Inagaki"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-ba4f3855fe73",
+   "id": "k-72cd2749d718",
    "language": "jpn",
    "offers": [],
    "pages": 234,
@@ -17667,24 +17348,6 @@
    "pages": 46,
    "publisher": "Yajima Seishindō",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL23514071W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Shinsen igo jizai",
-   "updated": "2026-12-22",
-   "year": 1897
-  },
-  {
-   "authors": [],
-   "first_seen": "2026-12-22",
-   "id": "k-c770a586494c",
-   "language": "jpn",
-   "offers": [],
-   "pages": 46,
-   "publisher": "Yajima Seishindō",
-   "refs": {
     "openlibrary": "https://openlibrary.org/works/OL23506173W"
    },
    "sources": [
@@ -17692,7 +17355,7 @@
    ],
    "title": "Shinsen igo jizai",
    "updated": "2026-12-22",
-   "year": 1907
+   "year": 1897
   },
   {
    "authors": [
@@ -17876,7 +17539,7 @@
     "Utaki Haneda"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-ea20f9df177a",
+   "id": "k-5888bd5b1cda",
    "language": "jpn",
    "offers": [],
    "pages": 319,
@@ -18057,7 +17720,7 @@
     "Okayama-shi Kyōiku Iinkai"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-04ff6a5574ea",
+   "id": "k-732a5ac17c1c",
    "language": "jpn",
    "offers": [],
    "pages": 341,
@@ -18230,7 +17893,7 @@
     "Torii Nabejirō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-36270d619b97",
+   "id": "k-39eba3a4f3f6",
    "language": "jpn",
    "offers": [],
    "pages": 99,
@@ -18290,7 +17953,7 @@
     "Kōjirō Morita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-6e2bf993bf28",
+   "id": "k-26476c0517fb",
    "language": "jpn",
    "offers": [],
    "pages": 115,
@@ -18369,7 +18032,7 @@
     "Kōjirō Morita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-c74e75dc0cfa",
+   "id": "k-1daf274ebbc7",
    "language": "jpn",
    "offers": [],
    "pages": 103,
@@ -18447,7 +18110,7 @@
     "Shunsaku Hirata"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-27aeece7da1f",
+   "id": "k-9316bab75e8b",
    "language": "jpn",
    "offers": [],
    "pages": 254,
@@ -18467,7 +18130,7 @@
     "Hōseki Yamashiro"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-92fe910efb14",
+   "id": "k-1bea4abab397",
    "language": "jpn",
    "offers": [],
    "pages": 115,
@@ -18611,7 +18274,7 @@
     "Tokujirō Kaneda"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-5f9f0b723b3e",
+   "id": "k-1af62365adcc",
    "language": "jpn",
    "offers": [],
    "publisher": "Shinshindō Shuppanbu",
@@ -18628,7 +18291,7 @@
   {
    "authors": [],
    "first_seen": "2026-12-22",
-   "id": "k-9ca2d00c66b1",
+   "id": "k-da3855cf2792",
    "language": "jpn",
    "offers": [],
    "publisher": "Nihon Kiin",
@@ -18807,58 +18470,6 @@
   },
   {
    "authors": [
-    "Huang yan",
-    "Yan Huang",
-    "Chenglai Jin"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9787543637016",
-   "isbn10": "7543637006",
-   "isbn13": "9787543637016",
-   "language": "chi",
-   "offers": [
-    {
-     "availability": "borrow",
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 0,
-     "seller": "Open Library / Internet Archive",
-     "url": "https://openlibrary.org/works/OL27058633W"
-    },
-    {
-     "availability": "borrow",
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 0,
-     "seller": "Open Library / Internet Archive",
-     "url": "https://openlibrary.org/works/OL28765850W"
-    },
-    {
-     "availability": "borrow",
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 0,
-     "seller": "Open Library / Internet Archive",
-     "url": "https://openlibrary.org/works/OL20596587W"
-    }
-   ],
-   "pages": 123,
-   "publisher": "Qing dao chu ban she",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL20596587W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Su cheng wei qi",
-   "updated": "2026-12-22",
-   "year": 2006
-  },
-  {
-   "authors": [
     "Longtian Jin"
    ],
    "first_seen": "2026-12-22",
@@ -18919,6 +18530,58 @@
    "title": "Su cheng wei qi",
    "updated": "2026-12-22",
    "year": 2012
+  },
+  {
+   "authors": [
+    "Huang yan",
+    "Yan Huang",
+    "Chenglai Jin"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9787543637016",
+   "isbn10": "7543637006",
+   "isbn13": "9787543637016",
+   "language": "chi",
+   "offers": [
+    {
+     "availability": "borrow",
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 0,
+     "seller": "Open Library / Internet Archive",
+     "url": "https://openlibrary.org/works/OL27058633W"
+    },
+    {
+     "availability": "borrow",
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 0,
+     "seller": "Open Library / Internet Archive",
+     "url": "https://openlibrary.org/works/OL28765850W"
+    },
+    {
+     "availability": "borrow",
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 0,
+     "seller": "Open Library / Internet Archive",
+     "url": "https://openlibrary.org/works/OL20596587W"
+    }
+   ],
+   "pages": 123,
+   "publisher": "Qing dao chu ban she",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL20596587W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Su cheng wei qi",
+   "updated": "2026-12-22",
+   "year": 2006
   },
   {
    "authors": [
@@ -18988,7 +18651,7 @@
     "Utarō Hashimoto"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-80293b094ff1",
+   "id": "k-2d961cb52d19",
    "language": "jpn",
    "offers": [],
    "pages": 212,
@@ -19536,7 +19199,7 @@
     "Hideo Kyōno"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-90b57fbd3d5e",
+   "id": "k-ef69e0c1d532",
    "language": "jpn",
    "offers": [],
    "pages": 219,
@@ -19556,7 +19219,7 @@
     "Shūsai Honʼinbō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-f469cb4d712a",
+   "id": "k-4a59535293ab",
    "language": "jpn",
    "offers": [],
    "pages": 148,
@@ -19612,32 +19275,6 @@
    "title": "The Complete A. to Z. Guide of Good Sex",
    "updated": "2026-12-22",
    "year": 1990
-  },
-  {
-   "authors": [
-    "Karl Baker"
-   ],
-   "edition": "Revised Seventh Edition",
-   "first_seen": "2026-12-22",
-   "id": "k-fd3ec6e4eaef",
-   "language": "und",
-   "level": "beginner",
-   "notes": "Free beginner's guide hosted on ymimports.com (How to Play Go page). Site says a print copy is included with all its Go boards and sets; no separate price seen.",
-   "offers": [],
-   "publisher": "American Go Foundation",
-   "refs": {
-    "ymimports": "https://www.ymimports.com/pages/how-to-play-go"
-   },
-   "sources": [
-    "agent:L4888b923c1"
-   ],
-   "title": "The Way to Go",
-   "topics": [
-    "beginner",
-    "rules"
-   ],
-   "updated": "2026-12-22",
-   "year": 2008
   },
   {
    "authors": [
@@ -19814,7 +19451,7 @@
     "Akira Hasegawa"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-85fd34ce32f0",
+   "id": "k-3000761d24a4",
    "language": "jpn",
    "offers": [],
    "pages": 127,
@@ -19834,7 +19471,7 @@
     "Fumiko Kita"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-1e0f7dc1e28e",
+   "id": "k-a1ef7489cf90",
    "language": "jpn",
    "offers": [],
    "pages": 201,
@@ -19854,7 +19491,7 @@
     "Yoshinori Kanō"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-f9818cfc12ab",
+   "id": "k-fb3207709b4e",
    "language": "jpn",
    "offers": [],
    "publisher": "Sanpō Shuppan",
@@ -20042,7 +19679,7 @@
     "Kyūkō Masui"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-1c452043fc22",
+   "id": "k-00362f760c53",
    "language": "jpn",
    "offers": [],
    "pages": 118,
@@ -20122,7 +19759,7 @@
     "Kaoru Iwamoto"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-ba11350145bd",
+   "id": "k-80954e76205e",
    "language": "jpn",
    "offers": [],
    "pages": 92,
@@ -20305,7 +19942,7 @@
     "Qiu Meng"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-ae428e2946f9",
+   "id": "isbn-9787805117591",
    "isbn10": "7805117594",
    "isbn13": "9787805117591",
    "language": "chi",
@@ -20385,45 +20022,6 @@
   },
   {
    "authors": [
-    "Zicheng Shen"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-ce406af6296b",
-   "language": "chi",
-   "offers": [],
-   "pages": 506,
-   "publisher": "Guo guang shu ju",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL33617060W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Wei qi",
-   "updated": "2026-12-22",
-   "year": 1976
-  },
-  {
-   "authors": [
-    "Chengdu qi yuan bian ji wei yuan hui"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-40c88556ce9e",
-   "language": "chi",
-   "offers": [],
-   "publisher": "\"Chengdu qi yuan\" bian ji wei yuan hui",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL22831313W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Wei qi",
-   "updated": "2026-12-22",
-   "year": 1983
-  },
-  {
-   "authors": [
     "Jun'guo Du"
    ],
    "first_seen": "2026-12-22",
@@ -20453,6 +20051,45 @@
    "title": "Wei qi",
    "updated": "2026-12-22",
    "year": 1988
+  },
+  {
+   "authors": [
+    "Chengdu qi yuan bian ji wei yuan hui"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-40c88556ce9e",
+   "language": "chi",
+   "offers": [],
+   "publisher": "\"Chengdu qi yuan\" bian ji wei yuan hui",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL22831313W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Wei qi",
+   "updated": "2026-12-22",
+   "year": 1983
+  },
+  {
+   "authors": [
+    "Zicheng Shen"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-ce406af6296b",
+   "language": "chi",
+   "offers": [],
+   "pages": 506,
+   "publisher": "Guo guang shu ju",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL33617060W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Wei qi",
+   "updated": "2026-12-22",
+   "year": 1976
   },
   {
    "authors": [
@@ -20669,26 +20306,6 @@
   },
   {
    "authors": [
-    "Tamejirō Suzuki"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-6392ad43e1a6",
-   "language": "chi",
-   "offers": [],
-   "pages": 334,
-   "publisher": "Da fang chu ban she",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL13350034W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Wei qi ding shi ci dian",
-   "updated": "2026-12-22",
-   "year": 1976
-  },
-  {
-   "authors": [
     "Tianfangfu Shi",
     "Xiwen Huang",
     "Pengjun Zhao"
@@ -20720,6 +20337,26 @@
    "title": "Wei qi ding shi ci dian",
    "updated": "2026-12-22",
    "year": 2010
+  },
+  {
+   "authors": [
+    "Tamejirō Suzuki"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-6392ad43e1a6",
+   "language": "chi",
+   "offers": [],
+   "pages": 334,
+   "publisher": "Da fang chu ban she",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL13350034W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Wei qi ding shi ci dian",
+   "updated": "2026-12-22",
+   "year": 1976
   },
   {
    "authors": [
@@ -21118,26 +20755,6 @@
   },
   {
    "authors": [
-    "Kaihō Rin"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-b3953e6f526e",
-   "language": "chi",
-   "offers": [],
-   "pages": 243,
-   "publisher": "Lian yi shu dian",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL12605100W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Wei qi ru men",
-   "updated": "2026-12-22",
-   "year": 1978
-  },
-  {
-   "authors": [
     "Maolin Hu"
    ],
    "first_seen": "2026-12-22",
@@ -21149,7 +20766,7 @@
    "pages": 251,
    "publisher": "Pin guan wen hua chu ban she",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL19730432W"
+    "openlibrary": "https://openlibrary.org/works/OL23042279M"
    },
    "sources": [
     "openlibrary"
@@ -21179,22 +20796,24 @@
    "year": 1988
   },
   {
-   "authors": [],
+   "authors": [
+    "Kaihō Rin"
+   ],
    "first_seen": "2026-12-22",
-   "id": "k-be66cbeaf78b",
+   "id": "k-b3953e6f526e",
    "language": "chi",
    "offers": [],
-   "pages": 235,
-   "publisher": "Guo jia chu ban she",
+   "pages": 243,
+   "publisher": "Lian yi shu dian",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL23042279M"
+    "openlibrary": "https://openlibrary.org/works/OL12605100W"
    },
    "sources": [
     "openlibrary"
    ],
    "title": "Wei qi ru men",
    "updated": "2026-12-22",
-   "year": 1990
+   "year": 1978
   },
   {
    "authors": [
@@ -22142,7 +21761,7 @@
     "Dōjirō Torii"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-6fa9ab8d22b9",
+   "id": "k-6982ca59cdd3",
    "language": "jpn",
    "offers": [],
    "publisher": "Sine nomine",
@@ -22405,7 +22024,8 @@
   {
    "authors": [
     "Yoshinori Kano",
-    "Yoshinori Kanō"
+    "Yoshinori Kanō",
+    "Yoshinori Kanō"
    ],
    "first_seen": "2026-12-22",
    "id": "isbn-9784416685006",
@@ -22416,7 +22036,7 @@
    "pages": 348,
    "publisher": "Seibundo Shinkosha",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL4849258W"
+    "openlibrary": "https://openlibrary.org/works/OL22510719W"
    },
    "sources": [
     "openlibrary"
@@ -22427,30 +22047,10 @@
   },
   {
    "authors": [
-    "Yoshinori Kanō"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-88cc07060e78",
-   "language": "jpn",
-   "offers": [],
-   "pages": 347,
-   "publisher": "Seibundō Shinkōsha",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL22510719W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Yose jiten",
-   "updated": "2026-12-22",
-   "year": 1974
-  },
-  {
-   "authors": [
     "Itsurō Tsuyamori"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-69f481e6c43d",
+   "id": "k-dedfb8ed673e",
    "language": "jpn",
    "offers": [],
    "publisher": "Kikai Shinpōsha",
@@ -22469,7 +22069,7 @@
     "Katsukiyo Kubomatsu"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-f19bea8763b3",
+   "id": "k-016ddaba62ba",
    "language": "jpn",
    "offers": [],
    "pages": 212,
@@ -22839,6 +22439,28 @@
   },
   {
    "authors": [
+    "Zhongmin Cai"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9787503730085",
+   "isbn10": "7503730080",
+   "isbn13": "9787503730085",
+   "language": "chi",
+   "offers": [],
+   "pages": 301,
+   "publisher": "Zhongguo tong ji chu ban she",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL33622235W"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Zhongguo wei qi shi",
+   "updated": "2026-12-22",
+   "year": 1999
+  },
+  {
+   "authors": [
     "Ru'an Zhang"
    ],
    "first_seen": "2026-12-22",
@@ -22883,25 +22505,25 @@
   },
   {
    "authors": [
-    "Zhongmin Cai"
+    "Keqiao Xue"
    ],
    "first_seen": "2026-12-22",
-   "id": "isbn-9787503730085",
-   "isbn10": "7503730080",
-   "isbn13": "9787503730085",
+   "id": "isbn-9787507832648",
+   "isbn10": "7507832643",
+   "isbn13": "9787507832648",
    "language": "chi",
    "offers": [],
-   "pages": 301,
-   "publisher": "Zhongguo tong ji chu ban she",
+   "pages": 248,
+   "publisher": "Zhongguo guo ji guang bo chu ban she",
    "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL33622235W"
+    "openlibrary": "https://openlibrary.org/works/OL33008827W"
    },
    "sources": [
     "openlibrary"
    ],
-   "title": "Zhongguo wei qi shi",
+   "title": "Zhongguo wei qi shi hua",
    "updated": "2026-12-22",
-   "year": 1999
+   "year": 2010
   },
   {
    "authors": [
@@ -22922,28 +22544,6 @@
    "title": "Zhongguo wei qi shi hua",
    "updated": "2026-12-22",
    "year": 1980
-  },
-  {
-   "authors": [
-    "Keqiao Xue"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9787507832648",
-   "isbn10": "7507832643",
-   "isbn13": "9787507832648",
-   "language": "chi",
-   "offers": [],
-   "pages": 248,
-   "publisher": "Zhongguo guo ji guang bo chu ban she",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL33008827W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Zhongguo wei qi shi hua",
-   "updated": "2026-12-22",
-   "year": 2010
   },
   {
    "authors": [
@@ -23158,7 +22758,7 @@
     "Ōtake, Hideo"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-7e180b3b1a25",
+   "id": "k-d5d53381d6f1",
    "language": "jpn",
    "offers": [],
    "pages": 211,
@@ -23858,7 +23458,7 @@
     "Hanxi Chen"
    ],
    "first_seen": "2026-12-22",
-   "id": "k-b214207c81c8",
+   "id": "isbn-9787559603760",
    "isbn10": "7559603769",
    "isbn13": "9787559603760",
    "language": "chi",
@@ -25482,6 +25082,6 @@
    "year": 1988
   }
  ],
- "count": 1147,
+ "count": 1125,
  "generated": "2026-12-22"
 }

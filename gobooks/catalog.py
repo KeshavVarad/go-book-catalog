@@ -74,12 +74,26 @@ def surname(author: str) -> str:
     return parts[-1] if parts else ""
 
 
-def book_key(title: str, authors: List[str], language: str = "") -> str:
-    """Fallback identity when there is no ISBN: normalized title + first author surname + language."""
-    t = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", title or "")  # drop "(Get Strong at Go Series)" etc.
+_NUMWORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7",
+             "eight": "8", "nine": "9", "ten": "10", "i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5"}
+
+
+def title_key(title: str) -> str:
+    """Normalized title: no parentheticals, no leading article, 'Volume One'/'Vol. 1' -> 'v1'."""
+    t = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", title or "")
     t = norm_text(t)
     t = re.sub(r"^(the|a|an) ", "", t)
-    t = re.sub(r"\b(volume|vol)\b", "v", t)
+    t = re.sub(r"\b(?:volume|vol|book|part|no)\s+(\w+)\b", lambda m: "v" + _NUMWORDS.get(m.group(1), m.group(1)), t)
+    return t
+
+
+def author_tokens(authors: List[str]) -> set:
+    return {w for a in authors or [] for w in norm_text(a).split() if len(w) > 1}
+
+
+def book_key(title: str, authors: List[str], language: str = "") -> str:
+    """Fallback identity when there is no ISBN: normalized title + first author surname + language."""
+    t = title_key(title)
     # Author name tokens sorted, so "Kano Yoshinori", "Yoshinori Kano" and "Kano, Yoshinori" match.
     a = " ".join(sorted(norm_text(authors[0]).split())) if authors else ""
     raw = f"{t}|{a}|{(language or '').lower()[:2]}"
@@ -92,6 +106,7 @@ class Catalog:
         self.books: Dict[str, Dict[str, Any]] = {}
         self.isbn_index: Dict[str, str] = {}
         self.key_index: Dict[str, str] = {}
+        self.title_index: Dict[str, List[str]] = {}
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 for b in json.load(f).get("books", []):
@@ -103,13 +118,33 @@ class Catalog:
         for isbn in filter(None, [b.get("isbn13"), isbn_to_13(b.get("isbn10") or "")]):
             self.isbn_index[isbn] = b["id"]
         self.key_index[book_key(b.get("title", ""), b.get("authors", []), b.get("language", ""))] = b["id"]
+        ids = self.title_index.setdefault(title_key(b.get("title", "")), [])
+        if b["id"] not in ids:
+            ids.append(b["id"])
 
     def find(self, rec: Dict[str, Any]) -> Optional[str]:
         for isbn in filter(None, [isbn_to_13(rec.get("isbn13") or ""), isbn_to_13(rec.get("isbn10") or "")]):
             if isbn in self.isbn_index:
                 return self.isbn_index[isbn]
         k = book_key(rec.get("title", ""), rec.get("authors") or [], rec.get("language", ""))
-        return self.key_index.get(k)
+        if k in self.key_index:
+            return self.key_index[k]
+        # Fuzzy: same normalized title, and author/language compatible (a missing value matches anything).
+        lang = norm_lang(rec["language"]) if rec.get("language") else "und"
+        mine = author_tokens(rec.get("authors") or [])
+        for bid in self.title_index.get(title_key(rec.get("title", "")), []):
+            b = self.books.get(bid)
+            if not b:
+                continue
+            theirs = author_tokens(b.get("authors") or [])
+            if mine and theirs and not (mine & theirs):
+                continue
+            if "und" not in (lang, b.get("language", "und")) and lang != b.get("language"):
+                continue
+            if rec.get("isbn13") and b.get("isbn13") and isbn_to_13(rec["isbn13"]) != b["isbn13"]:
+                continue  # different edition
+            return bid
+        return None
 
     # ------------------------------------------------------------------ mutation
     def upsert(self, rec: Dict[str, Any], source: str) -> Dict[str, Any]:
@@ -147,9 +182,10 @@ class Catalog:
                     if merged != (b.get(f) or []):
                         b[f] = merged
                         changed.append(f)
-                elif not b.get(f):
-                    b[f] = rec[f]
-                    changed.append(f)
+                elif not b.get(f) or (f == "language" and b.get(f) == "und"):
+                    if b.get(f) != rec[f]:
+                        b[f] = rec[f]
+                        changed.append(f)
             offers_added = self._add_offers(b, rec.get("offers") or [])
             refs_added = self._add_refs(b, rec.get("refs") or {})
             if source not in b["sources"]:
@@ -202,6 +238,20 @@ class Catalog:
                 b["refs"][k] = v
                 n += 1
         return n
+
+    def rebuild(self) -> int:
+        """Re-merge every record through upsert (collapses duplicates after matching rules improve)."""
+        old = sorted(self.books.values(), key=lambda b: (not b.get("isbn13"), b.get("first_seen", ""), b["id"]))
+        self.books, self.isbn_index, self.key_index, self.title_index = {}, {}, {}, {}
+        for b in old:
+            srcs = b.get("sources") or ["unknown"]
+            res = self.upsert(dict(b), source=srcs[0])
+            nb = self.books[res["id"]]
+            for s_ in srcs[1:]:
+                if s_ not in nb["sources"]:
+                    nb["sources"].append(s_)
+            nb["first_seen"] = min(nb.get("first_seen", "9999"), b.get("first_seen", "9999"))
+        return len(old) - len(self.books)
 
     # ------------------------------------------------------------------ queries
     def search(self, query: str, limit: int = 10) -> List[Dict[str, Any]]:
