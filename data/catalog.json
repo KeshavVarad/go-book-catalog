@@ -244,26 +244,6 @@
   },
   {
    "authors": [
-    "Torben U. Zahle"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-5924a3563518",
-   "language": "eng",
-   "offers": [],
-   "pages": 15,
-   "publisher": "Københavns universitet, Datalogisk institut",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL7120905W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "A program of master strength to play five-in-a-row",
-   "updated": "2026-12-22",
-   "year": 1974
-  },
-  {
-   "authors": [
     "Yang Yu-Chia"
    ],
    "first_seen": "2026-12-22",
@@ -12143,38 +12123,6 @@
   },
   {
    "authors": [
-    "Gorō Sakata"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9787500916734",
-   "isbn10": "7500916736",
-   "isbn13": "9787500916734",
-   "language": "chi",
-   "offers": [
-    {
-     "availability": "borrow",
-     "checked": "2026-12-22",
-     "currency": "USD",
-     "format": "ebook",
-     "price": 0,
-     "seller": "Open Library / Internet Archive",
-     "url": "https://openlibrary.org/works/OL24847745W"
-    }
-   ],
-   "pages": 267,
-   "publisher": "Ren min ti yu chu ban she",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL24847745W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Jian ming tu jie wu zi qi",
-   "updated": "2026-12-22",
-   "year": 1999
-  },
-  {
-   "authors": [
     "Li chang gao wei qi ji chu jiao yan shi"
    ],
    "first_seen": "2026-12-22",
@@ -21588,26 +21536,6 @@
   },
   {
    "authors": [
-    "Mitsukatsu Hayakawa"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "k-7e7e3ad051a9",
-   "language": "chi",
-   "offers": [],
-   "pages": 222,
-   "publisher": "Shi jie wen wu chu ban she",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL13735998W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "Wu zi qi ru men",
-   "updated": "2026-12-22",
-   "year": 1991
-  },
-  {
-   "authors": [
     "Go, Seigen"
    ],
    "first_seen": "2026-12-22",
@@ -23136,28 +23064,6 @@
    "title": "中国围棋五十年風雲",
    "updated": "2026-12-22",
    "year": 1999
-  },
-  {
-   "authors": [
-    "国玉"
-   ],
-   "first_seen": "2026-12-22",
-   "id": "isbn-9787504505408",
-   "isbn10": "7504505404",
-   "isbn13": "9787504505408",
-   "language": "chi",
-   "offers": [],
-   "pages": 140,
-   "publisher": "Zhongguo Lao dong chu ban she",
-   "refs": {
-    "openlibrary": "https://openlibrary.org/works/OL42890128W"
-   },
-   "sources": [
-    "openlibrary"
-   ],
-   "title": "中国象棋精妙绝杀百局",
-   "updated": "2026-12-22",
-   "year": 1990
   },
   {
    "authors": [
@@ -25082,6 +24988,6 @@
    "year": 1988
   }
  ],
- "count": 1125,
+ "count": 1121,
  "generated": "2026-12-22"
 }

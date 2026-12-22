@@ -1,0 +1,62 @@
+[
+ {
+  "id": "isbn-9787500916734",
+  "title": "Jian ming tu jie wu zi qi",
+  "authors": [
+   "Gorō Sakata"
+  ],
+  "language": "chi",
+  "isbn13": "9787500916734",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL24847745W"
+  },
+  "reason": "title is about another game (rule filter)",
+  "by": "rule",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "isbn-9787504505408",
+  "title": "中国象棋精妙绝杀百局",
+  "authors": [
+   "国玉"
+  ],
+  "language": "chi",
+  "isbn13": "9787504505408",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL42890128W"
+  },
+  "reason": "title is about another game (rule filter)",
+  "by": "rule",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-5924a3563518",
+  "title": "A program of master strength to play five-in-a-row",
+  "authors": [
+   "Torben U. Zahle"
+  ],
+  "language": "eng",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL7120905W"
+  },
+  "reason": "title is about another game (rule filter)",
+  "by": "rule",
+  "date": "2026-12-22"
+ },
+ {
+  "id": "k-7e7e3ad051a9",
+  "title": "Wu zi qi ru men",
+  "authors": [
+   "Mitsukatsu Hayakawa"
+  ],
+  "language": "chi",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL13735998W"
+  },
+  "reason": "title is about another game (rule filter)",
+  "by": "rule",
+  "date": "2026-12-22"
+ }
+]

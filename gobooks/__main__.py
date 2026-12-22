@@ -1,4 +1,4 @@
-"""CLI: python -m gobooks {harvest,agent,export,stats,leads,run}"""
+"""CLI: python -m gobooks {harvest,review,agent,export,stats,leads,run}"""
 from __future__ import annotations
 
 import argparse
@@ -23,6 +23,9 @@ def main(argv=None) -> int:
                        help="Tool-calling turns per lead")
         p.add_argument("--model", default=os.environ.get("GOBOOKS_MODEL", "anthropic/claude-haiku-5.5"))
     sub.choices["run"].add_argument("--harvest", action="store_true")
+    rv = sub.add_parser("review", help="LLM check that every unreviewed book is really about Go; removes the rest.")
+    rv.add_argument("--budget", type=float, default=0.25)
+    rv.add_argument("--model", default=os.environ.get("GOBOOKS_MODEL", "anthropic/claude-haiku-5.5"))
     sub.add_parser("export", help="Write data/books.csv, data/offers.csv, CATALOG.md, docs/index.html")
     sub.add_parser("stats", help="Show catalog and lead-queue stats")
     l = sub.add_parser("leads", help="Show or add leads")
@@ -37,11 +40,17 @@ def main(argv=None) -> int:
         if args.cmd == "run" and args.harvest:
             from .harvest import run_all
             print(json.dumps(run_all(Catalog()), indent=1))
+        review_spent = 0.0
+        if args.cmd == "run":
+            # Weed out non-Go books (new harvest/agent entries) before researching; capped at a quarter of the budget.
+            review_spent = _review(min(0.25, args.budget / 4), args.model)
         from .agent import run_agent
-        res = run_agent(args.budget, args.max_leads, args.max_steps, args.model)
+        res = run_agent(max(0.0, args.budget - review_spent), args.max_leads, args.max_steps, args.model)
         _log_run(res, args)
         print(json.dumps({k: v for k, v in res.items() if k != "leads_worked"}, indent=1, ensure_ascii=False))
-    if args.cmd in ("export", "run", "harvest"):
+    if args.cmd == "review":
+        _review(args.budget, args.model)
+    if args.cmd in ("export", "run", "harvest", "review"):
         from .export import export_all
         print(json.dumps(export_all(Catalog()), indent=1))
     if args.cmd == "stats":
@@ -54,6 +63,16 @@ def main(argv=None) -> int:
         for x in sorted(leads.items.values(), key=lambda x: (x["status"] != "open", x["priority"])):
             print(f"{x['status']:9} p{x['priority']:<3} {x['id']}  {x['text'][:110]}")
     return 0
+
+
+def _review(budget: float, model: str) -> float:
+    """Run the relevance review; returns dollars spent."""
+    from .llm import OpenRouter
+    from .review import review_catalog
+    llm = OpenRouter(model=model, budget_usd=budget)
+    res = review_catalog(llm, Catalog())
+    print(json.dumps({**res, "spent_usd": round(llm.spent, 4)}, indent=1, ensure_ascii=False))
+    return llm.spent
 
 
 def _log_run(res, args) -> None:

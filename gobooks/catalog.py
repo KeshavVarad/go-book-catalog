@@ -11,6 +11,22 @@ from typing import Any, Dict, List, Optional
 
 DATA_DIR = os.environ.get("GOBOOKS_DATA_DIR", os.path.join(os.path.dirname(os.path.dirname(__file__)), "data"))
 CATALOG_PATH = os.path.join(DATA_DIR, "catalog.json")
+EXCLUDED_PATH = os.path.join(DATA_DIR, "excluded.json")
+
+# Other games that libraries sometimes file under "Go (Game)". A title matching this is rejected unless the
+# title also names Go itself (e.g. Lasker's "Go and Go-Moku" stays).
+OTHER_GAMES = re.compile(
+    r"go-?moku|gomoku|renju|gobang|five[- ]in[- ]a[- ]row|五目並べ|(?<![让讓])五子棋|wu ?zi ?qi|連珠|连珠|오목|"
+    r"shogi|將棋|将棋|象棋|xiang ?qi|janggi|장기|chess|mah-?jong|麻将|麻雀|backgammon|othello|reversi|checkers|draughts",
+    re.I)
+GO_IN_TITLE = re.compile(r"\bgo\b|weiqi|wei qi|wei-chi|baduk|paduk|\bigo\b|囲碁|围棋|圍棋|바둑", re.I)
+
+
+def other_game_title(title: str) -> bool:
+    """True if the title is about another game and doesn't also name Go."""
+    if not OTHER_GAMES.search(title or ""):
+        return False
+    return not GO_IN_TITLE.search(OTHER_GAMES.sub(" ", title))
 
 # Fields an agent or harvester may set on a book. Anything else is ignored.
 BOOK_FIELDS = [
@@ -107,6 +123,12 @@ class Catalog:
         self.isbn_index: Dict[str, str] = {}
         self.key_index: Dict[str, str] = {}
         self.title_index: Dict[str, List[str]] = {}
+        self.excluded: List[Dict[str, Any]] = []
+        self.excluded_keys: set = set()
+        if os.path.exists(EXCLUDED_PATH) and path == CATALOG_PATH:
+            with open(EXCLUDED_PATH, encoding="utf-8") as f:
+                for e in json.load(f):
+                    self._remember_exclusion(e)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 for b in json.load(f).get("books", []):
@@ -146,12 +168,46 @@ class Catalog:
             return bid
         return None
 
+    # ------------------------------------------------------------------ exclusions
+    @staticmethod
+    def _exclusion_keys(rec: Dict[str, Any]) -> List[str]:
+        keys = [book_key(rec.get("title", ""), rec.get("authors") or [], rec.get("language", "")),
+                "t:" + title_key(rec.get("title", "")) + "|" + " ".join(sorted(author_tokens(rec.get("authors") or [])))]
+        isbn = isbn_to_13(rec.get("isbn13") or "") or isbn_to_13(rec.get("isbn10") or "")
+        if isbn:
+            keys.append("isbn:" + isbn)
+        return keys
+
+    def _remember_exclusion(self, e: Dict[str, Any]) -> None:
+        self.excluded.append(e)
+        self.excluded_keys.update(self._exclusion_keys(e))
+
+    def is_excluded(self, rec: Dict[str, Any]) -> bool:
+        return any(k in self.excluded_keys for k in self._exclusion_keys(rec))
+
+    def exclude(self, bid: str, reason: str, by: str) -> None:
+        """Remove a book from the catalog and remember it so harvests and the agent don't re-add it."""
+        b = self.books.pop(bid)
+        self._remember_exclusion({"id": bid, "title": b.get("title"), "authors": b.get("authors", []),
+                                  "language": b.get("language"), "isbn13": b.get("isbn13"),
+                                  "refs": b.get("refs", {}), "reason": reason, "by": by, "date": today()})
+        for idx in (self.isbn_index, self.key_index):
+            for k in [k for k, v in idx.items() if v == bid]:
+                del idx[k]
+        for ids in self.title_index.values():
+            if bid in ids:
+                ids.remove(bid)
+
     # ------------------------------------------------------------------ mutation
     def upsert(self, rec: Dict[str, Any], source: str) -> Dict[str, Any]:
         """Add or merge one book. Returns {"id", "status": "added"|"merged"|"rejected", ...}."""
         rec = {k: v for k, v in rec.items() if v not in (None, "", [], {})}
         if not rec.get("title"):
             return {"status": "rejected", "reason": "missing title"}
+        if other_game_title(rec["title"]):
+            return {"status": "rejected", "reason": "title is about another game (gomoku, chess, shogi, ...), not Go"}
+        if self.is_excluded(rec):
+            return {"status": "rejected", "reason": "previously excluded as not a Go book"}
         for f in LIST_FIELDS:
             if f in rec and isinstance(rec[f], str):
                 rec[f] = [x.strip() for x in re.split(r"[;,]| and ", rec[f]) if x.strip()]
@@ -291,3 +347,7 @@ class Catalog:
             json.dump({"generated": today(), "count": len(books), "books": books}, f, ensure_ascii=False, indent=1, sort_keys=True)
             f.write("\n")
         os.replace(tmp, self.path)
+        if self.path == CATALOG_PATH:
+            with open(EXCLUDED_PATH, "w", encoding="utf-8") as f:
+                json.dump(sorted(self.excluded, key=lambda e: e["id"]), f, ensure_ascii=False, indent=1)
+                f.write("\n")

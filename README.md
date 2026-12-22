@@ -14,6 +14,7 @@ Outputs (rebuilt on every run):
 | `CATALOG.md` | Readable table, English section first |
 | `docs/index.html` | Searchable, sortable catalog page (works offline; serve it with GitHub Pages) |
 | `data/leads.json` | The agent's research queue, including what each lead found |
+| `data/excluded.json` | Entries removed as not being about Go (gomoku, chess, …) with the reason; never re-added |
 
 ## How it works
 
@@ -37,6 +38,9 @@ export ───▶ CSVs, CATALOG.md, docs/index.html
   and other languages 40–70. The agent adds new leads as it finds sources, so the queue keeps growing.
 * **One fresh conversation per lead**, with page dumps older than the last 4 removed from the context, so cost stays roughly
   constant per lead.
+* **Relevance check**: library subject tags are sometimes wrong (e.g. gomoku books filed under "Go (Game)"). Titles naming
+  another game (gomoku, renju, chess, shogi, mahjong, …) are rejected unless they also name Go, and every new entry gets a cheap
+  LLM review (`python -m gobooks review`, run automatically at the start of each cloud run) that removes non-Go books.
 * **Guardrails**: the agent may record a price only if it saw it on a page in that same task. Fetches obey `robots.txt`, wait 1.5 s
   between requests to a host, and give up on a URL after two failures. Each run has a hard dollar budget.
 

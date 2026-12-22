@@ -1,13 +1,13 @@
 # Go / Weiqi / Baduk Book Catalog
 
-1125 books · 138 with sourcing info · 48 with a price.
+1121 books · 137 with sourcing info · 48 with a price.
 
-By language: Japanese 587, Chinese 266, English 207, Korean 30, Unknown 18, French 6, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
+By language: Japanese 587, Chinese 263, English 206, Korean 30, Unknown 18, French 6, tib 3, German 2, Russian 1, hin 1, heb 1, Spanish 1, ara 1, kan 1
 
 Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 
 
-## English (207)
+## English (206)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
@@ -19,7 +19,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | 501 Tesuji Problems | Richard Bozulich |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
 | A compendium of trick plays | Nihon Kiin | 1995 | 9780964184718 |  |  |
 | A Journey in Search of the Origins of Go | Shirakawa Masayoshi | 2005 | 9781889554983 |  |  |
-| A program of master strength to play five-in-a-row | Torben U. Zahle | 1974 |  |  |  |
 | A Scientific Introduction to Go | Yang Yu-Chia | 2003 | 9781889554914 |  |  |
 | A Survey of the Basic Tesujis | Rob van Zeijst, Richard Bozulich |  |  | 24 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Adictionary of modern Fuseki |  | 2004 | 9784906574810 |  |  |
@@ -219,7 +218,7 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | ヒカルの碁 8 | Yumi Hotta, Takeshi Obata | 2000 | 9781421506425 |  |  |
 | 圍棋戰聖 | Peter Hainzl | 2020 | 9798672942483 |  |  |
 
-## Other languages (918)
+## Other languages (915)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
@@ -530,7 +529,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Ishikubari jizai (Japanese) | Yūsetsu Hattori | 1839 |  |  |  |
 | Ji ben shou jin 100 (Chinese) | Hideo Ōtake | 1994 | 9789579058506 |  |  |
 | Ji chu li di si huo yan jiu (Chinese) | Kaihō Rin | 1982 |  |  |  |
-| Jian ming tu jie wu zi qi (Chinese) | Gorō Sakata | 1999 | 9787500916734 |  |  |
 | Jiao hai zi xue wei qi (Chinese) | Li chang gao wei qi ji chu jiao yan shi | 2007 | 9787811007220 |  |  |
 | Jiao hai zi xue wei qi (Chinese) | Qiu, Xin. | 2005 | 9789868141100 |  |  |
 | Jiao ni xue wei qi ke cheng fu dao (Chinese) | Chen hui fang, Huang rong | 2007 | 9787203059462 |  |  |
@@ -979,7 +977,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | Wu Qingyuan xin bu ju yu ding shi ge ming (Chinese) | Zheng Ma | 2005 | 9787505949836 |  |  |
 | Wu Qingyuan xin chuan (Chinese) | Yongjun Wang | 2015 | 9787504491046 |  |  |
 | Wu Songsheng wei qi jiao shi (Chinese) | Songsheng Wu | 2004 | 9789572948408 |  |  |
-| Wu zi qi ru men (Chinese) | Mitsukatsu Hayakawa | 1991 |  |  |  |
 | Xian dai bu ju gou si (Chinese) | Go, Seigen | 1988 | 9787216002059 |  |  |
 | Xiang piao Weiqi Cun (Chinese) | Bizhen Xie | 2004 | 9787543454613 |  |  |
 | Xiao peng you xue wei qi (Chinese) | Xuezhong Zhang | 2003 | 9787805489087 |  |  |
@@ -1049,7 +1046,6 @@ Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 | 中　的　精神 (Chinese) | Seigen Go | 2003 | 9787800737756 |  |  |
 | 中囯围棋 (Chinese) | 刘善承 | 1985 |  |  |  |
 | 中国围棋五十年風雲 (Chinese) | Luosheng Liu, Zude Chen | 1999 | 9787500916482 |  |  |
-| 中国象棋精妙绝杀百局 (Chinese) | 国玉 | 1990 | 9787504505408 |  |  |
 | 中國歷代圍棋棋譜 (Chinese) | Zhongguo guo jia tu shu guan. Fen guan | 2004 | 9787501324330 |  |  |
 | 中日共评第三屆中日围棋擂台赛 (Chinese) | 罗京生 | 1990 | 9787800146381 |  |  |
 | 兼山堂奕譜 (Chinese) | Xingyou Xu | 1880 |  |  |  |
