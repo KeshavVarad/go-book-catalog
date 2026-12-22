@@ -37,7 +37,7 @@ def export_all(cat: Catalog) -> Dict[str, str]:
         w = csv.writer(f)
         w.writerow(["id", "title", "subtitle", "authors", "translators", "language", "publisher", "year", "isbn13",
                     "format", "pages", "level", "topics", "in_print", "n_offers", "lowest_price", "currency",
-                    "lowest_price_seller", "lowest_price_url", "refs"])
+                    "lowest_price_seller", "lowest_price_url", "summary", "refs"])
         for b in books:
             c = _cheapest(b)
             w.writerow([b["id"], b.get("title"), b.get("subtitle", ""), "; ".join(b.get("authors", [])),
@@ -45,6 +45,7 @@ def export_all(cat: Catalog) -> Dict[str, str]:
                         b.get("isbn13", ""), b.get("format", ""), b.get("pages", ""), b.get("level", ""),
                         "; ".join(b.get("topics", [])), b.get("in_print", ""), len(b.get("offers", [])),
                         c.get("price", ""), c.get("currency", ""), c.get("seller", ""), c.get("url", ""),
+                        b.get("summary", ""),
                         " ".join(f"{k}={v}" for k, v in sorted(b.get("refs", {}).items()))])
     paths["books_csv"] = p
 
@@ -115,7 +116,7 @@ input{flex:1;min-width:220px}table{width:100%;border-collapse:collapse}
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);cursor:pointer}
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}a{color:var(--acc)}.wrap{padding:0 14px 40px}
-.t{font-weight:600}.s{color:var(--mute);font-size:13px}details summary{cursor:pointer;color:var(--acc)}
+.t{font-weight:600}.sum{font-size:13px;margin:3px 0;max-width:60ch}.s{color:var(--mute);font-size:13px}details summary{cursor:pointer;color:var(--acc)}
 </style></head><body>
 <header><h1>Go / Weiqi / Baduk Book Catalog</h1><div class="sub">__STATS__ · <span id="count"></span></div></header>
 <div class="bar"><input id="q" placeholder="Search title, author, publisher, ISBN…">
@@ -135,13 +136,14 @@ const sel=document.getElementById("lang");Object.entries(langCounts).sort((a,b)=
 let sortK=null,dir=1;
 function render(){const q=document.getElementById("q").value.toLowerCase().trim(),L=sel.value,P=document.getElementById("priced").value;
  let r=BOOKS.filter(b=>(!L||b.language===L)&&(!P||(P==="p"?low(b):(b.offers||[]).length))&&
-  (!q||[b.title,b.subtitle,b.original_title,(b.authors||[]).join(" "),b.publisher,b.isbn13].join(" ").toLowerCase().includes(q)));
+  (!q||[b.title,b.subtitle,b.original_title,b.summary,(b.authors||[]).join(" "),b.publisher,b.isbn13].join(" ").toLowerCase().includes(q)));
  if(sortK)r=r.slice().sort((a,b)=>{const g=x=>sortK==="price"?(low(x)?.price??1e12):sortK==="authors"?(x.authors||[]).join():(x[sortK]??"");
   const A=g(a),B=g(b);return (A>B?1:A<B?-1:0)*dir});
  document.getElementById("count").textContent=r.length+" shown";
  document.getElementById("rows").innerHTML=r.slice(0,1500).map(b=>{const c=low(b);const offers=(b.offers||[]);
   const refs=Object.entries(b.refs||{}).map(([k,v])=>`<a href="${esc(safe(v))}" target="_blank" rel="noopener">${esc(k)}</a>`).join(" · ");
   return `<tr><td><div class="t">${esc(b.title)}</div>${b.subtitle?`<div class="s">${esc(b.subtitle)}</div>`:""}
+  ${b.summary?`<div class="sum">${esc(b.summary)}</div>`:""}
   <div class="s">${esc([b.publisher,b.isbn13&&"ISBN "+b.isbn13,b.level].filter(Boolean).join(" · "))}</div></td>
   <td>${esc((b.authors||[]).join(", "))}</td><td>${esc(LANGS[b.language]||b.language)}</td><td class="n">${esc(b.year)}</td>
   <td class="n">${c?`<a href="${esc(safe(c.url))}" target="_blank" rel="noopener">${esc(c.price+" "+(c.currency||""))}</a><div class="s">${esc(c.seller)}</div>`:""}</td>

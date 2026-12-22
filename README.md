@@ -41,6 +41,10 @@ export ───▶ CSVs, CATALOG.md, docs/index.html
 * **Relevance check**: library subject tags are sometimes wrong (e.g. gomoku books filed under "Go (Game)"). Titles naming
   another game (gomoku, renju, chess, shogi, mahjong, …) are rejected unless they also name Go, and every new entry gets a cheap
   LLM review (`python -m gobooks review`, run automatically at the start of each cloud run) that removes non-Go books.
+* **Summaries**: each book gets a 1–2 sentence English summary. The agent writes one from the publisher/shop page it reads;
+  for everything else `python -m gobooks summarize` (run automatically, up to 400 books per cloud run) pulls the Open Library
+  description and subject headings and has the LLM condense them. `summary_basis` records what it rests on: `page`,
+  `description`, `subjects`, or `title` (worded "Appears to be …"). Books with nothing to go on are left without one.
 * **Guardrails**: the agent may record a price only if it saw it on a page in that same task. Fetches obey `robots.txt`, wait 1.5 s
   between requests to a host, and give up on a URL after two failures. Each run has a hard dollar budget.
 

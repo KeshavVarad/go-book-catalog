@@ -32,7 +32,7 @@ def other_game_title(title: str) -> bool:
 BOOK_FIELDS = [
     "title", "subtitle", "original_title", "authors", "translators", "language",
     "publisher", "year", "edition", "isbn13", "isbn10", "format", "pages", "series",
-    "topics", "level", "in_print", "description", "notes",
+    "topics", "level", "in_print", "description", "summary", "summary_basis", "notes",
 ]
 LIST_FIELDS = {"authors", "translators", "topics"}
 

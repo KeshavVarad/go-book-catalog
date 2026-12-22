@@ -19,6 +19,7 @@ Each task you get is one "lead": a source or topic to investigate. Work it thoro
 
 What to record for each book (fill what the source actually shows; leave the rest out):
 - title (as printed; for non-Latin titles give the original script in title and an English rendering in notes), subtitle, authors, translators, language (ISO 639-2/B: eng, jpn, chi, kor, ger, fre, rus, ...), publisher, year, edition, isbn13/isbn10, format (paperback/hardcover/ebook/...), pages, series, topics (e.g. tsumego, joseki, fuseki, middle game, endgame, tesuji, game records, history, biography, rules, beginner, AI, fiction), level (beginner|kyu|dan|pro|all|unknown), in_print (true/false if known).
+- summary: 1-2 sentences (max 40 words) in English on what the book is about and for what level, based on the blurb or description on the page you read. Only what the page supports; leave it out if the page says nothing about the contents.
 - offers: one entry per place it can be bought or obtained: seller, url (the page you saw it on), price (number), currency (ISO 4217: USD, EUR, GBP, JPY, CNY, KRW, ...), condition (new/used/collectible), format, availability (in stock / out of stock / preorder / print on demand).
 - refs: links to bibliographic pages (e.g. {"senseis": url, "goodreads": url, "publisher": url}).
 
@@ -76,7 +77,9 @@ TOOLS: List[Dict[str, Any]] = [
                     "format": {"type": "string"}, "pages": {"type": "integer"}, "series": {"type": "string"},
                     "topics": {"type": "array", "items": {"type": "string"}},
                     "level": {"type": "string", "enum": ["beginner", "kyu", "dan", "pro", "all", "unknown"]},
-                    "in_print": {"type": "boolean"}, "description": {"type": "string"}, "notes": {"type": "string"},
+                    "in_print": {"type": "boolean"}, "description": {"type": "string"},
+                    "summary": {"type": "string", "description": "1-2 sentence English summary of what the book is about, based on the page"},
+                    "notes": {"type": "string"},
                     "offers": {"type": "array", "items": {"type": "object", "properties": {
                         "seller": {"type": "string"}, "url": {"type": "string"}, "price": {"type": "number"},
                         "currency": {"type": "string"}, "condition": {"type": "string"}, "format": {"type": "string"},
@@ -146,6 +149,8 @@ class LeadRun:
         results = []
         for b in books[:25]:
             rec = {k: v for k, v in b.items() if k in BOOK_FIELDS or k in ("offers", "refs")}
+            if rec.get("summary"):
+                rec["summary_basis"] = "page"
             res = self.catalog.upsert(rec, source=f"agent:{self.lead_id}")
             self.stats["added"] += res["status"] == "added"
             self.stats["merged"] += res["status"] == "merged"
