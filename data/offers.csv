@@ -1,30 +1,112 @@
 book_id,title,authors,language,isbn13,seller,price,currency,condition,format,availability,url,checked
+k-c0122fff2dae,1001 Life-and-Death Problems,Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-40b5b910a116,501 Opening Problems,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-40b5b910a116,501 Opening Problems,Rob van Zeijst; Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
+k-c4d859e240db,501 Tesuji Problems,Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-c4d859e240db,501 Tesuji Problems,Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
 isbn-9780964184718,A compendium of trick plays,Nihon Kiin,eng,9780964184718,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL19060744W,2026-12-22
+k-18bfeef2a67b,A Survey of the Basic Tesujis,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-7870e12337cc,All About Ko,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-7870e12337cc,All About Ko,Rob van Zeijst; Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
+k-1b298160c56d,Attacking and Defending Moyos,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-9f633f82c5f9,Basic Techniques of Go,,eng,,Kiseido,12,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-20cd96decc0f,Basic Techniques of Go,Yoshiaki Nagahara; Isamu Haruyama,eng,,Kiseido e-Book,8.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
 isbn-9780978887452,Changing one's conceptions,Shuzo Awaji,eng,9780978887452,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL24253853W,2026-12-22
 isbn-9780470274668,Computer game-playing,M. A. Bramer,eng,9780470274668,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL18230528W,2026-12-22
+k-a51b256114d4,Cosmic Go: A Guide to Four-Stone Handicap Games,Yang Huiren; Sangit Chatterjee,eng,,Schachversand Niggemann,19.5,EUR,new,paperback,,https://www.niggemann.com/en/cosmic-go.html,2026-12-22
+k-a51b256114d4,Cosmic Go: A Guide to Four-Stone Handicap Games,Yang Huiren; Sangit Chatterjee,eng,,Schaak en Go,16.5,EUR,new,paperback,,https://www.schaakengo.nl/en/go/books/entertainment/cosmic-go-a-guide-to-four-stone-handicap-games,2026-12-22
+k-03a87c83fe01,Fight Like a Pro: The Secrets of Kiai,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
 isbn-9780804802024,Game of Go,"Arthur Smith; Smith, Arthur",eng,9780804802024,Open Library / Internet Archive,0,USD,,ebook,free to read,https://openlibrary.org/works/OL25076348W,2026-12-22
 isbn-9780804802024,Game of Go,"Arthur Smith; Smith, Arthur",eng,9780804802024,Open Library / Internet Archive,0,USD,,ebook,free to read,https://openlibrary.org/works/OL7509639W,2026-12-22
 isbn-9780804802024,Game of Go,"Arthur Smith; Smith, Arthur",eng,9780804802024,Open Library / Internet Archive,0,USD,,ebook,free to read,https://openlibrary.org/works/OL18079469W,2026-12-22
 isbn-9781858687223,Game Of Go,Matthew MacFadyen,eng,9781858687223,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL8861641W,2026-12-22
+k-6d7b21124134,Get Strong at Handicap Go,Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-d2fae41fba21,Get Strong at Invading,Richard Bozulich,eng,,Kiseido,13,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-6b1347e3bccc,"Get Strong at Joseki, Volume 1",Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-6b1347e3bccc,"Get Strong at Joseki, Volume 1",Richard Bozulich,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/go-books/,2026-12-22
+k-6b1347e3bccc,"Get Strong at Joseki, Volume 1",Richard Bozulich,eng,,Schachversand Niggemann,19.5,EUR,new,paperback,,https://www.niggemann.com/en/get-strong-at-joseki-1.html,2026-12-22
+k-2681355e7bc0,"Get Strong at Joseki, Volume 2",Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-2681355e7bc0,"Get Strong at Joseki, Volume 2",Richard Bozulich,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/go-books/,2026-12-22
+k-ee6d6529d0dd,"Get Strong at Joseki, Volume 3",Richard Bozulich; Kazunari Furuyama,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-ee6d6529d0dd,"Get Strong at Joseki, Volume 3",Richard Bozulich; Kazunari Furuyama,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/go-books/,2026-12-22
+k-80d664862d59,Get Strong at Life and Death,Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-80d664862d59,Get Strong at Life and Death,Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
+k-a41f6124cba1,Get Strong at Tesuji,Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-6465b2897000,Get Strong at the Endgame,Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-6465b2897000,Get Strong at the Endgame,Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
+k-b83eb209a5b8,Get Strong at the Opening,Richard Bozulich,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-b83eb209a5b8,Get Strong at the Opening,Richard Bozulich,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/go-books/,2026-12-22
 isbn-9780486206134,Go and Go-Moku,Edward Lasker,eng,9780486206134,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL16043731W,2026-12-22
 isbn-9780870401664,Go for beginners,Iwamoto Kaoru; Kaoru Iwamoto,eng,9780870401664,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL24267411W,2026-12-22
+k-29ddc4de0e6b,Go: A Complete Introduction to the Game,Cho Chikun,eng,,Kiseido,9.95,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-29ddc4de0e6b,Go: A Complete Introduction to the Game,Cho Chikun,eng,,Kiseido,18,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
 k-428a4c608c00,Go; the world's most fascinating game,Nihon Kiin.,eng,,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL7036888W,2026-12-22
 k-9fefee00aa7d,Goh or wei chi,Horace F. Cheshire,eng,,Open Library / Internet Archive,0,USD,,ebook,free to read,https://openlibrary.org/works/OL18095948W,2026-12-22
 isbn-9784818202283,Graded go problems for beginners,Kano Yoshinori,eng,9784818202283,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL17693811W,2026-12-22
+k-a6771f3b724c,"Graded Go Problems for Beginners, Vol. 1",Kano Yoshinori,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-a6771f3b724c,"Graded Go Problems for Beginners, Vol. 1",Kano Yoshinori,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-913b4ee83ae7,"Graded Go Problems for Beginners, Vol. 1",,eng,,Kiseido e-Book,6.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
+k-bac4962190f6,"Graded Go Problems for Beginners, Vol. 2",Kano Yoshinori,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-bac4962190f6,"Graded Go Problems for Beginners, Vol. 2",Kano Yoshinori,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-18b3b15e858b,"Graded Go Problems for Beginners, Vol. 3",Kano Yoshinori,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-18b3b15e858b,"Graded Go Problems for Beginners, Vol. 3",Kano Yoshinori,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-b2bf6e22229f,"Graded Go Problems for Beginners, Vol. 4",Kano Yoshinori,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-b2bf6e22229f,"Graded Go Problems for Beginners, Vol. 4",Kano Yoshinori,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-84b722e0b121,"Graded Go Problems for Dan Players, Volume Five: 300 Tesuji Problems 4-dan to 7-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-64a9498bcf57,"Graded Go Problems for Dan Players, Volume Four: 300 Life-and-Death Problems 4-dan to 7-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-472d20ab1f84,"Graded Go Problems for Dan Players, Volume One: 300 Life-and-Death Problems 5-kyu to 3-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-8845f1280fd9,"Graded Go Problems for Dan Players, Volume Seven: 256 Opening and Middle Game Problems 1-dan to 7-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-57b3141d471b,"Graded Go Problems for Dan Players, Volume Six: 300 Joseki Problems 3-dan to 7-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-37f16b453f29,"Graded Go Problems for Dan Players, Volume Three: 300 Joseki Problems 1-dan to 3-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-d469a33aa0f9,"Graded Go Problems for Dan Players, Volume Two: 300 Tesuji Problems 5-kyu to 3-dan",Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-a80b9a7615f4,Handicap-Go Strategy and the Sanrensei Opening,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
 isbn-9788888848792,Invitation to Go,John Fairbairn,eng,9788888848792,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL2432083W,2026-12-22
 k-078e2b2559ca,"Japanese game of ""Go""",Fukumensi Mihori,eng,,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL7642530W,2026-12-22
 isbn-9788979901238,Jungsuk in our time,Bong soo Seo,eng,9788979901238,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL19878597W,2026-12-22
+k-c92ac6d69f22,Kage's Secret Chronicles of Handicap Go,,eng,,Kiseido,10,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
 isbn-9781932001471,Kamakura,John Fairbairn,eng,9781932001471,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL29316403W,2026-12-22
 isbn-9789573250357,La Joueuse de go,Shan Sa,eng,9789573250357,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL6033456W,2026-12-22
 isbn-9780964184794,La mieux aimée,Abe Yoshiteru,eng,9780964184794,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL646225W,2026-12-22
+k-18259632c2b5,Lessons in the Fundamentals of Go,,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-8dfb1e3028d2,Lessons in the Fundamentals of Go,Kano Yoshinori,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-fcd916587cec,Making Good Shape,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-fcd916587cec,Making Good Shape,Rob van Zeijst; Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
 isbn-9780964184787,Master go in ten days,Xu Xiang,eng,9780964184787,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL631306W,2026-12-22
+k-e0186d36f30a,Opening and Middle Game Go Problems for Kyu Players,Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-93b322bbbeac,Opening Theory Made Easy,Kano Yoshinori,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
 isbn-9781889554082,Pro-pro handicap go,Nihon Kiin,eng,9781889554082,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL18277760W,2026-12-22
 isbn-9781889554273,Star Point Joseki,Kawamoto Noboru,eng,9781889554273,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL8907777W,2026-12-22
 isbn-9781462904631,Steppingstones to Go,Shigemi Kishikawa,eng,9781462904631,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL7389704W,2026-12-22
+k-4caf87b11107,The Basic of Life and Death,Rob van Zeijst; Richard Bozulich,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-2e1ba586f359,The Basics of Go Strategy,Richard Bozulich,eng,,Kiseido,27,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-2e1ba586f359,The Basics of Go Strategy,Richard Bozulich,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/e-books/,2026-12-22
 isbn-9780806927299,The Book of Go,William S. Cobb,eng,9780806927299,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL8451810W,2026-12-22
 k-362d6f02c727,The breakthrough to shodan,Naoki Miyamoto,eng,,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL6714549W,2026-12-22
 isbn-9784871870337,The Chinese opening,"Katō, Masao",eng,9784871870337,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL4813975W,2026-12-22
+k-4d7ec55e639f,"The Elementary Go Series, Volume Five: Attack and Defense",,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-bdd2904c726d,"The Elementary Go Series, Volume Five: Attack and Defense",Akira Ishida; James Davies,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/go_books.htm,2026-12-22
+k-bdd2904c726d,"The Elementary Go Series, Volume Five: Attack and Defense",Akira Ishida; James Davies,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/app.htm,2026-12-22
+k-568a84ac0088,"The Elementary Go Series, Volume Four: Life and Death",,eng,,Kiseido,13,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-194d706544c4,"The Elementary Go Series, Volume Four: Life and Death",James Davies,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/go_books.htm,2026-12-22
+k-194d706544c4,"The Elementary Go Series, Volume Four: Life and Death",James Davies,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/app.htm,2026-12-22
+k-194d706544c4,"The Elementary Go Series, Volume Four: Life and Death",James Davies,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-fc77720f3f73,"The Elementary Go Series, Volume One: In the Beginning",,eng,,Kiseido,13,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-7c9dc2253395,"The Elementary Go Series, Volume One: In the Beginning",Ikuro Ishigure,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/go_books.htm,2026-12-22
+k-7c9dc2253395,"The Elementary Go Series, Volume One: In the Beginning",Ikuro Ishigure,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/app.htm,2026-12-22
+k-a30be91ccf89,"The Elementary Go Series, Volume Seven: Handicap Go",,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-c391d00506ef,"The Elementary Go Series, Volume Seven: Handicap Go",Yoshiaki Nagahara; Richard Bozulich,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
+k-b53f96ab9083,"The Elementary Go Series, Volume Six: The Endgame",,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-b53f96ab9083,"The Elementary Go Series, Volume Six: The Endgame",,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/go_books.htm,2026-12-22
+k-b53f96ab9083,"The Elementary Go Series, Volume Six: The Endgame",,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/app.htm,2026-12-22
+k-95000e5566eb,"The Elementary Go Series, Volume Three: Tesuji",,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-95000e5566eb,"The Elementary Go Series, Volume Three: Tesuji",,eng,,Kiseido,22,USD,new,paperback,,https://kiseidopublishing.com/go_books.htm,2026-12-22
+k-95000e5566eb,"The Elementary Go Series, Volume Three: Tesuji",,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/app.htm,2026-12-22
+k-1c72d259bcfa,"The Elementary Go Series, Volume Two: 38 Basic Josekis",,eng,,Kiseido,15,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-1c72d259bcfa,"The Elementary Go Series, Volume Two: 38 Basic Josekis",,eng,,Kiseido,25,USD,new,paperback,,https://kiseidopublishing.com/go_books.htm,2026-12-22
+k-1c72d259bcfa,"The Elementary Go Series, Volume Two: 38 Basic Josekis",,eng,,Kiseido e-Book,9.99,USD,,ebook,,https://kiseidopublishing.com/app.htm,2026-12-22
 isbn-9784871870153,"The Endgame (Elementary Go Series, Vol 6)",Tomoko Ogawa,eng,9784871870153,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL4918879W,2026-12-22
+k-1e3e6d0bf12c,The Second Book of Go,,eng,,Kiseido,13,USD,new,,,http://www.yk.rim.or.jp/~kiseido/go_books.htm,2026-12-22
+k-090205cf1b45,The Second Book of Go,Kano Yoshinori,eng,,Kiseido,24,USD,new,paperback,,https://kiseidopublishing.com/book-details/,2026-12-22
 isbn-9784906574315,The Second Book of Go (Beginner and Elementary Go Books),Richard Bozulich,eng,9784906574315,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL4843840W,2026-12-22
 isbn-9780804805728,The theory and practice of Go,O. Korschelt; Samuel P. King; Samuel King; George Leckie,eng,9780804805728,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL176542W,2026-12-22
 isbn-9781013512599,The world of Ki,John D. Goodell,eng,9781013512599,Open Library / Internet Archive,0,USD,,ebook,borrow,https://openlibrary.org/works/OL7272100W,2026-12-22

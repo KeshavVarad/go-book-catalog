@@ -7,7 +7,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Partial coverage of the Kiseido lead. kiseido.com does not resolve; Kiseido's live site is kiseidopublishing.com (kiseido.com in the lead refers to it). Sources used: kiseidopublishing.com/book-details/ (covers, descriptions, US$ prices for K82-K86 and K61-K78), kiseidopublishing.com/e-books/ (US$ e-book prices for K02, K10-K16, K46-K50, K57, K58, K71-K76), the go-books catalogue snippets (US$24 for Get Strong at Go K51-K54, US$27 for some titles), and the older yk.rim.or.jp Kiseido English list. About 30 Kiseido titles were recorded with offers. Correction: my first-batch prices and K-codes for some titles came from elided output and were not verified. I corrected them with verified figures (K10-K15 US$22/25 paper and US$9.99 e-book; K46-K49 US$25 paper and US$6.99 e-book; K31 US$24; K16 US$22; K50 US$18 paper and US$4.99 e-book). Still unverified or not recorded: the rest of the Get Strong at Go series (K55, K56, K59, K60), K06, K26, K29, K33, K69 offers from the older page (K69 recorded only with retailer prices), K36, K82 price details, the Basic Techniques and remaining book-details entries (K17, K18-K30, K37-K45, K79-K80, K87+), the Master Games and Technique series, and the Ishi Press titles. Note: the search snippet for the Austrian Go Association price list (goverband.at, 2019) has Kiseido codes and EUR prices and is worth a lead.",
+  "last_run": "2026-12-22",
+  "result": {
+   "added": 54,
+   "merged": 15,
+   "offers_added": 82,
+   "new_leads": 0,
+   "tool_calls": 52
+  }
  },
  {
   "id": "L4888b923c1",
@@ -15,9 +24,18 @@
   "priority": 10,
   "kind": "retailer",
   "origin": "seed",
-  "status": "open",
+  "status": "done",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Yellow Mountain Imports (ymimports.com) sells no Go books that I could find. Checked: the homepage; the Go collection (/collections/go, pages 1-2, 10 items, all boards, stones, bowls and storage, e.g. \"Storage Drawers & Double Convex Melamine Stones\" at $19.62); the Go Game Sets and Go Portable Sets collections; the Go Buying Tips and About Go guide pages; the full product list (/collections/all); and site searches for \"book\", \"kifu\" and \"Shusaku\". The \"book\" search returned mahjong and chess items, and the site has no book category (/collections/books is a 404). The only Go-related text item is a page \"How to Play Go\" credited to Karl Baker; I recorded it as a reference, not a purchasable book, and I did not read its full text. Correction: my first add_books record for \"The Way to Go\" included publisher, edition, year and a note about print copies that I had not seen on any page. I re-added it with a correction note, but the earlier fields may persist in the catalog and should be removed by someone with edit access. Lead queued: the 2007 ChiyoDad blog post about YMI's Chinese-language books. No offers were recorded, since no USD book prices were found.",
+  "last_run": "2026-12-22",
+  "result": {
+   "added": 2,
+   "merged": 0,
+   "offers_added": 0,
+   "new_leads": 1,
+   "tool_calls": 27
+  }
  },
  {
   "id": "Lc9c41c41ed",
@@ -205,6 +223,16 @@
   "priority": 40,
   "kind": "retailer",
   "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Le93770d6fb",
+  "text": "Investigate Yellow Mountain Imports' historical Chinese-language Go book stock: read chiyodad.blogspot.com/2007/07/summer-reading-ymi-gets-its-chinese.html and identify any Go (weiqi/围棋) books named there, then look them up in the catalog and sellers.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L4888b923c1",
   "status": "open",
   "added": "2026-12-22",
   "attempts": 0

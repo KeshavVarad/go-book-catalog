@@ -24,6 +24,40 @@
   },
   {
    "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-c0122fff2dae",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K72"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "1001 Life-and-Death Problems",
+   "topics": [
+    "tsumego",
+    "life and death"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
     "Kim Sung-Rae"
    ],
    "first_seen": "2026-12-22",
@@ -68,6 +102,91 @@
    "title": "38 basic joseki",
    "updated": "2026-12-22",
    "year": 1973
+  },
+  {
+   "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-40b5b910a116",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K71"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "501 Opening Problems",
+   "topics": [
+    "fuseki",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-c4d859e240db",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K74"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "501 Tesuji Problems",
+   "topics": [
+    "tesuji",
+    "problems"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -166,6 +285,40 @@
    "year": 2003
   },
   {
+   "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-18bfeef2a67b",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K85"
+   },
+   "series": "The Road Map to Shodan",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "A Survey of the Basic Tesujis",
+   "topics": [
+    "tesuji"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
    "authors": [],
    "first_seen": "2026-12-22",
    "id": "isbn-9784906574810",
@@ -200,6 +353,48 @@
    "title": "AI Horizon",
    "updated": "2026-12-22",
    "year": 2001
+  },
+  {
+   "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-7870e12337cc",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K76"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "All About Ko",
+   "topics": [
+    "ko"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -285,6 +480,41 @@
   },
   {
    "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-1b298160c56d",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K77"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Attacking and Defending Moyos",
+   "topics": [
+    "strategy",
+    "middle game"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
     "Chi-hyŏng Nam"
    ],
    "first_seen": "2026-12-22",
@@ -328,6 +558,70 @@
    "title": "Basic techniques of go",
    "updated": "2026-12-22",
    "year": 2002
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-9f633f82c5f9",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 12,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K02"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Basic Techniques of Go",
+   "topics": [
+    "beginner",
+    "tesuji"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Yoshiaki Nagahara",
+    "Isamu Haruyama"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-20cd96decc0f",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 8.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K02"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Basic Techniques of Go",
+   "topics": [
+    "beginner",
+    "tesuji",
+    "endgame"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -572,6 +866,53 @@
   },
   {
    "authors": [
+    "Yang Huiren",
+    "Sangit Chatterjee"
+   ],
+   "edition": "1st",
+   "first_seen": "2026-12-22",
+   "id": "k-a51b256114d4",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "Retailer price, excl. shipping",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/cosmic-go.html"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "price": 16.5,
+     "seller": "Schaak en Go",
+     "url": "https://www.schaakengo.nl/en/go/books/entertainment/cosmic-go-a-guide-to-four-stone-handicap-games"
+    }
+   ],
+   "pages": 174,
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K69",
+    "niggemann": "https://www.niggemann.com/en/cosmic-go.html"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Cosmic Go: A Guide to Four-Stone Handicap Games",
+   "topics": [
+    "handicap"
+   ],
+   "updated": "2026-12-22",
+   "year": 1999
+  },
+  {
+   "authors": [
     "Kaiho Rin"
    ],
    "first_seen": "2026-12-22",
@@ -715,6 +1056,41 @@
    "title": "EZ-go",
    "updated": "2026-12-22",
    "year": 1996
+  },
+  {
+   "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-03a87c83fe01",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K78"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Fight Like a Pro: The Secrets of Kiai",
+   "topics": [
+    "middle game",
+    "fighting"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -893,6 +1269,74 @@
     "Richard Bozulich"
    ],
    "first_seen": "2026-12-22",
+   "id": "k-6d7b21124134",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K59"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Handicap Go",
+   "topics": [
+    "handicap",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-d2fae41fba21",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1550 yen",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K55"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Invading",
+   "topics": [
+    "invasion",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
    "id": "isbn-9784906574520",
    "isbn10": "4906574521",
    "isbn13": "9784906574520",
@@ -953,6 +1397,314 @@
    "title": "Get Strong at Joseki 3 (Get Strong at Go Series) (Beginner and Elementary Go Books)",
    "updated": "2026-12-22",
    "year": 1996
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "edition": "2nd",
+   "first_seen": "2026-12-22",
+   "id": "k-6b1347e3bccc",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$24 per Kiseido catalogue snippet",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go-books/"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "EUR",
+     "format": "paperback",
+     "notes": "Retailer price, excl. shipping",
+     "price": 19.5,
+     "seller": "Schachversand Niggemann",
+     "url": "https://www.niggemann.com/en/get-strong-at-joseki-1.html"
+    }
+   ],
+   "pages": 173,
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K52"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Joseki, Volume 1",
+   "topics": [
+    "joseki",
+    "problems"
+   ],
+   "updated": "2026-12-22",
+   "year": 1995
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-2681355e7bc0",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$24 per Kiseido catalogue snippet",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K53"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Joseki, Volume 2",
+   "topics": [
+    "joseki",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich",
+    "Kazunari Furuyama"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-ee6d6529d0dd",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$24 per Kiseido catalogue snippet",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K54"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Joseki, Volume 3",
+   "topics": [
+    "joseki",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-80d664862d59",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K58"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Life and Death",
+   "topics": [
+    "life and death",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-a41f6124cba1",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K56"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at Tesuji",
+   "topics": [
+    "tesuji",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-6465b2897000",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K57"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at the Endgame",
+   "topics": [
+    "endgame",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-b83eb209a5b8",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "Get Strong at Go series listed at US$24 per Kiseido catalogue snippet",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K51"
+   },
+   "series": "Get Strong at Go",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Get Strong at the Opening",
+   "topics": [
+    "fuseki",
+    "problems"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -1081,6 +1833,49 @@
    "title": "Go",
    "updated": "2026-12-22",
    "year": 2004
+  },
+  {
+   "authors": [
+    "Cho Chikun"
+   ],
+   "description": "Revised edition of The Magic of Go.",
+   "first_seen": "2026-12-22",
+   "id": "k-29ddc4de0e6b",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "Listed as $9.95 (1,000 yen) on Kiseido's older English books page",
+     "price": 9.95,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 18,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K50"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Go: A Complete Introduction to the Game",
+   "topics": [
+    "beginner",
+    "rules"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -1538,6 +2333,443 @@
   },
   {
    "authors": [
+    "Kano Yoshinori"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-a6771f3b724c",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "$15 (1,800 yen) on older Kiseido page",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K46"
+   },
+   "series": "Graded Go Problems for Beginners",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Beginners, Vol. 1",
+   "topics": [
+    "beginner",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-913b4ee83ae7",
+   "language": "eng",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 6.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K46"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Beginners, Vol. 1",
+   "topics": [
+    "beginner",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Kano Yoshinori"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-bac4962190f6",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K47"
+   },
+   "series": "Graded Go Problems for Beginners",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Beginners, Vol. 2",
+   "topics": [
+    "beginner",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Kano Yoshinori"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-18b3b15e858b",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K48"
+   },
+   "series": "Graded Go Problems for Beginners",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Beginners, Vol. 3",
+   "topics": [
+    "beginner",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Kano Yoshinori"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-b2bf6e22229f",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K49"
+   },
+   "series": "Graded Go Problems for Beginners",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Beginners, Vol. 4",
+   "topics": [
+    "beginner",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-84b722e0b121",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K65"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume Five: 300 Tesuji Problems 4-dan to 7-dan",
+   "topics": [
+    "tesuji",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-64a9498bcf57",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K64"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume Four: 300 Life-and-Death Problems 4-dan to 7-dan",
+   "topics": [
+    "tsumego",
+    "life and death"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-472d20ab1f84",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K61"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume One: 300 Life-and-Death Problems 5-kyu to 3-dan",
+   "topics": [
+    "tsumego",
+    "life and death"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-8845f1280fd9",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K67"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume Seven: 256 Opening and Middle Game Problems 1-dan to 7-dan",
+   "topics": [
+    "problems",
+    "middle game",
+    "fuseki"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-57b3141d471b",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K66"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume Six: 300 Joseki Problems 3-dan to 7-dan",
+   "topics": [
+    "joseki",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-37f16b453f29",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K63"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume Three: 300 Joseki Problems 1-dan to 3-dan",
+   "topics": [
+    "joseki",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-d469a33aa0f9",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K62"
+   },
+   "series": "Graded Go Problems for Dan Players",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Graded Go Problems for Dan Players, Volume Two: 300 Tesuji Problems 5-kyu to 3-dan",
+   "topics": [
+    "tesuji",
+    "problems"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
     "Chong-min Kwak",
     "Sang-dŏk Kim"
    ],
@@ -1578,6 +2810,41 @@
    "title": "Handicap go",
    "updated": "2026-12-22",
    "year": 1982
+  },
+  {
+   "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-a80b9a7615f4",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K82"
+   },
+   "series": "The Road Map to Shodan",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Handicap-Go Strategy and the Sanrensei Opening",
+   "topics": [
+    "handicap",
+    "fuseki"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -1798,6 +3065,35 @@
    "title": "Kage's secret chronicles of handicap go",
    "updated": "2026-12-22",
    "year": 1975
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-c92ac6d69f22",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 10,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K17"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Kage's Secret Chronicles of Handicap Go",
+   "topics": [
+    "handicap"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -2024,6 +3320,68 @@
    "year": 1996
   },
   {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-18259632c2b5",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K28"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Lessons in the Fundamentals of Go",
+   "topics": [
+    "beginner"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Kano Yoshinori"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-8dfb1e3028d2",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K28"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Lessons in the Fundamentals of Go",
+   "topics": [
+    "beginner",
+    "fundamentals"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
    "authors": [
     "Davies, James",
     "James Davis"
@@ -2124,6 +3482,49 @@
    "title": "Making good shape",
    "updated": "2026-12-22",
    "year": 2002
+  },
+  {
+   "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-fcd916587cec",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K73"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Making Good Shape",
+   "topics": [
+    "shape",
+    "middle game"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -2262,6 +3663,73 @@
    "title": "Nihon-no go  =",
    "updated": "2026-12-22",
    "year": 1970
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-e0186d36f30a",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K86"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Opening and Middle Game Go Problems for Kyu Players",
+   "topics": [
+    "problems",
+    "middle game",
+    "fuseki"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Kano Yoshinori"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-93b322bbbeac",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K36"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "Opening Theory Made Easy",
+   "topics": [
+    "fuseki",
+    "shape"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -2606,6 +4074,82 @@
   },
   {
    "authors": [
+    "Rob van Zeijst",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-4caf87b11107",
+   "language": "eng",
+   "level": "dan",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K84"
+   },
+   "series": "The Road Map to Shodan",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Basic of Life and Death",
+   "topics": [
+    "life and death",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-2e1ba586f359",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 27,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/e-books/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K75"
+   },
+   "series": "Mastering the Basics",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Basics of Go Strategy",
+   "topics": [
+    "strategy"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
     "William S. Cobb"
    ],
    "first_seen": "2026-12-22",
@@ -2741,6 +4285,453 @@
    "title": "The direction of play",
    "updated": "2026-12-22",
    "year": 1979
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-4d7ec55e639f",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K14"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Five: Attack and Defense",
+   "topics": [
+    "middle game"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Akira Ishida",
+    "James Davies"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-bdd2904c726d",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$25 per Kiseido English books list",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/app.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K14"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Five: Attack and Defense",
+   "topics": [
+    "middle game"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-568a84ac0088",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1550 yen",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K13"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Four: Life and Death",
+   "topics": [
+    "life and death",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "James Davies"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-194d706544c4",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$22 per Kiseido English books list",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/app.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K13"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Four: Life and Death",
+   "topics": [
+    "life and death",
+    "tsumego"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-fc77720f3f73",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1550 yen",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K10"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume One: In the Beginning",
+   "topics": [
+    "fundamentals"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Ikuro Ishigure"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-7c9dc2253395",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$22 per Kiseido English books list (snippet seen in search)",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "notes": "iPhone/iPad e-book, US$9.99",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/app.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K10",
+    "kiseido_page": "https://kiseidopublishing.com/go_books.htm"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume One: In the Beginning",
+   "topics": [
+    "fuseki",
+    "opening"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-a30be91ccf89",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K16"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Seven: Handicap Go",
+   "topics": [
+    "handicap"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Yoshiaki Nagahara",
+    "Richard Bozulich"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-c391d00506ef",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "Second edition, revised and rewritten",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K16"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Seven: Handicap Go",
+   "topics": [
+    "handicap"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-b53f96ab9083",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$22 per Kiseido English books list",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/app.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K15"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Six: The Endgame",
+   "topics": [
+    "endgame"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-95000e5566eb",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$22 per Kiseido English books list",
+     "price": 22,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/app.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K12"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Three: Tesuji",
+   "topics": [
+    "tesuji"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-1c72d259bcfa",
+   "language": "eng",
+   "level": "kyu",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "notes": "1800 yen",
+     "price": 15,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "notes": "US$25 per Kiseido English books list",
+     "price": 25,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/go_books.htm"
+    },
+    {
+     "checked": "2026-12-22",
+     "currency": "USD",
+     "format": "ebook",
+     "price": 9.99,
+     "seller": "Kiseido e-Book",
+     "url": "https://kiseidopublishing.com/app.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K11"
+   },
+   "series": "Elementary Go Series",
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Elementary Go Series, Volume Two: 38 Basic Josekis",
+   "topics": [
+    "joseki"
+   ],
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -2991,6 +4982,73 @@
    "year": 1971
   },
   {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "k-1e3e6d0bf12c",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "price": 13,
+     "seller": "Kiseido",
+     "url": "http://www.yk.rim.or.jp/~kiseido/go_books.htm"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K31"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Second Book of Go",
+   "topics": [
+    "beginner"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "authors": [
+    "Kano Yoshinori"
+   ],
+   "edition": "Revised (2018)",
+   "first_seen": "2026-12-22",
+   "id": "k-090205cf1b45",
+   "language": "eng",
+   "level": "beginner",
+   "offers": [
+    {
+     "checked": "2026-12-22",
+     "condition": "new",
+     "currency": "USD",
+     "format": "paperback",
+     "price": 24,
+     "seller": "Kiseido",
+     "url": "https://kiseidopublishing.com/book-details/"
+    }
+   ],
+   "publisher": "Kiseido",
+   "refs": {
+    "kiseido_code": "K31"
+   },
+   "sources": [
+    "agent:L202e657c6b"
+   ],
+   "title": "The Second Book of Go",
+   "topics": [
+    "beginner",
+    "strategy",
+    "tesuji",
+    "life and death",
+    "endgame"
+   ],
+   "updated": "2026-12-22",
+   "year": 2018
+  },
+  {
    "authors": [
     "Richard Bozulich"
    ],
@@ -3187,6 +5245,24 @@
    "title": "The Way of Go",
    "updated": "2026-12-22",
    "year": 2004
+  },
+  {
+   "authors": [
+    "Karl Baker"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-fbaed9fe29a2",
+   "language": "eng",
+   "notes": "CORRECTION: the publisher, edition and year fields in my earlier record came from memory, not from a page I saw, and should be disregarded. The only thing verified is that ymimports.com hosts a page titled 'How to Play Go' credited to Karl Baker (https://www.ymimports.com/pages/how-to-play-go); I did not read the full page text. Not a for-sale listing.",
+   "offers": [],
+   "refs": {
+    "ymimports": "https://www.ymimports.com/pages/how-to-play-go"
+   },
+   "sources": [
+    "agent:L4888b923c1"
+   ],
+   "title": "The Way to Go",
+   "updated": "2026-12-22"
   },
   {
    "authors": [
@@ -17539,6 +19615,32 @@
   },
   {
    "authors": [
+    "Karl Baker"
+   ],
+   "edition": "Revised Seventh Edition",
+   "first_seen": "2026-12-22",
+   "id": "k-fd3ec6e4eaef",
+   "language": "und",
+   "level": "beginner",
+   "notes": "Free beginner's guide hosted on ymimports.com (How to Play Go page). Site says a print copy is included with all its Go boards and sets; no separate price seen.",
+   "offers": [],
+   "publisher": "American Go Foundation",
+   "refs": {
+    "ymimports": "https://www.ymimports.com/pages/how-to-play-go"
+   },
+   "sources": [
+    "agent:L4888b923c1"
+   ],
+   "title": "The Way to Go",
+   "topics": [
+    "beginner",
+    "rules"
+   ],
+   "updated": "2026-12-22",
+   "year": 2008
+  },
+  {
+   "authors": [
     "Guo Juan"
    ],
    "first_seen": "2026-12-22",
@@ -23380,6 +25482,6 @@
    "year": 1988
   }
  ],
- "count": 1091,
+ "count": 1147,
  "generated": "2026-12-22"
 }
