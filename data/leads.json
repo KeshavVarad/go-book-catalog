@@ -1,0 +1,282 @@
+[
+ {
+  "id": "L202e657c6b",
+  "text": "Catalog every book published or sold by Kiseido (kiseido.com), including out-of-print Elementary Go Series titles, with prices.",
+  "priority": 10,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L4888b923c1",
+  "text": "Catalog every Go book sold by Yellow Mountain Imports (ymimports.com): titles, authors, prices in USD.",
+  "priority": 10,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lc9c41c41ed",
+  "text": "Catalog Go books published by Hinoki Press, Go Seigen / Yutopian Enterprises, and Ishi Press (historical), with any current prices.",
+  "priority": 10,
+  "kind": "publisher",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Le04a94d05a",
+  "text": "Catalog every book from Slate & Shell (slateandshell.com) with prices.",
+  "priority": 10,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L89e6093deb",
+  "text": "Catalog Go books sold by the American Go Association bookstore / AGA-recommended book lists and the British Go Association (BGA) book shop, with prices.",
+  "priority": 12,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lbe300cbb7d",
+  "text": "Catalog English Go books from Baduk/Korean publishers in English: Hollym, Oromedia, Baduk TV English books, 'Korean Problem Academy', 'Master Play' series.",
+  "priority": 12,
+  "kind": "publisher",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Ldb995bb4b1",
+  "text": "Catalog Go books sold by gobooks.com / Smart Go Books (SmartGo Books ebooks) with prices.",
+  "priority": 12,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L23613aa341",
+  "text": "Use Sensei's Library (senseis.xmp.net) book pages (e.g. 'Books', 'GoBooks', 'BooksByLevel', 'BookReviews') to find English Go books not yet in the catalog.",
+  "priority": 14,
+  "kind": "reference",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L50d4af6989",
+  "text": "Find English Go books listed on Wikipedia ('Go (game)' bibliography, 'List of Go books') and on goodreads 'go game' shelves.",
+  "priority": 14,
+  "kind": "reference",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L1e5d82a004",
+  "text": "Search Amazon for English Go/baduk/weiqi books (e.g. 'go game strategy book', 'tsumego book', 'baduk book') and record titles and current prices.",
+  "priority": 15,
+  "kind": "marketplace",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L9d63efd49a",
+  "text": "Search AbeBooks / BookFinder / eBay for rare and out-of-print English Go books (Ishi Press, Kiseido first editions) and record used prices.",
+  "priority": 16,
+  "kind": "marketplace",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L444b81c475",
+  "text": "Find self-published and print-on-demand English Go books (Lulu, Amazon KDP, Leanpub, Gumroad): e.g. books by Antti Törmänen, Jonathan Hop, Nick Sibicky, Michael Redmond, Dwyrin, BenKyo, Go Magic, Fan Hui.",
+  "priority": 18,
+  "kind": "self-published",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L6f69addfdd",
+  "text": "Catalog Go ebooks: SmartGo Books, Go Books app, Kindle editions, Leanpub, and Go Magic / Battsetseg ebooks, with prices.",
+  "priority": 18,
+  "kind": "ebooks",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L00933c6e56",
+  "text": "Find English joseki and fuseki/opening books, including modern AI-era opening books (e.g. 'AlphaGo era' joseki, Katago-based books).",
+  "priority": 20,
+  "kind": "topic",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lada6366e83",
+  "text": "Find English tsumego / life-and-death problem books (beginner through dan), e.g. Cho Chikun encyclopedias, Graded Go Problems for Beginners, Tsumego books by Ishida, Hashimoto, Maeda.",
+  "priority": 20,
+  "kind": "topic",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lb30e8cddb9",
+  "text": "Find English Go books on game records, historical games, and biographies (Go Seigen, Shusaku, Honinbo), plus Go history and culture books.",
+  "priority": 20,
+  "kind": "topic",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lda209aee85",
+  "text": "Find English Go books about Go and AI, Go and mathematics (e.g. Berlekamp combinatorial endgames), and Go-themed fiction (e.g. Kawabata 'The Master of Go').",
+  "priority": 22,
+  "kind": "topic",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Labfb799ce9",
+  "text": "Catalog English Go periodicals and annuals sold as books: Go World, Go Review, Ranka yearbooks, American Go Journal / Yearbook, British Go Journal compilations.",
+  "priority": 25,
+  "kind": "periodicals",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L75246d1625",
+  "text": "Chinese: catalog 围棋 books (围棋 书 / 死活 / 定式 / 布局) on Douban, JD.com, Dangdang and Taiwanese 圍棋 publishers, with prices.",
+  "priority": 40,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lb5bb85abf1",
+  "text": "Japanese: catalog 囲碁 books from Nihon Ki-in (日本棋院) and Kansai Ki-in shops and Amazon.co.jp (囲碁 本 / 詰碁 / 定石), with yen prices.",
+  "priority": 40,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lb62035aaa8",
+  "text": "Korean: catalog 바둑 books (바둑 책 / 사활 / 정석) from Kyobo, Yes24, Aladin and the Korea Baduk Association, with won prices.",
+  "priority": 40,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L2aef1774e2",
+  "text": "French: catalog livres de go from the Fédération Française de Go (FFG) shop and French publishers, with prices.",
+  "priority": 45,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lb89c812234",
+  "text": "German: catalog Go books from Hebsacker Verlag, Brett & Stein (brettundstein.de), and the Deutscher Go-Bund, with euro prices.",
+  "priority": 45,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L1eb9f35dd3",
+  "text": "Dutch, Czech, Polish, Hungarian, Romanian and other European-language Go books: national Go association shops and publishers.",
+  "priority": 50,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L40d1d2005b",
+  "text": "Russian and Ukrainian Go books (книги по го), e.g. publications of the Russian Go Federation, with prices.",
+  "priority": 50,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "La234381277",
+  "text": "Spanish, Portuguese and Italian Go books (libros de go, livros de go, libri di go), including Latin American publishers.",
+  "priority": 55,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L5a9ada13cb",
+  "text": "Vietnamese, Thai, Indonesian and other Asian-language Go (cờ vây) books.",
+  "priority": 60,
+  "kind": "retailer",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Le3b52ec10d",
+  "text": "Search national library catalogs (Library of Congress, WorldCat, Japanese NDL subject 囲碁) for Go books in any language not yet in the catalog.",
+  "priority": 65,
+  "kind": "reference",
+  "origin": "seed",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ }
+]

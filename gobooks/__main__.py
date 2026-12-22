@@ -1,0 +1,59 @@
+"""CLI: python -m gobooks {harvest,agent,export,stats,leads,run}"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+
+from .catalog import Catalog
+from .leads import Leads
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="gobooks", description=__doc__)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("harvest", help="Bulk-import from Open Library (+ Google Books if keyed). No LLM, free.")
+    a = sub.add_parser("agent", help="Work the lead queue with the LLM research agent.")
+    for p in (a, sub.add_parser("run", help="harvest (if --harvest) + agent + export: what the cloud job runs.")):
+        p.add_argument("--budget", type=float, default=float(os.environ.get("GOBOOKS_BUDGET_USD", "1.00")),
+                       help="Max OpenRouter spend in USD for this run (default 1.00)")
+        p.add_argument("--max-leads", type=int, default=int(os.environ.get("GOBOOKS_MAX_LEADS", "8")))
+        p.add_argument("--max-steps", type=int, default=int(os.environ.get("GOBOOKS_MAX_STEPS", "40")),
+                       help="Tool-calling turns per lead")
+        p.add_argument("--model", default=os.environ.get("GOBOOKS_MODEL", "anthropic/claude-haiku-5.5"))
+    sub.choices["run"].add_argument("--harvest", action="store_true")
+    sub.add_parser("export", help="Write data/books.csv, data/offers.csv, CATALOG.md, docs/index.html")
+    sub.add_parser("stats", help="Show catalog and lead-queue stats")
+    l = sub.add_parser("leads", help="Show or add leads")
+    l.add_argument("--add", help="Queue a new lead (instruction text)")
+    l.add_argument("--priority", type=int, default=30)
+    args = ap.parse_args(argv)
+
+    if args.cmd == "harvest":
+        from .harvest import run_all
+        print(json.dumps(run_all(Catalog()), indent=1))
+    if args.cmd in ("agent", "run"):
+        if args.cmd == "run" and args.harvest:
+            from .harvest import run_all
+            print(json.dumps(run_all(Catalog()), indent=1))
+        from .agent import run_agent
+        res = run_agent(args.budget, args.max_leads, args.max_steps, args.model)
+        print(json.dumps({k: v for k, v in res.items() if k != "leads_worked"}, indent=1, ensure_ascii=False))
+    if args.cmd in ("export", "run", "harvest"):
+        from .export import export_all
+        print(json.dumps(export_all(Catalog()), indent=1))
+    if args.cmd == "stats":
+        print(json.dumps({"catalog": Catalog().stats(), "leads": Leads().counts()}, indent=1, ensure_ascii=False))
+    if args.cmd == "leads":
+        leads = Leads()
+        if args.add:
+            print("queued" if leads.add(args.add, priority=args.priority, origin="user") else "already queued")
+            leads.save()
+        for x in sorted(leads.items.values(), key=lambda x: (x["status"] != "open", x["priority"])):
+            print(f"{x['status']:9} p{x['priority']:<3} {x['id']}  {x['text'][:110]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,96 @@
+# Go / Weiqi / Baduk Book Catalog Agent
+
+An agent that keeps searching for Go books (English first, then every other language) and records
+**title, authors, language, publisher, year, ISBN, and sourcing offers (seller, price, currency, condition, URL)**.
+It never buys anything.
+
+Outputs (rebuilt on every run):
+
+| File | What |
+|---|---|
+| `data/catalog.json` | Master record: one entry per book, with merged offers and reference links |
+| `data/books.csv` | One row per book with its lowest price and where to buy it (opens in Excel/Sheets) |
+| `data/offers.csv` | One row per seller offer |
+| `CATALOG.md` | Readable table, English section first |
+| `docs/index.html` | Searchable, sortable catalog page (works offline; serve it with GitHub Pages) |
+| `data/leads.json` | The agent's research queue, including what each lead found |
+
+## How it works
+
+```
+             ┌─────────────── free, no LLM ────────────────┐
+harvest ───▶ │ Open Library subject/title queries (~1,100   │──┐
+             │ books, all languages) + Google Books if keyed│  │
+             └─────────────────────────────────────────────┘  ▼
+                                                        data/catalog.json  ◀── dedup by ISBN, else
+             ┌──────────────── LLM agent ──────────────────┐  ▲              title + author + language
+agent  ───▶  │ pops the next lead (English sources first),  │──┘
+             │ web_search · fetch_page · bibliographic_lookup│
+             │ catalog_search · add_books · add_leads · finish│──▶ data/leads.json (queues new sources it finds)
+             └─────────────────────────────────────────────┘
+export ───▶ CSVs, CATALOG.md, docs/index.html
+```
+
+* **Lead queue** (`gobooks/leads.py`): seeded with about 30 starting points: Go retailers and publishers (Yellow Mountain
+  Imports, Kiseido, Slate & Shell, Hinoki, SmartGo Books), Sensei's Library, Amazon/AbeBooks for rare and out-of-print titles,
+  topics (tsumego, joseki, history, AI), then Japanese, Chinese, Korean and European markets. English leads have priority 10–30
+  and other languages 40–70. The agent adds new leads as it finds sources, so the queue keeps growing.
+* **One fresh conversation per lead**, with page dumps older than the last 4 removed from the context, so cost stays roughly
+  constant per lead.
+* **Guardrails**: the agent may record a price only if it saw it on a page in that same task. Fetches obey `robots.txt`, wait 1.5 s
+  between requests to a host, and give up on a URL after two failures. Each run has a hard dollar budget.
+
+## Run locally
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m gobooks harvest                 # free bulk import + export
+export OPENROUTER_API_KEY=sk-or-...                 # https://openrouter.ai/keys
+.venv/bin/python -m gobooks agent --budget 0.50 --max-leads 2
+.venv/bin/python -m gobooks export
+.venv/bin/python -m gobooks stats
+.venv/bin/python -m gobooks leads --add "Catalog Go books sold by <shop> (<url>) with prices." --priority 15
+```
+
+Settings (environment variables or CLI flags):
+
+| Variable | Default | Notes |
+|---|---|---|
+| `OPENROUTER_API_KEY` | — | required for `agent` / `run` |
+| `GOBOOKS_MODEL` | `anthropic/claude-haiku-5.5` | any OpenRouter model with tool calling, e.g. `anthropic/claude-sonnet-5.5` for more careful extraction |
+| `GOBOOKS_BUDGET_USD` | `1.00` | hard stop per run |
+| `GOBOOKS_MAX_LEADS` / `GOBOOKS_MAX_STEPS` | `8` / `40` | leads per run / tool turns per lead |
+| `GOBOOKS_SEARCH_ENGINE` | `exa` | OpenRouter web plugin engine (`exa`, `parallel`, `perplexity`, `native`) |
+| `TAVILY_API_KEY` or `BRAVE_API_KEY` | — | if set, searches go to that provider instead of OpenRouter |
+| `GOOGLE_BOOKS_API_KEY` | — | enables the Google Books harvester (the keyless quota is usually used up) |
+
+## Run it in the cloud (recommended: GitHub Actions)
+
+`.github/workflows/catalog.yml` runs daily at 06:17 UTC. It re-runs the free harvest on Sundays, works the lead queue up to the
+budget, and commits the updated catalog back to the repo. Your computer doesn't need to be on.
+
+1. Push this folder to a GitHub repo.
+2. Under **Settings → Secrets and variables → Actions**, add the secret `OPENROUTER_API_KEY`. `TAVILY_API_KEY`,
+   `GOOGLE_BOOKS_API_KEY`, and the variables `GOBOOKS_MODEL`, `GOBOOKS_BUDGET_USD` and `GOBOOKS_MAX_LEADS` are optional.
+3. Optional: under **Settings → Pages**, set the source to `main` and the folder to `/docs`. The catalog page is then served
+   at `https://<you>.github.io/<repo>/`.
+4. **Actions → Grow Go book catalog → Run workflow** starts a run immediately and lets you set the budget for that run.
+
+Why GitHub Actions rather than a server:
+
+* Compute is free for public repos, and private repos get a monthly allowance of free minutes (2,000 at the time of writing).
+  A run here mostly waits on the network, at roughly 10–60 minutes per run.
+* No database or server to maintain. The git history records every catalog change, and Pages hosts the viewer.
+* Caveats: scheduled runs can start several minutes late, and GitHub disables schedules after 60 days without repo activity.
+  The bot's own commits count as activity, so the schedule stays on.
+
+Other options if you outgrow it: Modal (serverless Python with cron schedules), or Render/Railway cron jobs. Each needs
+somewhere persistent to keep the catalog, such as object storage or a small database.
+
+## Cost
+
+* Harvesting is free.
+* Agent: on Claude Haiku 5.5 via OpenRouter, tokens cost $0.10 per million in and $0.50 per million out. Each web search costs
+  about $0.007 with the default Exa engine. A 40-turn lead is estimated at **$0.10–0.30**, so the default $1/day budget works
+  4–8 leads a day, or about **$30/month at most**. This estimate has not been measured yet: the end of each run prints the
+  actual spend, which is read from OpenRouter's `usage.cost`.

@@ -1,0 +1,63 @@
+name: Grow Go book catalog
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # daily, 06:17 UTC (off the hour: top-of-hour runs get delayed/dropped)
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: "Max OpenRouter spend for this run (USD)"
+        default: "1.00"
+      max_leads:
+        description: "Max leads to work"
+        default: "8"
+      harvest:
+        description: "Also re-run the free Open Library / Google Books harvest"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run harvest + agent + export
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+          GOBOOKS_MODEL: ${{ vars.GOBOOKS_MODEL || 'anthropic/claude-haiku-5.5' }}
+          BUDGET: ${{ inputs.budget || vars.GOBOOKS_BUDGET_USD || '1.00' }}
+          MAX_LEADS: ${{ inputs.max_leads || vars.GOBOOKS_MAX_LEADS || '8' }}
+        run: |
+          HARVEST=""
+          # Re-harvest the free bibliographic APIs weekly (Sundays) or on request.
+          if [ "${{ inputs.harvest }}" = "true" ] || [ "$(date -u +%u)" = "7" ]; then HARVEST="--harvest"; fi
+          python -m gobooks run $HARVEST --budget "$BUDGET" --max-leads "$MAX_LEADS"
+
+      - name: Commit catalog
+        run: |
+          git config user.name "go-catalog-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data CATALOG.md docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          STATS=$(python -m gobooks stats | python -c "import json,sys; d=json.load(sys.stdin)['catalog']; print(f\"{d['books']} books, {d['with_price']} priced\")")
+          git commit -m "Catalog update: $STATS [skip ci]"
+          git push
