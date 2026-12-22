@@ -60,4 +60,9 @@ jobs:
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           STATS=$(python -m gobooks stats | python -c "import json,sys; d=json.load(sys.stdin)['catalog']; print(f\"{d['books']} books, {d['with_price']} priced\")")
           git commit -m "Catalog update: $STATS [skip ci]"
-          git push
+          # main may have moved while the run worked (code pushes); replay the data commit on top, retry a few times.
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
