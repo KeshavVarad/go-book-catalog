@@ -37,7 +37,7 @@ def export_all(cat: Catalog) -> Dict[str, str]:
         w = csv.writer(f)
         w.writerow(["id", "title", "subtitle", "authors", "translators", "language", "publisher", "year", "isbn13",
                     "format", "pages", "level", "topics", "in_print", "n_offers", "lowest_price", "currency",
-                    "lowest_price_seller", "lowest_price_url", "list_price", "summary", "refs"])
+                    "lowest_price_seller", "lowest_price_url", "list_price", "kind", "relevance", "summary", "refs"])
         for b in books:
             c = _cheapest(b)
             w.writerow([b["id"], b.get("title"), b.get("subtitle", ""), "; ".join(b.get("authors", [])),
@@ -45,7 +45,7 @@ def export_all(cat: Catalog) -> Dict[str, str]:
                         b.get("isbn13", ""), b.get("format", ""), b.get("pages", ""), b.get("level", ""),
                         "; ".join(b.get("topics", [])), b.get("in_print", ""), len(b.get("offers", [])),
                         c.get("price", ""), c.get("currency", ""), c.get("seller", ""), c.get("url", ""),
-                        b.get("list_price", ""), b.get("summary", ""),
+                        b.get("list_price", ""), b.get("kind", ""), b.get("relevance", ""), b.get("summary", ""),
                         " ".join(f"{k}={v}" for k, v in sorted(b.get("refs", {}).items()))])
     paths["books_csv"] = p
 
@@ -68,8 +68,11 @@ def export_all(cat: Catalog) -> Dict[str, str]:
                 f"{st['with_price']} with a price.\n\nBy language: " +
                 ", ".join(f"{LANG_NAMES.get(k, k)} {v}" for k, v in st["by_language"].items()) +
                 "\n\nFull data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.\n\n")
-        sections = [("English", [b for b in books if b.get("language") == "eng"]),
-                    ("Other languages", [b for b in books if b.get("language") != "eng"])]
+        playable = [b for b in books if b.get("relevance") != "not_relevant"]
+        f.write(f"Listed below: the {len(playable)} books relevant to playing Go. {len(books) - len(playable)} others "
+                "(fiction, history and culture, memoirs) are in the data files.\n")
+        sections = [("English", [b for b in playable if b.get("language") == "eng"]),
+                    ("Other languages", [b for b in playable if b.get("language") != "eng"])]
         for heading, group in sections:
             f.write(f"\n## {heading} ({len(group)})\n\n| Title | Author(s) | Year | ISBN | Lowest price | Where |\n"
                     "|---|---|---|---|---|---|\n")
@@ -97,7 +100,7 @@ def _write_html(books: List[Dict[str, Any]], st: Dict[str, Any], paths: Dict[str
     with open(p, "w", encoding="utf-8") as f:
         f.write(_HTML.replace("__DATA__", json.dumps(books, ensure_ascii=False).replace("</", "<\\/"))
                 .replace("__LANGS__", json.dumps(LANG_NAMES)).replace("__STATS__", html.escape(
-                    f"{st['books']} books · {st['with_price']} with prices")))
+                    f"{st['relevant_to_play']} books that help you play ({st['books']} in all) · {st['with_price']} with prices")))
     paths["html"] = p
     return paths
 
@@ -123,11 +126,15 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}a{color:var(--acc)}.wr
 <div class="sub">__STATS__ · <span id="count"></span></div></header>
 <div class="bar"><input id="q" placeholder="Search title, author, publisher, ISBN…">
 <select id="lang"><option value="">All languages</option></select>
-<select id="priced"><option value="">Any sourcing</option><option value="p">Has price</option><option value="o">Has offer</option></select></div>
+<select id="priced"><option value="">Any sourcing</option><option value="p">Has price</option><option value="o">Has offer</option></select>
+<select id="rel"><option value="play">Helps you play</option><option value="">Everything (incl. fiction, history)</option><option value="other">Only fiction, history &amp; culture</option></select></div>
 <div class="wrap"><table><thead><tr><th data-k="title">Title</th><th data-k="authors">Author(s)</th><th data-k="language">Lang</th>
 <th data-k="year">Year</th><th data-k="price">Lowest price</th><th>Sources</th></tr></thead><tbody id="rows"></tbody></table></div>
 <script>
 const BOOKS=__DATA__, LANGS=__LANGS__;
+const KINDS={problems:"Problems",opening:"Opening & joseki",middle_game:"Middle game",endgame:"Endgame",strategy:"Strategy",
+ game_records:"Game records",biography:"Biography",ai_theory:"AI & theory",rules_intro:"Rules & introduction",reference:"Reference",
+ periodical:"Periodical",fiction:"Fiction",culture_history:"History & culture",memoir_essay:"Memoir & essays",computing:"Computing"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const safe=u=>/^https?:\\/\\//.test(u||"")?u:"#";
 function low(b){const p=(b.offers||[]).filter(o=>o.price>0);const u=p.filter(o=>o.currency==="USD");const pool=u.length?u:p;
@@ -137,7 +144,9 @@ const sel=document.getElementById("lang");Object.entries(langCounts).sort((a,b)=
  const o=document.createElement("option");o.value=k;o.textContent=`${LANGS[k]||k} (${v})`;sel.appendChild(o)});
 let sortK=null,dir=1;
 function render(){const q=document.getElementById("q").value.toLowerCase().trim(),L=sel.value,P=document.getElementById("priced").value;
+ const R=document.getElementById("rel").value;
  let r=BOOKS.filter(b=>(!L||b.language===L)&&(!P||(P==="p"?low(b):(b.offers||[]).length))&&
+  (!R||(R==="play"?b.relevance!=="not_relevant":b.relevance==="not_relevant"))&&
   (!q||[b.title,b.subtitle,b.original_title,b.summary,(b.authors||[]).join(" "),b.publisher,b.isbn13].join(" ").toLowerCase().includes(q)));
  if(sortK)r=r.slice().sort((a,b)=>{const g=x=>sortK==="price"?(low(x)?.price??1e12):sortK==="authors"?(x.authors||[]).join():(x[sortK]??"");
   const A=g(a),B=g(b);return (A>B?1:A<B?-1:0)*dir});
@@ -146,13 +155,13 @@ function render(){const q=document.getElementById("q").value.toLowerCase().trim(
   const refs=Object.entries(b.refs||{}).map(([k,v])=>`<a href="${esc(safe(v))}" target="_blank" rel="noopener">${esc(k)}</a>`).join(" · ");
   return `<tr><td><div class="t">${esc(b.title)}</div>${b.subtitle?`<div class="s">${esc(b.subtitle)}</div>`:""}
   ${b.summary?`<div class="sum">${esc(b.summary)}</div>`:""}
-  <div class="s">${esc([b.publisher,b.isbn13&&"ISBN "+b.isbn13,b.level].filter(Boolean).join(" · "))}</div></td>
+  <div class="s">${esc([KINDS[b.kind],b.publisher,b.isbn13&&"ISBN "+b.isbn13,b.level].filter(Boolean).join(" · "))}</div></td>
   <td>${esc((b.authors||[]).join(", "))}</td><td>${esc(LANGS[b.language]||b.language)}</td><td class="n">${esc(b.year)}</td>
   <td class="n">${c?`<a href="${esc(safe(c.url))}" target="_blank" rel="noopener">${esc(c.price+" "+(c.currency||""))}</a><div class="s">${esc(c.seller)}</div>`:""}</td>
   <td>${offers.length?`<details><summary>${offers.length} offer${offers.length>1?"s":""}</summary>${offers.map(o=>
    `<div class="s"><a href="${esc(safe(o.url))}" target="_blank" rel="noopener">${esc(o.seller||"link")}</a> ${esc([o.price&&o.price+" "+(o.currency||""),o.condition,o.format,o.availability].filter(Boolean).join(" · "))}</div>`).join("")}</details>`:""}
    <div class="s">${refs}</div></td></tr>`}).join("")}
-["q","priced"].forEach(id=>document.getElementById(id).addEventListener("input",render));sel.addEventListener("change",render);
+["q","priced","rel"].forEach(id=>document.getElementById(id).addEventListener("input",render));sel.addEventListener("change",render);
 document.querySelectorAll("th[data-k]").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.k;dir=sortK===k?-dir:1;sortK=k;render()}));
 render();
 </script></body></html>

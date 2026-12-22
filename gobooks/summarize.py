@@ -72,9 +72,9 @@ def _parse(text: str) -> List[Dict[str, Any]]:
 
 def summarize_catalog(llm: OpenRouter, catalog: Catalog, limit: int = 400, batch: int = 25,
                       log: Callable[[str], None] = print) -> Dict[str, Any]:
-    # English first, matching the catalog's priorities; skip books already tried that had nothing to go on.
+    # Books relevant to playing first, then English first, matching the catalog's priorities; skip books already tried that had nothing to go on.
     todo = sorted((b for b in catalog.books.values() if not b.get("summary") and not b.get("summary_checked")),
-                  key=lambda b: (b.get("language") != "eng", b["id"]))[:limit]
+                  key=lambda b: (b.get("relevance") == "not_relevant", b.get("language") != "eng", b["id"]))[:limit]
     counts: Dict[str, Any] = {"attempted": len(todo), "written": 0, "no_info": 0, "by_basis": {}}
     log(f"Summarizing {len(todo)} books")
     for i in range(0, len(todo), batch):
@@ -93,7 +93,7 @@ def summarize_catalog(llm: OpenRouter, catalog: Catalog, limit: int = 400, batch
             ctxs.append(ctx)
         listing = "\n".join(_describe(n + 1, b, c) for n, (b, c) in enumerate(zip(chunk, ctxs)))
         try:
-            choice = llm.chat([{"role": "user", "content": PROMPT + listing}], max_tokens=6000)
+            choice = llm.chat([{"role": "user", "content": PROMPT + listing}], max_tokens=16000, reasoning_effort="low")
         except BudgetExceeded:
             log("  summaries stopped: budget used")
             break

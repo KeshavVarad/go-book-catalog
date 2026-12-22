@@ -64,8 +64,12 @@ class OpenRouter:
         raise RuntimeError("unreachable")
 
     def chat(self, messages: List[Dict[str, Any]], tools: List[Dict[str, Any]] = None,
-             max_tokens: int = 8000) -> Dict[str, Any]:
+             max_tokens: int = 8000, reasoning_effort: Optional[str] = None) -> Dict[str, Any]:
         body: Dict[str, Any] = {"model": self.model, "messages": messages, "max_tokens": max_tokens}
+        if reasoning_effort:
+            # Bulk classification/summaries need little thinking; without this the model can spend the
+            # whole token allowance reasoning and return an empty reply.
+            body["reasoning"] = {"effort": reasoning_effort}
         if tools:
             body["tools"] = tools
             body["tool_choice"] = "auto"

@@ -43,6 +43,7 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+          CINII_APPID: ${{ secrets.CINII_APPID }}
           GOBOOKS_MODEL: ${{ vars.GOBOOKS_MODEL || 'anthropic/claude-haiku-5.5' }}
           BUDGET: ${{ inputs.budget || vars.GOBOOKS_BUDGET_USD || '1.00' }}
           MAX_LEADS: ${{ inputs.max_leads || vars.GOBOOKS_MAX_LEADS || '8' }}

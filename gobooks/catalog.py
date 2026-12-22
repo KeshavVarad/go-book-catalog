@@ -7,6 +7,8 @@ import json
 import os
 import re
 import unicodedata
+
+from .kana import roman_key, to_romaji
 from typing import Any, Dict, List, Optional
 
 DATA_DIR = os.environ.get("GOBOOKS_DATA_DIR", os.path.join(os.path.dirname(os.path.dirname(__file__)), "data"))
@@ -33,8 +35,9 @@ BOOK_FIELDS = [
     "title", "subtitle", "original_title", "authors", "translators", "language",
     "publisher", "year", "edition", "isbn13", "isbn10", "format", "pages", "series",
     "topics", "level", "in_print", "description", "summary", "summary_basis", "notes",
+    "title_reading", "author_readings", "list_price", "kind", "relevance",
 ]
-LIST_FIELDS = {"authors", "translators", "topics"}
+LIST_FIELDS = {"authors", "translators", "topics", "author_readings"}
 
 OFFER_FIELDS = ["seller", "url", "price", "currency", "condition", "format", "availability", "notes"]
 
@@ -107,6 +110,28 @@ def author_tokens(authors: List[str]) -> set:
     return {w for a in authors or [] for w in norm_text(a).split() if len(w) > 1}
 
 
+def roman_title_keys(b: Dict[str, Any]) -> List[str]:
+    """Loose romanized keys for a title (and its kana reading), for matching Japanese books across catalogs."""
+    keys = []
+    t = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", b.get("title") or "")
+    if re.search(r"[a-zA-Z]", t):
+        keys.append(roman_key(t))
+    if b.get("title_reading"):
+        keys.append(roman_key(to_romaji(b["title_reading"])))
+    return [k for k in keys if len(k) >= 4]
+
+
+def roman_author_tokens(b: Dict[str, Any]) -> set:
+    names = list(b.get("author_readings") or []) + [a for a in b.get("authors") or [] if re.search(r"[a-zA-Z]", a)]
+    toks = set()
+    for n in names:
+        for piece in re.split(r"[,\s・]+", to_romaji(n)):
+            k = roman_key(piece)
+            if len(k) >= 2 and not k.isdigit():
+                toks.add(k)
+    return toks
+
+
 def book_key(title: str, authors: List[str], language: str = "") -> str:
     """Fallback identity when there is no ISBN: normalized title + first author surname + language."""
     t = title_key(title)
@@ -123,6 +148,7 @@ class Catalog:
         self.isbn_index: Dict[str, str] = {}
         self.key_index: Dict[str, str] = {}
         self.title_index: Dict[str, List[str]] = {}
+        self.roman_index: Dict[str, List[str]] = {}
         self.excluded: List[Dict[str, Any]] = []
         self.excluded_keys: set = set()
         if os.path.exists(EXCLUDED_PATH) and path == CATALOG_PATH:
@@ -143,6 +169,10 @@ class Catalog:
         ids = self.title_index.setdefault(title_key(b.get("title", "")), [])
         if b["id"] not in ids:
             ids.append(b["id"])
+        for rk in roman_title_keys(b):
+            ids = self.roman_index.setdefault(rk, [])
+            if b["id"] not in ids:
+                ids.append(b["id"])
 
     def find(self, rec: Dict[str, Any]) -> Optional[str]:
         for isbn in filter(None, [isbn_to_13(rec.get("isbn13") or ""), isbn_to_13(rec.get("isbn10") or "")]):
@@ -166,6 +196,19 @@ class Catalog:
             if rec.get("isbn13") and b.get("isbn13") and isbn_to_13(rec["isbn13"]) != b["isbn13"]:
                 continue  # different edition
             return bid
+        # Romanized match for Japanese titles: kana reading / romaji title, plus romanized author overlap.
+        mine_r = roman_author_tokens(rec)
+        for rk in roman_title_keys(rec):
+            for bid in self.roman_index.get(rk, []):
+                b = self.books.get(bid)
+                if not b or b.get("language", "und") not in ("jpn", "und", rec.get("language") or "jpn"):
+                    continue
+                theirs_r = roman_author_tokens(b)
+                if not (mine_r and theirs_r and mine_r & theirs_r):
+                    continue  # titles alone are too generic ("Igo nyumon") to merge on
+                if rec.get("isbn13") and b.get("isbn13") and isbn_to_13(rec["isbn13"]) != b["isbn13"]:
+                    continue
+                return bid
         return None
 
     # ------------------------------------------------------------------ exclusions
@@ -195,7 +238,7 @@ class Catalog:
         for idx in (self.isbn_index, self.key_index):
             for k in [k for k, v in idx.items() if v == bid]:
                 del idx[k]
-        for ids in self.title_index.values():
+        for ids in list(self.title_index.values()) + list(self.roman_index.values()):
             if bid in ids:
                 ids.remove(bid)
 
@@ -320,7 +363,7 @@ class Catalog:
     def rebuild(self) -> int:
         """Re-merge every record through upsert (collapses duplicates after matching rules improve)."""
         old = sorted(self.books.values(), key=lambda b: (not b.get("isbn13"), b.get("first_seen", ""), b["id"]))
-        self.books, self.isbn_index, self.key_index, self.title_index = {}, {}, {}, {}
+        self.books, self.isbn_index, self.key_index, self.title_index, self.roman_index = {}, {}, {}, {}, {}
         for b in old:
             srcs = b.get("sources") or ["unknown"]
             res = self.upsert(dict(b), source=srcs[0])
@@ -358,6 +401,7 @@ class Catalog:
             "books": len(self.books),
             "with_offers": sum(1 for b in self.books.values() if b.get("offers")),
             "with_price": sum(1 for b in self.books.values() if any(o.get("price") for o in b.get("offers", []))),
+            "relevant_to_play": sum(1 for b in self.books.values() if b.get("relevance") != "not_relevant"),
             "by_language": dict(sorted(langs.items(), key=lambda x: -x[1])),
         }
 

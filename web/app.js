@@ -102,9 +102,12 @@ function fillLanguages() {
 function filtered() {
   const q = $("#q").value.trim().toLowerCase();
   const terms = q ? q.split(/\s+/) : [];
-  const lang = $("#lang").value, has = $("#has").value, sort = $("#sort").value;
+  const lang = $("#lang").value, has = $("#has").value, sort = $("#sort").value, rel = $("#rel").value;
   let list = state.books.filter((b) => {
     if (lang && (b.language || "und") !== lang) return false;
+    // Relevance comes from the review pass (gobooks/review.py); unrated books count as relevant.
+    if (rel === "play" && b.relevance === "not_relevant") return false;
+    if (rel === "other" && b.relevance !== "not_relevant") return false;
     if (has === "offers" && !(b.offers || []).length) return false;
     if (has === "priced" && !bestOffer(b)) return false;
     if (terms.length) {
@@ -157,6 +160,7 @@ function renderList() {
       <div class="a">${esc((b.authors || []).slice(0, 3).join(", ") || "Unknown author")}</div>
       ${b.summary ? `<div class="sum">${esc(b.summary)}</div>` : ""}
       <div class="meta">
+        ${KINDS[b.kind] ? `<span class="chip">${esc(KINDS[b.kind])}</span>` : ""}
         <span class="chip">${esc(langName(b.language))}</span>
         ${b.year ? `<span class="chip">${esc(b.year)}</span>` : ""}
         ${b.publisher ? `<span class="chip">${esc(b.publisher.slice(0, 32))}</span>` : ""}
@@ -166,6 +170,14 @@ function renderList() {
   $("#more").hidden = list.length <= state.shown;
   $("#more").textContent = `Show more (${nf.format(list.length - state.shown)} left)`;
 }
+
+// Book kinds from the review pass.
+const KINDS = {
+  problems: "Problems", opening: "Opening & joseki", middle_game: "Middle game", endgame: "Endgame", strategy: "Strategy",
+  game_records: "Game records", biography: "Biography", ai_theory: "AI & theory", rules_intro: "Rules & intro",
+  reference: "Reference", periodical: "Periodical", fiction: "Fiction", culture_history: "History & culture",
+  memoir_essay: "Memoir & essays", computing: "Computing",
+};
 
 // How each summary was produced (see gobooks/summarize.py), so readers know how far to trust it.
 const SUMMARY_BASIS = {
@@ -177,7 +189,7 @@ const SUMMARY_BASIS = {
 
 function openBook(b) {
   const rows = [
-    ["Authors", (b.authors || []).join(", ")], ["Language", langName(b.language)], ["Publisher", b.publisher],
+    ["Kind", KINDS[b.kind]], ["Authors", (b.authors || []).join(", ")], ["Language", langName(b.language)], ["Publisher", b.publisher],
     ["Year", b.year], ["Pages", b.pages], ["ISBN-13", b.isbn13], ["ISBN-10", b.isbn10],
     ["Original title", b.original_title], ["Sources", (b.sources || []).join(", ")],
     ["First seen", b.first_seen], ["Updated", b.updated],
@@ -380,7 +392,7 @@ showTab(location.hash === "#agent" ? "agent" : "catalog");
 
 let qTimer;
 $("#q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.shown = PAGE; renderList(); }, 120); });
-["#lang", "#has", "#sort"].forEach((s) => $(s).addEventListener("change", () => { state.shown = PAGE; renderList(); }));
+["#lang", "#has", "#rel", "#sort"].forEach((s) => $(s).addEventListener("change", () => { state.shown = PAGE; renderList(); }));
 $("#lead-filter").addEventListener("change", renderLeads);
 $("#leads").addEventListener("click", (e) => { const s = e.target.closest(".lead-sum.clamp"); if (s) s.classList.toggle("clamp"); });
 $("#more").onclick = () => { state.shown += PAGE; renderList(); };

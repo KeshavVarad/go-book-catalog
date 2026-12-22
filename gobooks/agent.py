@@ -27,6 +27,7 @@ Rules:
 - Never invent data. Prices, ISBNs and years must come from a page or search result you actually saw in this task. If you only know a title and author, record just that.
 - Only Go books. Skip chess, the Go programming language, general board-game compendiums with a short Go chapter, and Go-themed merchandise that is not a book. Go-themed fiction and Go magazines/yearbooks count.
 - English books matter most: be exhaustive there. Books in every other language are wanted too.
+- The catalog is for players: books that teach or help you play better (problems, openings, strategy, annotated games, player biographies, rules and introductions, AI-era play) are what matter. Fiction, history/culture books and memoirs may be recorded if you come across them, but don't spend effort hunting for them.
 - Authors: only record an author the page shows for that specific book. If unsure, leave authors out rather than guess. Before adding books without an ISBN, use catalog_search: if the catalog already has the same book, reuse its exact title and authors so the records merge.
 - Old or archived pages (e.g. a personal-site copy of a price list, a page with an old copyright date) may show outdated prices: still record them, but say so in the offer's notes (e.g. "archived price list, c. 2005") and set availability to "unknown".
 - Record the books from each page with add_books right after reading it, before fetching the next page: older page contents are dropped from your context, so re-reading a page you already processed wastes the budget.
@@ -78,6 +79,9 @@ TOOLS: List[Dict[str, Any]] = [
                     "topics": {"type": "array", "items": {"type": "string"}},
                     "level": {"type": "string", "enum": ["beginner", "kyu", "dan", "pro", "all", "unknown"]},
                     "in_print": {"type": "boolean"}, "description": {"type": "string"},
+                    "kind": {"type": "string", "enum": ["problems", "opening", "middle_game", "endgame", "strategy",
+                             "game_records", "biography", "ai_theory", "rules_intro", "reference", "periodical",
+                             "fiction", "culture_history", "memoir_essay", "computing", "other"]},
                     "summary": {"type": "string", "description": "1-2 sentence English summary of what the book is about, based on the page"},
                     "notes": {"type": "string"},
                     "offers": {"type": "array", "items": {"type": "object", "properties": {

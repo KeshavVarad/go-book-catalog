@@ -6,6 +6,7 @@ By language: Japanese 557, English 298, Chinese 261, Korean 30, Unknown 14, Fren
 
 Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 
+Listed below: the 1177 books relevant to playing Go. 0 others (fiction, history and culture, memoirs) are in the data files.
 
 ## English (298)
 

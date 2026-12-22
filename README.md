@@ -38,9 +38,17 @@ export ───▶ CSVs, CATALOG.md, docs/index.html
   and other languages 40–70. The agent adds new leads as it finds sources, so the queue keeps growing.
 * **One fresh conversation per lead**, with page dumps older than the last 4 removed from the context, so cost stays roughly
   constant per lead.
+* **Library catalogs**: the weekly harvest also pulls every book the National Diet Library classes as Go (NDC 795,
+  ~5,200 titles, with original list prices), and, with `CINII_APPID`, Japanese university holdings from CiNii Books
+  (a few hundred records per daily run). Japanese records are matched to romanized Open Library entries through
+  their kana readings, so the same book isn't listed twice.
 * **Relevance check**: library subject tags are sometimes wrong (e.g. gomoku books filed under "Go (Game)"). Titles naming
   another game (gomoku, renju, chess, shogi, mahjong, …) are rejected unless they also name Go, and every new entry gets a cheap
   LLM review (`python -m gobooks review`, run automatically at the start of each cloud run) that removes non-Go books.
+* **Relevance to playing**: the review also labels each book's kind (problems, opening, strategy, game records,
+  biography, AI & theory, rules & intro, reference, periodical, fiction, history & culture, memoir, computing). The table
+  `KIND_RELEVANCE` in `gobooks/review.py` turns that into relevant / not relevant. The sites show only books that help you
+  play by default (switch to "Everything" to see the rest); fiction, history and memoirs stay in the data files.
 * **Summaries**: each book gets a 1–2 sentence English summary. The agent writes one from the publisher/shop page it reads;
   for everything else `python -m gobooks summarize` (run automatically, up to 400 books per cloud run) pulls the Open Library
   description and subject headings and has the LLM condense them. `summary_basis` records what it rests on: `page`,
@@ -71,6 +79,7 @@ Settings (environment variables or CLI flags):
 | `GOBOOKS_SEARCH_ENGINE` | `exa` | OpenRouter web plugin engine (`exa`, `parallel`, `perplexity`, `native`) |
 | `TAVILY_API_KEY` or `BRAVE_API_KEY` | — | if set, searches go to that provider instead of OpenRouter |
 | `GOOGLE_BOOKS_API_KEY` | — | enables the Google Books harvester (the keyless quota is usually used up) |
+| `CINII_APPID` | — | enables the CiNii Books harvester (Japanese university libraries); free application ID from CiNii |
 
 ## Run it in the cloud (recommended: GitHub Actions)
 

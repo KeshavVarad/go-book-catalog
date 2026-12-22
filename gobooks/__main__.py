@@ -46,6 +46,11 @@ def main(argv=None) -> int:
         if args.cmd == "run" and args.harvest:
             from .harvest import run_all
             print(json.dumps(run_all(Catalog()), indent=1))
+        elif args.cmd == "run":
+            # Daily: the next slice of CiNii records (no-op without CINII_APPID); the full harvest runs weekly.
+            from .libraries import cinii
+            cat = Catalog()
+            print(json.dumps({"cinii": cinii(cat)}, indent=1))
         review_spent = 0.0
         if args.cmd == "run":
             # Weed out non-Go books (new harvest/agent entries) before researching; capped at a quarter of the budget.

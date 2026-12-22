@@ -141,6 +141,8 @@ def google_books(catalog: Catalog, log=print) -> Dict[str, int]:
 
 
 def run_all(catalog: Catalog, log=print) -> Dict[str, Any]:
-    out = {"openlibrary": openlibrary(catalog, log=log), "google_books": google_books(catalog, log=log)}
+    from .libraries import cinii, ndl
+    out = {"openlibrary": openlibrary(catalog, log=log), "google_books": google_books(catalog, log=log),
+           "ndl": ndl(catalog, log=log), "cinii": cinii(catalog, log=log)}
     catalog.save()
     return out
