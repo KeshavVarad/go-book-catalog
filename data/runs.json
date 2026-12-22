@@ -60,5 +60,37 @@
     "new_leads": 3
    }
   ]
+ },
+ {
+  "finished": "2026-12-22T16:55:50Z",
+  "github_run_id": "51097046834",
+  "model": "anthropic/claude-haiku-5.5",
+  "budget_usd": 1.0,
+  "harvest": true,
+  "spent_usd": 0.1112,
+  "llm_calls": 30,
+  "searches": 7,
+  "minutes": 2.4,
+  "catalog": {
+   "books": 4737,
+   "with_offers": 281,
+   "with_price": 198,
+   "relevant_to_play": 4364
+  },
+  "leads_queue": {
+   "open": 38,
+   "done": 1
+  },
+  "leads_worked": [
+   {
+    "lead": "L89e6093deb",
+    "status": "partial",
+    "summary": "Covered: BGA book list (title order, ~70 titles recorded with refs but no prices, since the BGA lists no prices); Hoyle's of Oxford Go book page (~25 titles with USD-labelled prices, recorded with offers); Kiseido e-book page (17 titles with USD prices). Not reached: AGA bookstore (no working page found; usgo.org Go Classified pages returned empty, and the usgo-archive bibliography failed SSL); AGF store and vendor pages (no book prices found); the BGA UK retailers page only pointed to Hoyle's. Leads queued for Kiseido printed list, Niggemann, Porto Bello, and the AGA bibliography.",
+    "added": 32,
+    "merged": 34,
+    "offers_added": 41,
+    "new_leads": 4
+   }
+  ]
  }
 ]

@@ -83,7 +83,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Covered: BGA book list (title order, ~70 titles recorded with refs but no prices, since the BGA lists no prices); Hoyle's of Oxford Go book page (~25 titles with USD-labelled prices, recorded with offers); Kiseido e-book page (17 titles with USD prices). Not reached: AGA bookstore (no working page found; usgo.org Go Classified pages returned empty, and the usgo-archive bibliography failed SSL); AGF store and vendor pages (no book prices found); the BGA UK retailers page only pointed to Hoyle's. Leads queued for Kiseido printed list, Niggemann, Porto Bello, and the AGA bibliography.",
+  "last_run": "2026-12-22",
+  "result": {
+   "added": 32,
+   "merged": 34,
+   "offers_added": 41,
+   "new_leads": 4,
+   "tool_calls": 41
+  }
  },
  {
   "id": "Lbe300cbb7d",
@@ -236,6 +245,26 @@
   "attempts": 0
  },
  {
+  "id": "L1ea0a1bed5",
+  "text": "Catalog the Kiseido printed English Go book list with US$ prices (https://kiseidopublishing.com/go_books.htm and /book-details/); the main /go-books/ page is JS-driven and showed only partial text.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L89e6093deb",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L7cd81ae68e",
+  "text": "Catalog Go books sold by Niggemann (https://www.niggemann.com/en/kiseido.html) with EUR prices, including Kiseido titles, plus other Go titles in their Go section.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L89e6093deb",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
   "id": "Lcf1bee5099",
   "text": "Catalog Slate & Shell's own bookstore (slateandshell.com, currently blocked by an expired SSL certificate) if it becomes reachable: record every title and price, including newer titles not carried by Niggemann such as 'Single Digit Kyu Game Commentaries, volume 2' (Yuan Zhou) and 'Overcoming Human Igo: Annotated Games from the 2019 World Amateur Go Championship with AI Analysis' (Albert Yen).",
   "priority": 30,
@@ -271,6 +300,26 @@
   "priority": 35,
   "kind": "agent",
   "origin": "agent:Le04a94d05a",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L5da82f55bc",
+  "text": "Catalog Go books sold by The Porto Bello Bookshop (https://www.theportobellobookshop.com/published-by/kiseido-publishing-company) with GBP prices.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L89e6093deb",
+  "status": "open",
+  "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L8717c70778",
+  "text": "Retrieve the AGA annotated bibliography of English Go books (usgo-archive.org, aga-annotated-bibliography-go-books-english); the host failed SSL verification in this task, so try a later attempt or an archived copy.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L89e6093deb",
   "status": "open",
   "added": "2026-12-22",
   "attempts": 0

@@ -195,6 +195,84 @@
   "date": "2026-12-22"
  },
  {
+  "id": "isbn-9788183800198",
+  "title": "Ī badukē ondu uyyāle",
+  "authors": [
+   "Es. Ji Mālati Śeṭṭi"
+  ],
+  "language": "kan",
+  "isbn13": "9788183800198",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL24005066W"
+  },
+  "reason": "Kannada-language title meaning 'this life is a swing', unrelated",
+  "by": "llm-review",
+  "date": "2026-12-22",
+  "record": {
+   "authors": [
+    "Es. Ji Mālati Śeṭṭi"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9788183800198",
+   "isbn10": "818380019X",
+   "isbn13": "9788183800198",
+   "language": "kan",
+   "offers": [],
+   "pages": 180,
+   "publisher": "Siviji Pablikēsans",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL24005066W"
+   },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "go"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Ī badukē ondu uyyāle",
+   "updated": "2026-12-22",
+   "year": 2005
+  }
+ },
+ {
+  "id": "isbn-9788186627532",
+  "title": "Bod kyi Mig-maṅs phyogs bsdus",
+  "authors": [],
+  "language": "tib",
+  "isbn13": "9788186627532",
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL19393401W"
+  },
+  "reason": "Tibetan collection on Mig-mang (divination/ritual), unrelated to Go",
+  "by": "llm-review",
+  "date": "2026-12-22",
+  "record": {
+   "authors": [],
+   "first_seen": "2026-12-22",
+   "id": "isbn-9788186627532",
+   "isbn10": "8186627537",
+   "isbn13": "9788186627532",
+   "language": "tib",
+   "offers": [],
+   "pages": 54,
+   "publisher": "Bod-gźun Śes-rig Las-khuṅs nas ʼgrems spel byas",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL19393401W"
+   },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "unsure"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Bod kyi Mig-maṅs phyogs bsdus",
+   "updated": "2026-12-22",
+   "year": 2005
+  }
+ },
+ {
   "id": "k-06f126e4246d",
   "title": "Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei",
   "authors": [
@@ -369,6 +447,45 @@
   "reason": "title is about another game (rule filter)",
   "by": "rule",
   "date": "2026-12-22"
+ },
+ {
+  "id": "k-802ca30dae80",
+  "title": "Da ma tu jing",
+  "authors": [
+   "Qingzhao Li"
+  ],
+  "language": "chi",
+  "isbn13": null,
+  "refs": {
+   "openlibrary": "https://openlibrary.org/works/OL5354072W"
+  },
+  "reason": "Da ma tu jing (打馬圖經) is a Song-era horse-racing board game, not Go",
+  "by": "llm-review",
+  "date": "2026-12-22",
+  "record": {
+   "authors": [
+    "Qingzhao Li"
+   ],
+   "first_seen": "2026-12-22",
+   "id": "k-802ca30dae80",
+   "language": "chi",
+   "offers": [],
+   "pages": 111,
+   "publisher": "Ye shi",
+   "refs": {
+    "openlibrary": "https://openlibrary.org/works/OL5354072W"
+   },
+   "review": {
+    "date": "2026-12-22",
+    "verdict": "unsure"
+   },
+   "sources": [
+    "openlibrary"
+   ],
+   "title": "Da ma tu jing",
+   "updated": "2026-12-22",
+   "year": 1853
+  }
  },
  {
   "id": "k-88a2ac777b98",
