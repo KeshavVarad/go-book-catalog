@@ -206,3 +206,6 @@ dialog::backdrop { background: rgba(0, 0, 0, .45); }
 /* Book detail: summary */
 #detail .summary { margin: 10px 0 2px; line-height: 1.5; }
 #detail .basis { color: var(--text-2); font-size: 12px; margin-bottom: 8px; }
+
+/* Catalog intro */
+.intro { margin: 4px 2px 14px; color: var(--text-2); font-size: 14px; line-height: 1.5; max-width: 70ch; }

@@ -37,7 +37,7 @@ def export_all(cat: Catalog) -> Dict[str, str]:
         w = csv.writer(f)
         w.writerow(["id", "title", "subtitle", "authors", "translators", "language", "publisher", "year", "isbn13",
                     "format", "pages", "level", "topics", "in_print", "n_offers", "lowest_price", "currency",
-                    "lowest_price_seller", "lowest_price_url", "summary", "refs"])
+                    "lowest_price_seller", "lowest_price_url", "list_price", "summary", "refs"])
         for b in books:
             c = _cheapest(b)
             w.writerow([b["id"], b.get("title"), b.get("subtitle", ""), "; ".join(b.get("authors", [])),
@@ -45,7 +45,7 @@ def export_all(cat: Catalog) -> Dict[str, str]:
                         b.get("isbn13", ""), b.get("format", ""), b.get("pages", ""), b.get("level", ""),
                         "; ".join(b.get("topics", [])), b.get("in_print", ""), len(b.get("offers", [])),
                         c.get("price", ""), c.get("currency", ""), c.get("seller", ""), c.get("url", ""),
-                        b.get("summary", ""),
+                        b.get("list_price", ""), b.get("summary", ""),
                         " ".join(f"{k}={v}" for k, v in sorted(b.get("refs", {}).items()))])
     paths["books_csv"] = p
 
@@ -109,7 +109,7 @@ _HTML = """<!DOCTYPE html>
 :root{--bg:#faf8f3;--fg:#1d1b17;--mute:#6b665c;--line:#e4dfd3;--acc:#8a5a14}
 @media(prefers-color-scheme:dark){:root{--bg:#16150f;--fg:#ece8de;--mute:#a19b8d;--line:#333027;--acc:#e0a94a}}
 *{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
-header{padding:20px 24px 8px}h1{margin:0;font-size:22px}.sub{color:var(--mute)}
+header{padding:20px 24px 8px}h1{margin:0;font-size:22px}.intro{margin:6px 0 8px;max-width:70ch;line-height:1.5}.sub{color:var(--mute)}
 .bar{display:flex;gap:8px;flex-wrap:wrap;padding:8px 24px 12px;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
 input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
 input{flex:1;min-width:220px}table{width:100%;border-collapse:collapse}
@@ -118,7 +118,9 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}a{color:var(--acc)}.wrap{padding:0 14px 40px}
 .t{font-weight:600}.sum{font-size:13px;margin:3px 0;max-width:60ch}.s{color:var(--mute);font-size:13px}details summary{cursor:pointer;color:var(--acc)}
 </style></head><body>
-<header><h1>Go / Weiqi / Baduk Book Catalog</h1><div class="sub">__STATS__ · <span id="count"></span></div></header>
+<header><h1>Go / Weiqi / Baduk Book Catalog</h1>
+<p class="intro">A growing catalog of books about the game of Go (weiqi, baduk, igo) in every language: what exists, who wrote it, and where you can buy it. Compiled automatically from library catalogs and booksellers and updated daily, so prices are as last seen and the short summaries are AI-written. Search by title, author or topic, or filter by language.</p>
+<div class="sub">__STATS__ · <span id="count"></span></div></header>
 <div class="bar"><input id="q" placeholder="Search title, author, publisher, ISBN…">
 <select id="lang"><option value="">All languages</option></select>
 <select id="priced"><option value="">Any sourcing</option><option value="p">Has price</option><option value="o">Has offer</option></select></div>
