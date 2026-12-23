@@ -102,7 +102,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Lead Lbe300cbb7d (English Korean-publisher Go books). Recorded ~25 English titles: Oromedia (Inspiration of Pro, The Road to ONE DAN, Think Like a Pro: Haengma, Train like a pro 1, Korean Style of Baduk 1, Speed Baduk for Beginners 1/2 and 3-vol set, a life-of-100-years essay), Kim Sung-Rae's 21st Century New Openings 1/2 (Yutopian) and After Joseki and Fuseki (Hebsacker), Hebsacker Speed Baduk vols 1-9 + sets/answerbooks, Baduk TV Baduk Classic 1-6 (KyoBooks/GIMSSINE/Clossius offers), Master Play: The Style of Lee Changho (Slate & Shell), Baduk English 1 (Trinks), Introduction to Baduk 1 (Human Cube), Korean Problem Academy (online sets). Not found: Hollym has no Go book in English on its site (only Korean Games and Sports, general); Oromedia's full catalog page and the rest of the Master Play series (only Lee Changho volume confirmed) remain unverified; Slate & Shell site had an expired SSL cert; Korea Problem Academy has no print edition found. Remaining: check Niggemann Oromedia/Master Play listings, Speed Baduk vols 10+, SmartGo's Master Play section, AGA annotated bibliography.",
+  "last_run": "2026-12-23",
+  "result": {
+   "added": 30,
+   "merged": 6,
+   "offers_added": 45,
+   "new_leads": 0,
+   "tool_calls": 67
+  }
  },
  {
   "id": "Ldb995bb4b1",
@@ -112,7 +121,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Lead partly done: gobooks.com (SmartGo Books) has about 160 Go ebooks (EPUB + GoBook), but I could only confirm prices for a few through search snippets. Fetched pages: home, books-by-author, books-by-category, books-by-series, books-by-level, books-by-language, books-by-publisher, epub.html, and a newsletter issue. The price list PDF (books.pdf) is not readable, and the listing pages are long and mostly show no prices in the text I could read.\n\nRecorded with gobooks prices seen in search snippets (USD, stock status unknown): How to Play Go ($3.99), Go: A Complete Introduction ($5.99), Tesuji for Beginners and Tesuji for Intermediate ($14.99), Patterns of the Sanrensei ($14.99), AlphaGo to Zero Vol. 4 ($14.99), Five Hundred and One Opening Problems ($11.99), Modern Master Games: The Dawn of Tournament Go ($11.99), Learn to Play Go ($7.99, volume not identified), Black to Play! ($5.99, volume not identified). Also recorded The Theory of Go (from a newsletter).\n\nCorrections and caveats:\n- My first batch included offers I could not source: a $0 \"Shape Up!\" offer and a $3.99 offer that I later confirmed. The Shape Up! $0 offer is still in the catalog and I could not remove it. It should be treated as unverified.\n- Many bibliographic records (Elementary Go Series volumes by James Davies, Learn to Play Go III–V, Mastering Mini Go, Road to Understanding Japanese, Handicap Go, Road to Shodan series, Mastering the Basics series, and others) were written from memory of the site, not fr",
+  "last_run": "2026-12-23",
+  "result": {
+   "added": 17,
+   "merged": 20,
+   "offers_added": 12,
+   "new_leads": 0,
+   "tool_calls": 31
+  }
  },
  {
   "id": "L23613aa341",
@@ -122,7 +140,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Sensei's GoBooks page (senseis.xmp.net/?GoBooks) read via paginated offsets; BooksByLevel returned 404 and offsets 0 and 3000-ish were partly elided, so the full list was not enumerated. Checked about 40 English titles from the page against the catalog: most were already present (Bozulich Tesuji/Get Strong series, Fujisawa Basic Tesuji vols, Sakata titles, Berlekamp Mathematical Go, Fundamental Principles of Go, Power Builder, Lee Changho Novel Plays, Modern Joseki and Fuseki, Middle Game of Go). Added 7 missing titles seen on the page with title and author only: First Life and Death, Life and Death Problems 1 Basics, Rational Endgame, 200 Endgame Problems, How Not to Play Go, The Mathematics of Go, Go Fundamentals. Remaining: the page's full English list (including Theory/Problems subsections and Not for Beginners sections) needs a re-read in smaller chunks to catch other gaps; also Sensei's BookReviews page was not checked.",
+  "last_run": "2026-12-23",
+  "result": {
+   "added": 7,
+   "merged": 0,
+   "offers_added": 0,
+   "new_leads": 0,
+   "tool_calls": 46
+  }
  },
  {
   "id": "L50d4af6989",
@@ -132,7 +159,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Lead L50d4af6989 (Wikipedia + Goodreads go shelves). Covered: Wikipedia 'Go (game)' further-reading and sources list (the 'List of Go books' page does not exist, 404), plus Goodreads shelves 'baduk' (page 1 only; page 2 returned the same content) and 'go' (first ~50 entries). Recorded about 30 Go books, mostly English instructional titles (Elementary Go Series, Get Strong at Go, Graded Go Problems, Learn to Play Go, Hikaru no Go, etc.). Verification: Open Library confirmed The Book of Go, Teach Yourself Go, Invitation to Go, Learn to Play Go, and Opening Theory Made Easy (1992 Ishi edition). It contradicted The Endgame (Open Library shows Ishi 1990, ISBN 9784871870153; my earlier record used Kiseido 2000 and was not verified). Go for Kids and Go: A Complete Introduction had no Open Library match. Caveats: some records (e.g. 'Go in Western Literature', several Goodreads-derived years/authors) were entered from memory or partial listings and should be checked; a few Goodreads book IDs in refs were guessed. Remaining: remaining Goodreads 'go' shelf pages (2,101 entries, mostly programming titles), other Goodreads shelves (igo, weiqi), and price/offer data for English Go books.",
+  "last_run": "2026-12-23",
+  "result": {
+   "added": 29,
+   "merged": 26,
+   "offers_added": 0,
+   "new_leads": 3,
+   "tool_calls": 28
+  }
  },
  {
   "id": "L1e5d82a004",
@@ -142,7 +178,16 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "stopped: budget $0.97 used",
+  "last_run": "2026-12-23",
+  "result": {
+   "added": 50,
+   "merged": 113,
+   "offers_added": 133,
+   "new_leads": 3,
+   "tool_calls": 58
+  }
  },
  {
   "id": "L9d63efd49a",
@@ -215,6 +260,16 @@
   "attempts": 0
  },
  {
+  "id": "L07c2869735",
+  "text": "Catalog the full English Go book list from Kiseido's own store (kiseidopublishing.com/go-books/ and go_books.htm), including Get Strong at Go, Road Map to Shodan, Graded Go Problems and Elementary Go Series with prices and ISBNs.",
+  "priority": 25,
+  "kind": "agent",
+  "origin": "agent:L1e5d82a004",
+  "status": "open",
+  "added": "2026-12-23",
+  "attempts": 0
+ },
+ {
   "id": "L78cd7b8411",
   "text": "Check gobooks.com (SmartGo) Slate & Shell listings: the books.pdf price list shows Slate & Shell titles with 'Available Price' (e.g. Understanding Pro Games, How Not to Play Go, Single Digit Kyu Game Commentaries) and levels. Catalog them with those prices, noting the source and date.",
   "priority": 25,
@@ -235,6 +290,16 @@
   "attempts": 0
  },
  {
+  "id": "Lb0711af306",
+  "text": "Catalog English Go books from Brett Und Stein Verlag (Gunnar Dickfeld, Go Seigen tsumego, 180 Tsumego series, Shin Jinseo titles) via their publisher shop and Amazon, with prices.",
+  "priority": 25,
+  "kind": "agent",
+  "origin": "agent:L1e5d82a004",
+  "status": "open",
+  "added": "2026-12-23",
+  "attempts": 0
+ },
+ {
   "id": "L13eeb295b4",
   "text": "Catalog Hinoki Press Go books (The Heart of Go Discovery series, Yoda, Takao, Rissei) from hinokipress or other retailer pages, with ISBNs and prices; AbeBooks publisher page only lists 4 used copies.",
   "priority": 30,
@@ -252,6 +317,16 @@
   "origin": "agent:L89e6093deb",
   "status": "open",
   "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L71e12da30f",
+  "text": "Amazon search pages were blocked (503) in this task; try Amazon product-page crawling via search queries for Go/baduk titles by Yilun Yang, Go Seigen, Yuan Zhou, Oromedia Korean-style baduk series, and Awesome Baduk (Young Sun Yoon).",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L1e5d82a004",
+  "status": "open",
+  "added": "2026-12-23",
   "attempts": 0
  },
  {
@@ -395,6 +470,16 @@
   "attempts": 0
  },
  {
+  "id": "L40356ed4a8",
+  "text": "Verify editions and ISBNs for Go books listed in the Wikipedia 'Go (game)' further-reading list against Open Library and publisher pages, since older Kiseido/Ishi editions differ in year and ISBN.",
+  "priority": 50,
+  "kind": "agent",
+  "origin": "agent:L50d4af6989",
+  "status": "open",
+  "added": "2026-12-23",
+  "attempts": 0
+ },
+ {
   "id": "L40d1d2005b",
   "text": "Russian and Ukrainian Go books (книги по го), e.g. publications of the Russian Go Federation, with prices.",
   "priority": 50,
@@ -402,6 +487,26 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L985ce3de5b",
+  "text": "Find English Go book sellers (Kiseido, Ishi Press, Good Move Press, Yutopian, British Go Association shop, American Go E-Journal store) and record prices and availability for the Elementary Go Series, Get Strong at Go, and Mastering the Basics books.",
+  "priority": 50,
+  "kind": "agent",
+  "origin": "agent:L50d4af6989",
+  "status": "open",
+  "added": "2026-12-23",
+  "attempts": 0
+ },
+ {
+  "id": "Lf4d3af825f",
+  "text": "Catalog English Go books from Goodreads shelves not yet covered: 'igo', 'weiqi', 'baduk-books' and 'go-game' shelves (goodreads.com/shelf/show/...), recording title, author, year and ISBN from each listing and checking Open Library for ISBNs.",
+  "priority": 50,
+  "kind": "agent",
+  "origin": "agent:L50d4af6989",
+  "status": "open",
+  "added": "2026-12-23",
   "attempts": 0
  },
  {
