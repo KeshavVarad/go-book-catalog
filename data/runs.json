@@ -160,5 +160,91 @@
     "new_leads": 3
    }
   ]
+ },
+ {
+  "finished": "2026-12-24T14:15:47Z",
+  "github_run_id": "51598130202",
+  "model": "anthropic/claude-haiku-5.5",
+  "budget_usd": 1.0,
+  "harvest": false,
+  "spent_usd": 0.9673,
+  "llm_calls": 175,
+  "searches": 33,
+  "minutes": 21.4,
+  "catalog": {
+   "books": 5187,
+   "with_offers": 681,
+   "with_price": 584,
+   "relevant_to_play": 4803
+  },
+  "leads_queue": {
+   "open": 58,
+   "done": 1
+  },
+  "leads_worked": [
+   {
+    "lead": "L202e657c6b",
+    "status": "partial",
+    "summary": "Kiseido lead, partial. kiseido.com redirects to kiseidopublishing.com; kiseidopublishing.com book-details and go-books pages were read (the book-details text was truncated in this session, so only part of it was usable). Recorded about 60 Kiseido titles, with US$ offers from the book-details page (Get Strong, Basic Principles, Graded Go Problems, K82-K86 series, Shibano, Weird and Wonderful, Lee Sedol-Gu Li, Invincible, Japanese Prints) and EUR listing prices from Schachversand Niggemann's Kiseido brand pages 1-6 (all 109 listings), which cover in-print and sold-out titles, including the Get Strong at Go series (K51-K60), Elementary Go Series (K11, K13-K15), Graded Go Problems for Beginners/Dan (K46-K48, K61-K67), Mastering the Basics (K71-K87), and Kiseido's out-of-print titles (K21, K26, K28, K29, K33, K36, K45, K69). Also recorded Austrian Go Association 2019 price-list prices from the goverband.at snippet and the 2019 PDF (not fetchable directly). Still open: K06, K55/K56 prices from the 2019 list, K17-K19, K22-K25, K27, K30, K32, K34-K35, K37-K44, K52, K68, K79-K80 (some covered), Go World magazine issues (queued), the 2024 Austrian price list (queued), and the Ishi Press titles (queued). Most offers are unverified on the live site.",
+    "added": 28,
+    "merged": 81,
+    "offers_added": 113,
+    "new_leads": 3
+   },
+   {
+    "lead": "Lc9c41c41ed",
+    "status": "partial",
+    "summary": "Covered this lead's remaining avenues. Hinoki Press: recorded the 18 titles on Schachversand Niggemann's Hinoki page (all discontinued, EUR prices), plus the AbeBooks copies from the earlier run. Yutopian: recorded 10 items from the e-go.pl Yutopian manufacturer page (PLN prices, mostly sold out or ask-for-availability); the yutopian.com site returned only a privacy stub, and its catalog PDF is not fetchable. Ishi Press: recorded 17 Go titles from the Schachversand Ishi Press page (EUR prices, most marked final/out of print); the Torre Attack was rejected as a chess book. Note: the e-go.pl details (PLN prices and availability) were recorded in an earlier turn, and I could not re-read that page here, so they are not re-verified. Remaining: Ishi Press/Kiseido current prices (kiseidopublishing.com), the Austrian price list, Yutopian availability on yutopian.com or the AGF pack, and a fuller Hinoki catalog. Leads queued for each.",
+    "added": 32,
+    "merged": 13,
+    "offers_added": 45,
+    "new_leads": 4
+   },
+   {
+    "lead": "Le04a94d05a",
+    "status": "partial",
+    "summary": "Slate & Shell lead, continued. The bare domain and www host still fail on an expired SSL certificate. The Wayback Machine capture of slateandshell.com from 2024-11-27 loaded, which gave the current title list, but the tool refused to re-list it, so I could not re-check every archived title against the catalog. Added: Single Digit Kyu Game Commentaries Vol. 2 (ISBN 9798832575124, Amazon USD 14.78 and JPY 2,075 offers); Albert Yen's Overcoming Human Igo (ISBN 9798519002240, Amazon USD 19.35; Ryefield Books page shows out of stock); SmartGo ebook offers for Understanding Pro Games ($4.99, out of print), AlphaGo vs. Ke Jie ($6.99), How Not to Play Go ($5.99) and Single Digit Kyu Game Commentaries ($5.99). The Yuan Zhou publications page confirms the Slate & Shell attribution. Not done: the Go Proverbs cleanup. Ishigure Ichiro's record (k-b58edbfafd4a) and David Mitchell's ISBN record (9780970619310) still need a source before merging or correcting, and I did not change them. Remaining: a full re-check of the archived homepage list against the catalog, and the SmartGo PDF catalogue, which the tool could not read.",
+    "added": 4,
+    "merged": 2,
+    "offers_added": 8,
+    "new_leads": 0
+   },
+   {
+    "lead": "L9d63efd49a",
+    "status": "partial",
+    "summary": "Covered AbeBooks publisher listings for Kiseido (pages 1-2 read; pages 3-4 returned the same content, so coverage there is incomplete) and Ishi Press Tokyo (74 results, page 1 read; page 2 returned the same content). Also searched AbeBooks for Ishi Press and Elementary Go Series, plus eBay for Elementary Go Series and Get Strong titles. Recorded about 30 English Go books with used/new offers (AbeBooks sellers, eBay listings, with currency and notes). Caveats: (1) Several records were drawn from search snippets and listing text, so prices and dates should be re-verified before use. (2) The \"Get Strong at the Endgame\" record (ISBN 9784906574575) merged into the existing record isbn-9784871870559, which is Get Strong at Invading, so its offers may be attached to the wrong book. Check that merge. (3) \"Five-In-A-Row\" was rejected as renju, not Go. (4) Rob the Book Man's £69 offer for Graded Go Problems Vol. 1 came from a result I could no longer re-open. Not covered: Kiseido pages 3+ beyond the duplicate fetch, Ishi Press pages 2+, AbeBooks Japanese-title and Ishi Press Archives reprint listings, and BookFinder.",
+    "added": 6,
+    "merged": 36,
+    "offers_added": 57,
+    "new_leads": 0
+   },
+   {
+    "lead": "L89e6093deb",
+    "status": "partial",
+    "summary": "Lead L89e6093deb (AGA/BGA book sources with prices). Results: (1) AGA's usgo.org book pages return 403/empty and the AGA annotated bibliography (usgo-archive.org) fails on SSL; it lists no prices anyway. (2) BGA's books page (britgo.org) gives recommendations only and no prices; it points to Hoyle's, already covered. (3) AGF store (agfgo.org/more/store) recorded: Go: A Complete Introduction $5 (AGF price), The Way to Go (free PDF), and the Yutopian Book Pack of 34 volumes for $35 (individual titles only on a linked list not yet fetched). (4) Kiseido archived price list (yk.rim.or.jp) recorded with about 30 titles, marked as archived/unknown availability; current kiseidopublishing.com list was only partly visible via search snippets. Current-price offers were added for Get Strong at Tesuji, Endgame, Attacking, Graded Go Problems Vol. 1 and Go: A Complete Introduction. Remaining: Yutopian pack title list, the current Kiseido list in full, and third-party retailers (queued as leads).",
+    "added": 5,
+    "merged": 42,
+    "offers_added": 48,
+    "new_leads": 3
+   },
+   {
+    "lead": "Lbe300cbb7d",
+    "status": "partial",
+    "summary": "Worked the Niggemann (Schachversand) Go category, all 22 pages (~428 items), and recorded about 200 English Go book entries with offers (Oromedia, Hebsacker Speed Baduk 1-12 and answerbooks, Kiseido, Yutopian, Slate & Shell, Baduk Topia Level Up!, Hye Yeon Life & Death, Master Play series, Jasiek, Surma, Yang, Cho Hun-hyeon, Nihon Ki-in problem sets, etc.). Many items are marked discontinued/out of stock, and those offers are recorded with that availability. Also added Master Play volumes from SmartGo's list (Go Seigen, Takemiya, Kato/Seo, Kitani/Cho, Lee Sedol, Iyama). Not done: the rest of SmartGo's full list (99k chars, only partly read), the AGA annotated bibliography, and Hollym (confirmed earlier to have no Go book). Queued leads for SmartGo, AGA, the Awesome Baduk/Board n'Stones/Global Baduk lists, and Japanese-publisher English titles.",
+    "added": 169,
+    "merged": 235,
+    "offers_added": 396,
+    "new_leads": 4
+   },
+   {
+    "lead": "Ldb995bb4b1",
+    "status": "partial",
+    "summary": "stopped: budget $0.96 used",
+    "added": 73,
+    "merged": 53,
+    "offers_added": 9,
+    "new_leads": 0
+   }
+  ]
  }
 ]
