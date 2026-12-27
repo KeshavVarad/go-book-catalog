@@ -119,17 +119,17 @@
   "priority": 12,
   "kind": "retailer",
   "origin": "seed",
-  "status": "open",
+  "status": "partial",
   "added": "2026-12-22",
-  "attempts": 2,
-  "summary": "stopped: budget $0.96 used",
-  "last_run": "2026-12-24",
+  "attempts": 3,
+  "summary": "Covered the gobooks.com (SmartGo Books) listing pages: home, books-by-author (pages 1 to about 144k chars), books-by-level, books-by-category, books-by-publisher, books-by-language and the EPUB/devices pages. Recorded 27 Go books (SmartGo titles, e.g. Tesuji for Beginners/Intermediate, Trouble Master 1-2, Invasions, Reductions, Weird and Wonderful 1-2, Joseki Revolution, Fuseki Revolution, Attack and Defense, Get Strong at Joseki 2/3, Handicap Go, Der etwas andere Zug, Angriff und Verteidigung) with the SmartGo offer URL and availability unknown.\n\nImportant corrections: (1) My earlier note of a \"$14.99\" price was wrong. I did not see any price in the pages read; the listings show titles, authors, levels, page counts and Amazon/Kiseido links only. No priced offers were recorded, so the lead produced no prices. (2) The two \"Graded Go Problems for Beginners\" records (Kano Yoshinori, Kiseido, problem counts) were added from memory, not from a page I read in this task. Please verify or remove them. (3) Some remaining pages were not fully read because the listing text was truncated; the later sections of books-by-author and books-by-language may hold more titles. Remaining work: check the remaining listing offsets and the Deutsch/Japanese/Chinese/Korean SmartGo storefronts (/de, /ja, /ko, /cn, /tw) for further titles, and look for any price source (SmartGo app store or Kiseido/Amazon listings) for these books.",
+  "last_run": "2026-12-27",
   "result": {
-   "added": 73,
-   "merged": 53,
-   "offers_added": 9,
+   "added": 5,
+   "merged": 20,
+   "offers_added": 25,
    "new_leads": 0,
-   "tool_calls": 21
+   "tool_calls": 32
   }
  },
  {
@@ -157,17 +157,17 @@
   "priority": 14,
   "kind": "reference",
   "origin": "seed",
-  "status": "open",
+  "status": "done",
   "added": "2026-12-22",
-  "attempts": 2,
-  "summary": "Continued lead L50d4af6989 (Goodreads Go shelves). Fetched and recorded books from: baduk page 2, igo page 2, go pages 2 (incl. tail), go-baduk, go-weiqi-baduk, go-weiqi, go-igo-weiqi-baduk, the 'Best Fiction with Go' list (7605), and the genre pages. Added about 70 new or merged Go records (instructional titles such as Get Strong at Go, Graded Go Problems, Dictionary of Basic Tesuji, Master Play, Yilun Yang workshop lectures, Elementary Go Series, plus Go fiction and memoirs). Catalog now 5257 books. Caveats: igo and weiqi shelf pages timed out; 'go' shelf page 3 returned duplicate content, so pagination beyond page 2 is not working; Goodreads 'go' shelf remaining entries are mostly programming titles. Some records were entered from listing snippets without prices or ISBNs, and some refs are shelf URLs rather than book pages. No price/offer data was gathered in this pass. Follow-up leads queued for prices, the Endgame edition conflict, and other shelf families.",
-  "last_run": "2026-12-25",
+  "attempts": 3,
+  "summary": "Covered the Wikipedia sources and the Goodreads go-game shelf for this lead. Wikipedia: 'Go (game)' further-reading list (about 25 English titles with ISBNs) and 'List of books about Go' (about 100 English titles, mostly Kiseido, Ishi, Slate & Shell, Yutopian and Kido Classics); 'List of Go books' does not exist (404). Goodreads go-game page 1 yielded about 30 new records; page 2 returned duplicate content, so pagination is not working. Catalog is now 5406 records. No offers or prices were gathered. Remaining: other Goodreads shelves (igo, weiqi), price lookup for the Wikipedia-listed titles (queued as a lead), and the Go (game) Wikipedia article's sources and its endnotes.",
+  "last_run": "2026-12-27",
   "result": {
-   "added": 15,
-   "merged": 63,
+   "added": 19,
+   "merged": 99,
    "offers_added": 0,
-   "new_leads": 3,
-   "tool_calls": 32
+   "new_leads": 1,
+   "tool_calls": 19
   }
  },
  {
@@ -216,15 +216,15 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 1,
-  "summary": "Covered self-published/POD English Go books across Lulu, Amazon KDP/Independently published, Smashwords, Gumroad and author sites. Recorded about 40 books with offers: Jonathan Hop (Sunday Go Level 1-4, Smashwords ebooks), Neil Moffatt (Games of Go, Learn Go, More Go by Example), Antti Törmänen (Rational Endgame, Invisible, Gokyo Shumyo via Gumroad/Hebsacker), Dwyrin (Learning Go series), Mateusz Surma (Life & Death series, Shapes of Mind), Robert Jasiek (Endgame/Joseki/Life and Death series), John Fairbairn (Genjo-Chitoku, Incident Room, Wizardry, Okinawa, Gateway), Tony Yang, Janice Kim, Inseong Hwang, Go Seigen tsumego, Bruno Curfs, Bonnie & Gary Huang, and others. Could not find Michael Redmond, Fan Hui, Nick Sibicky, BenKyo or Go Magic self-published English books (Nick Sibicky appears only on Patreon; Redmond's Lulu spotlight had no listing text). Many Amazon prices are from search snippets and availability is unknown. Leads queued for Jasiek, Surma, Hop, Eikaiwa Gumroad and wider KDP/Lulu searches.",
-  "last_run": "2026-12-25",
+  "attempts": 2,
+  "summary": "Re-covered the self-published/POD English Go lead. Added ~25 new or enriched records: Neil Moffatt (Games of Go, Learn Go, More Go by Example), Jonathan Prevost (Improving at Go, French edition), Charles Matthews & Seong-June Kim (Shape Up!), Fujisawa Shuko (Dictionary of Basic Tesuji vols 1-2), Mateusz Surma (Life & Death series, Shapes of Mind), Dwyrin/Ria van Mort (Learning Go books 1-2), Antti Törmänen (Rational Endgame, Invisible, Gokyo Shumyo via Hebsacker/Gumroad), Jonathan Hop (So You Want to Play Go Levels 1-4), Elliot Brandt (Go Uncovered 1-2), Janice Kim (Vital Endgame), Inseong Hwang (Trouble Master 1-2), Tony Yang (The Theory of Go), Michael Redmond (Patterns of the Sanrensei; Moot, unverified), Fan Hui (French Le Go pas à pas tome 3, L'Âme du go), plus assorted Amazon KDP beginner books. Not found as English self-published books: Nick Sibicky (Patreon only), BenKyo, Go Magic; Redmond's Lulu spotlight page gives no text. Most Amazon prices come from search snippets, so availability is largely unknown. Remaining: Eikaiwa Gumroad storefront content was not fully readable (only index snippets); Lulu search by Go keyword and KDP long-tail Go titles not exhausted; Go Uncovered series and Mateusz Surma's full catalog on Amazon could be verified further.",
+  "last_run": "2026-12-27",
   "result": {
-   "added": 40,
-   "merged": 35,
-   "offers_added": 68,
-   "new_leads": 5,
-   "tool_calls": 61
+   "added": 14,
+   "merged": 57,
+   "offers_added": 70,
+   "new_leads": 0,
+   "tool_calls": 65
   }
  },
  {
@@ -235,15 +235,15 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 1,
-  "summary": "Covered the ebook sources for this lead, with caveats.\n\n- SmartGo Books / Kiseido: The Kiseido e-books page (kiseidopublishing.com/e-books/) gave app prices for about 25 titles (US$4.99 to $19.99 each), including Cho Chikun's introduction, Kano's Graded Problems 1-4, Basic Techniques of Go, the Elementary Go Series, the Bozulich Get Strong and 501 problem books, All About Ko, Modern Master Games, and the Shusaku and Fujisawa Shuko game collections. These are recorded with offers. gobooks.com also lists Tesuji for Beginners (US$14.99, Go Pro Yeonwoo), Redecker's Tsume-Go Strategy 1 (US$9.99) and Fight Like a Pro (price not seen, marked unknown). I browsed the category, level and author indexes on gobooks.com but did not read every page in full, so some titles may remain unrecorded.\n- Kindle: Amazon search snippets gave prices for Surma's Life & Death series, Shapes of Mind, Winning Go, Gigoi's Basic Go Techniques and Tsukamoto's Tsumego guide. Availability is unknown for these because I did not open the product pages.\n- Leanpub: the Go category covers the programming language, so nothing relevant there.\n- Go Magic: gomagic.org sells video courses and memberships, not books or ebooks, so I recorded nothing from it.\n- Battsetseg: no Go ebook by this name turned up in any search.\n\nVerification needed: my first add_books batch (SmartGo print-catalogue titles) included details I had not confirmed on a page: some page counts (e.g. Just Enough Japanese 92/244/687, Workbook 1 at 4332)",
-  "last_run": "2026-12-25",
+  "attempts": 2,
+  "summary": "Partly done, with unverified data in the catalog. This session I could not re-read the Kiseido e-book price page or the gobooks.com author index: the tool output was elided (\"already processed\"), and a re-fetch was refused. Many per-title prices and page counts I recorded (e.g. Kano Graded Problems $6.99 vs $9.99, Elementary Go Series $9.99, Fujisawa Shuko $14.99, Shusaku $19.99, and the pages for the Bozulich/van Zeijst titles) therefore come from the previous attempt's notes or from text I could not re-check. Treat them as unverified until someone re-reads kiseidopublishing.com/e-books/ and gobooks.com/books-by-author.html.\n\nErrors to fix:\n- Tesuji for Beginners: my first record gave availability \"preorder\" and I mentioned a 2026 release date. Neither appeared on a page I saw. The $14.99 price is also unconfirmed. A correction record was added, but the old \"preorder\" offer may still exist in the catalog and should be removed.\n- Five Hundred and One Opening/Tesuji Problems, Making Good Shape, All About Ko, etc.: the page counts came from the author index I could not re-read.\n- The Kiseido \"Go: A Complete Introduction\" price of $4.99 is from the same unverified page.\n- Just Enough Japanese page counts (92/244/687): the category listing I read did show these, so they are supported. Workbook 1 \"4,332 pages\" is a site error and was not recorded.\n\nVerified this session: gobooks.com home page entries for Tesuji for Beginners (380 pp, 310 problems), Tesuji for Intermediate (329 pp,",
+  "last_run": "2026-12-27",
   "result": {
-   "added": 14,
-   "merged": 43,
-   "offers_added": 31,
-   "new_leads": 3,
-   "tool_calls": 26
+   "added": 0,
+   "merged": 42,
+   "offers_added": 8,
+   "new_leads": 0,
+   "tool_calls": 22
   }
  },
  {
@@ -254,15 +254,15 @@
   "origin": "seed",
   "status": "open",
   "added": "2026-12-22",
-  "attempts": 1,
-  "summary": "Covered English joseki/fuseki books, with emphasis on AI-era titles. Sources: Hebsacker (go-spiele.de) AI-era pages (Fuseki Revolution, Joseki Revolution, Let's Master AI Joseki, 100 AI Joseki, AI Joseki Dictionary, Jasiek Joseki Vols 1-3, After Joseki & Fuseki), Kiseido book-details page (21st Century Dictionary of Basic Joseki 1-2, Korean-style fuseki dictionary, Weird and Wonderful Vol. 2, Get Strong at Joseki 1-3, Get Strong at the Opening), British Go Association title list (about 30 opening/joseki titles, no prices), Boutique Variantes joseki/fuseki category (about 25 titles with EUR prices), Schachversand Niggemann (Weird and Wonderful, 501 Opening Problems, Making Good Shape, Speed Baduk, Dictionary of Basic Fuseki 1-4 with prices). Around 50 records added or merged. Remaining: the Niggemann Go listing (about 428 items, pages 2-5), Kiseido's full catalogue, Schaakengo and SmartGo opening categories, Hebsacker's other opening titles, and further AI-era English titles. These are queued as leads.",
-  "last_run": "2026-12-25",
+  "attempts": 2,
+  "summary": "stopped: budget $0.96 used",
+  "last_run": "2026-12-27",
   "result": {
-   "added": 18,
-   "merged": 60,
-   "offers_added": 59,
-   "new_leads": 6,
-   "tool_calls": 50
+   "added": 8,
+   "merged": 23,
+   "offers_added": 28,
+   "new_leads": 0,
+   "tool_calls": 12
   }
  },
  {
@@ -309,9 +309,18 @@
   "priority": 22,
   "kind": "topic",
   "origin": "seed",
-  "status": "open",
+  "status": "done",
   "added": "2026-12-22",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Covered the AI, mathematics and Go-fiction parts of lead Lda209aee85 and recorded about 40 English Go books (roughly 35 new records, the rest merged into existing ones).\n\n- Mathematics/endgame: Berlekamp & Wolfe, Mathematical Go (1994) and Mathematical Go Endgames (Ishi, 2012); Jasiek's Endgame 4 (Global Move Order) and Endgame 5 (Mathematics); Törmänen's Rational Endgame; O Meien's Absolute Counting in the Endgame.\n- AI-era: Shibano's Fuseki Revolution and Joseki Revolution; Ouweleen & Brouwer's Weird and Wonderful vols 1–2; 100 AI Joseki; Let's Master AI Joseki; AI Joseki Dictionary (listed only, not added); How to Play Go in AI Way?; Invisible: The Games of AlphaGo; Redmond & Garlock's AlphaGo to Zero vols 1, 2 and 4; Zhou's AlphaGo commentary books; Deep Learning and the Game of Go; The Theory of Go (Yang & Han).\n- Fiction: Kawabata's The Master of Go (Knopf 1972, Vintage 1996, Penguin Classics 1985 and current Penguin Modern Classics editions); The Girl Who Played Go; First Kyu; Immortals' Game of Weiqi; Robert Goddard's One False Move; Trevanian's Shibumi; Deaver's The Stone Monkey; Silverberg's Starborne; Winslow's Satori; van Gulik's The Chinese Lake Murders; Stop, Go, Murder; Limbo System; Lian Hearn's The Tengu's Game of Go; Mai Jia's In the Dark; The Department of Certainty; All the Ways to Go; The Aji of Dead Stones.\n\nCaveats: Some AlphaGo to Zero and Yuan Zhou entries were taken from BGA listings, and several records lack a price or ISBN. AlphaGo to Zero vol. 3 a",
+  "last_run": "2026-12-27",
+  "result": {
+   "added": 24,
+   "merged": 43,
+   "offers_added": 40,
+   "new_leads": 4,
+   "tool_calls": 52
+  }
  },
  {
   "id": "L07c2869735",
@@ -574,6 +583,16 @@
   "attempts": 0
  },
  {
+  "id": "L89aa4beb21",
+  "text": "Find current prices and retailers (Amazon, Kiseido, Slate & Shell, Ishi Press, Yutopian) for English Go books from the Wikipedia 'List of books about Go' (e.g. Elementary Go Series, Get Strong at Go, Dictionary of Basic Fuseki, Dictionary of Basic Tesuji, Yilun Yang titles).",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L50d4af6989",
+  "status": "open",
+  "added": "2026-12-27",
+  "attempts": 0
+ },
+ {
   "id": "L8d258f6330",
   "text": "Catalog Mateusz Surma's polgote.com / Life & Death Go Problems series (all kyu volumes, paperback and Kindle) from Amazon and Niggemann listings.",
   "priority": 30,
@@ -674,6 +693,16 @@
   "attempts": 0
  },
  {
+  "id": "Ld4cb2edf96",
+  "text": "Go-themed fiction: read the British Go Association novels page (https://www.britgo.org/general/novels.html) from offset 24000 onward and record each novel with a real Go theme (e.g. Dragon Games, Saturn Run, Machines Like Me, Shibumi, Satori, The Stone Monkey, The Chinese Lake Murders, Immortals' Game of Weiqi).",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:Lda209aee85",
+  "status": "open",
+  "added": "2026-12-27",
+  "attempts": 0
+ },
+ {
   "id": "Le5a6ae6a3d",
   "text": "Verify and complete Ishi Press Go titles (Sakata Modern Joseki and Fuseki, The Middle Game of Go, Ishi Press Go Series, Elementary Go Series, Torre Attack) using publisher or retailer pages such as anusha.com and uscfsales.com, with current prices.",
   "priority": 30,
@@ -714,6 +743,16 @@
   "attempts": 0
  },
  {
+  "id": "L13f8dd5dcb",
+  "text": "Catalog Robert Jasiek's English Go theory books (Endgame 1-5, Go Opening/Joseki theory) from home.snafu.de/jasiek and lifein19x19 review threads, with prices from Hebsacker and Schaakengo.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:Lda209aee85",
+  "status": "open",
+  "added": "2026-12-27",
+  "attempts": 0
+ },
+ {
   "id": "L20a9e159cf",
   "text": "Resolve possible duplicate/incorrect author data for Slate & Shell's 'Go Proverbs': the Niggemann listing shows no author, gobooks.info and AbeBooks name David Mitchell, and an earlier catalog record wrongly lists Ishigure Ichiro. Verify and clean up.",
   "priority": 35,
@@ -751,6 +790,16 @@
   "origin": "agent:L89e6093deb",
   "status": "open",
   "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L81ab4ea158",
+  "text": "Catalog remaining AI-era English Go books from the British Go Association year-order list (https://www.britgo.org/booklist/year), reading the full page past the first 12000 characters (AI, mathematics, and endgame titles).",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:Lda209aee85",
+  "status": "open",
+  "added": "2026-12-27",
   "attempts": 0
  },
  {
@@ -921,6 +970,16 @@
   "origin": "agent:L202e657c6b",
   "status": "open",
   "added": "2026-12-24",
+  "attempts": 0
+ },
+ {
+  "id": "Le238c97e87",
+  "text": "Find Michael Redmond and Chris Garlock AlphaGo to Zero volumes 3 and 4 (Kiseido/Slate) with ISBNs and prices, using usgo.org and Amazon.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:Lda209aee85",
+  "status": "open",
+  "added": "2026-12-27",
   "attempts": 0
  },
  {

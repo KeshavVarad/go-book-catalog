@@ -150,6 +150,40 @@
   "date": "2026-12-22"
  },
  {
+  "id": "isbn-9784871878456",
+  "title": "Flank Openings: A Study of Réti's Opening, the Catalan, English and King's Indian Attack Complex (4th ed.)",
+  "authors": [
+   "R.D. Keene"
+  ],
+  "language": "eng",
+  "isbn13": "9784871878456",
+  "refs": {},
+  "reason": "Réti, Catalan, English and King's Indian are chess openings",
+  "by": "llm-review",
+  "date": "2026-12-27",
+  "record": {
+   "authors": [
+    "R.D. Keene"
+   ],
+   "first_seen": "2026-12-26",
+   "format": "paperback",
+   "id": "isbn-9784871878456",
+   "isbn13": "9784871878456",
+   "kind": "other",
+   "language": "eng",
+   "notes": "Chess book, not Go; ISBN as shown on listing, not verified. Record for completeness only.",
+   "offers": [],
+   "publisher": "Ishi Press International",
+   "refs": {},
+   "sources": [
+    "agent:L9d63efd49a"
+   ],
+   "title": "Flank Openings: A Study of Réti's Opening, the Catalan, English and King's Indian Attack Complex (4th ed.)",
+   "updated": "2026-12-26",
+   "year": 2014
+  }
+ },
+ {
   "id": "isbn-9784895636292",
   "title": "Taikyokusuru kotoba",
   "authors": [
