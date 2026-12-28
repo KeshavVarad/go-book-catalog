@@ -1,5 +1,42 @@
 [
  {
+  "id": "isbn-9780593654477",
+  "title": "The MANIAC",
+  "authors": [
+   "Labatut, Benjamín"
+  ],
+  "language": "eng",
+  "isbn13": "9780593654477",
+  "refs": {
+   "wikipedia": "https://en.wikipedia.org/wiki/List_of_books_about_Go"
+  },
+  "reason": "Novel about John von Neumann and early computing, not about Go",
+  "by": "llm-review",
+  "date": "2026-12-28",
+  "record": {
+   "authors": [
+    "Labatut, Benjamín"
+   ],
+   "first_seen": "2026-12-27",
+   "id": "isbn-9780593654477",
+   "isbn13": "9780593654477",
+   "kind": "fiction",
+   "language": "eng",
+   "level": "all",
+   "offers": [],
+   "publisher": "Penguin Press",
+   "refs": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_books_about_Go"
+   },
+   "sources": [
+    "agent:L50d4af6989"
+   ],
+   "title": "The MANIAC",
+   "updated": "2026-12-27",
+   "year": 2023
+  }
+ },
+ {
   "id": "isbn-9780852239193",
   "title": "The Complete A. to Z. Guide of Good Sex",
   "authors": [
@@ -335,6 +372,46 @@
   "reason": "Personal recollections of Edgar Eisenhower; unrelated to Go",
   "by": "llm-review",
   "date": "2026-12-22"
+ },
+ {
+  "id": "k-36468d08307b",
+  "title": "The Department of Certainty",
+  "authors": [
+   "S. C. Paterson"
+  ],
+  "language": "eng",
+  "isbn13": null,
+  "refs": {
+   "britgo_novels": "https://www.britgo.org/general/novels.html"
+  },
+  "reason": "Novel where Go is only briefly mentioned",
+  "by": "llm-review",
+  "date": "2026-12-28",
+  "record": {
+   "authors": [
+    "S. C. Paterson"
+   ],
+   "first_seen": "2026-12-27",
+   "id": "k-36468d08307b",
+   "kind": "fiction",
+   "language": "eng",
+   "offers": [],
+   "refs": {
+    "britgo_novels": "https://www.britgo.org/general/novels.html"
+   },
+   "sources": [
+    "agent:Lda209aee85"
+   ],
+   "summary": "A 2024 novel by British Go player Sue Paterson in which Go is only mentioned briefly. Listed on the BGA novels page.",
+   "summary_basis": "page",
+   "title": "The Department of Certainty",
+   "topics": [
+    "fiction",
+    "Go"
+   ],
+   "updated": "2026-12-27",
+   "year": 2024
+  }
  },
  {
   "id": "k-3d297afce8cc",

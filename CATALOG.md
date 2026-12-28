@@ -1,18 +1,19 @@
 # Go / Weiqi / Baduk Book Catalog
 
-5414 books · 827 with sourcing info · 705 with a price.
+5465 books · 892 with sourcing info · 748 with a price.
 
-By language: Japanese 3983, English 1014, Chinese 262, Unknown 67, Korean 49, German 12, French 10, Spanish 6, Dutch 4, tib 2, Russian 1, hin 1, heb 1, ara 1, Italian 1
+By language: Japanese 3984, English 1065, Chinese 262, Unknown 66, Korean 49, German 12, French 10, Spanish 6, Dutch 4, tib 2, Russian 1, hin 1, heb 1, ara 1, Italian 1
 
 Full data: `data/catalog.json`, `data/books.csv`, `data/offers.csv`.
 
-Listed below: the 5009 books relevant to playing Go. 405 others (fiction, history and culture, memoirs) are in the data files.
+Listed below: the 5045 books relevant to playing Go. 420 others (fiction, history and culture, memoirs) are in the data files.
 
-## English (935)
+## English (970)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
 | 1 Dan Challenge | Young Sun Yoon, Youngson Yoon | 2023 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go/1-dan-challenge.html) |
+| 1 Dan Challenge: Do you want to be 1 Dan? Then this book will help you achieve your goals | Young Sun Yoon | 2025 | 9798282117721 | 28.23 SGD | [Amazon.sg](https://www.amazon.sg/Dan-Challenge-qrcode-achieve-goals/dp/B0CDNJ6WH5) |
 | 1-Dan Joseki Problems |  | 2009 |  | 10 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=21) |
 | 1-Dan Life-and-Death Problems |  | 2009 |  | 10 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=21) |
 | 1-Dan Tesuji Problems |  | 2009 |  | 10 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=21) |
@@ -28,8 +29,13 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | 200 Endgame Problems | Haruhiko Shirae | 2003 | 9781932001051 | 11.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/200-endgame-problems.html) |
 | 200 Endgame Problems: Winning Tactics | Shirae Haruhiko |  |  |  |  |
 | 200 Tesuji Problems | Haruhiko Shirae | 2004 |  | 19 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=18) |
+| 2004 AGA Yearbook | American Go Association | 2004 |  | 15 USD | [American Go Association](https://web.archive.org/web/20060206031057/http:/www.usgo.org/yearbook/2004yearbook.asp) |
+| 2009 American Go Yearbook: Member's Edition | American Go Association | 2009 |  |  |  |
+| 2010 American Go Yearbook | American Go Association | 2010 |  |  |  |
+| 2013 American Go Yearbook: Member's Edition Collection | American Go Association | 2013 |  |  |  |
+| 2014 American Go Yearbook: Member's Edition Collection | American Go Association | 2014 |  |  |  |
 | 21st Century Baduk for Beginners | Sung-Rae Kim | 2009 |  | 20.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=11) |
-| 21st Century Dictionary of Basic Joseki, Volume 2 | Takao Shinji, Shinji Takao | 2012 |  | 60 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| 21st Century Dictionary of Basic Joseki, Volume 2 | Takao Shinji, Shinji Takao | 2012 | 9784906574421 | 52.43 USD | [Amazon.com](https://www.amazon.com/21st-century-Dictionary-Basic-Joseki/dp/4906574424) |
 | 21st century new openings | Kim Sung-Rae, Sung-Rae Kim | 2008 | 9781889554921 | 15.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | 21st Century New Openings, Vol. 1 | Sung-Rae Kim |  |  | 27 EUR | [Boutique Variantes](https://www.variantes.com/121-livres-jeu-go-fuseki-joseki-ouvertures) |
 | 21st Century New Openings, Vol. 2 | Sung-Rae Kim | 2010 |  | 16.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
@@ -61,6 +67,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | 7-Dan Tesuji Problems |  | 2009 |  | 10 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=22) |
 | 9-Dan Showdown | John Fairbairn | 2010 |  | 35.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/9-dan-showdown.html) |
 | 9-dan Showdown: Go Seigen's 10 Game Matches | John Fairbairn | 2010 |  |  |  |
+| 9-Dan Showdown: The Go-Fujisawa Ten-Game Matches | John Fairbairn | 2010 | 9781932001556 | 35.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/9-dan-showdown.html) |
 | A compendium of trick plays | Nihon Kiin, Nihon Ki-in | 1995 | 9780964184718 | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=21) |
 | A Dictionary of Japanese and English Go Terms | Richard Bozulich |  |  |  |  |
 | A Dictionary of Modern Fuseki | Nihon Ki-in | 2004 |  | 39 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=4) |
@@ -81,6 +88,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | After Joseki and Fuseki | Sung-Rae Kim | 2022 |  | 29.9 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/after-joseki-and-fuseki.html) |
 | After Openings | Sung-Rae Kim | 2013 |  | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=5) |
 | AI Joseki Dictionary, 3 Vol. | Jiang Weijie |  |  | 69.0 EUR | [Hebsacker Verlag (go-spiele.de)](https://www.go-spiele.de/en/ai-joseki-dictionary-3-vol.html) |
+| Aji's Quest | Colette Bezio |  | 9783940563873 | 17.9 EUR | [Brett und Stein Verlag (SumUp shop)](https://brett-und-stein-verlag.sumupstore.com/produkt/aji-s-quest) |
 | All about Joseki | MingJiu Jiang, Guo Juan, Jiang Weijie, Mingjiu Jiang | 2004 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/all-about-joseki.html) |
 | All about Joseki | Slate & Shell | 2004 | 9781932001228 |  |  |
 | All About Ko | Rob van Zeijst, Richard Bozulich, Zeijst, Rob van, Bozulich, | 2002 | 9784906574766 | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/e-books/) |
@@ -93,7 +101,6 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | All About Life and Death, Volume 2 | Cho Chikun | 2015 | 9784871870436 | 24.95 USD | [Amazon](https://www.amazon.com/All-About-Life-Death-2/dp/487187043X) |
 | All About Thickness | Ishida Yoshio, Yoshio Ishida, Stuart Dowsey | 1990 | 9784871870344 | 15.95 USD | [Daedalus Books](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/) |
 | All About Thickness: Understanding Moyo and Influence | Yoshio Ishida, Ishida, Yoshio | 1990 |  | 27.5 EUR | [Schachversand Niggemann](https://www.schachversand.de/the_ishi_press.html) |
-| All the Ways to Go | Jessie Janowitz | 2024 |  |  |  |
 | almost sente | Kamil Budzinski | 2004 |  | 16.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=16) |
 | AlphaGo Opening Research: From Joseki to the Middle Game | Scott Liu | 2019 | 9780648662570 | 27.99 USD | [Amazon](https://www.amazon.com/AlphaGo-Opening-Research-Joseki-Middle/dp/0648662578) |
 | AlphaGo to Zero: Ghosts in the Machine Vol. 4: AlphaGo Zero vs. Zero | Michael Redmond, Chris Garlock | 2026 |  | 14.99 USD | [SmartGo / Go Books](https://gobooks.com/es/) |
@@ -103,14 +110,14 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | AlphaGo vs Lee Sedol |  | 2017 |  |  |  |
 | AlphaGo vs Lee Sedol: The Match that Changed the World of Go | Yuan Zhou, William Cobb | 2017 | 9781542800716 | 15.85 USD | [Amazon](https://www.amazon.com/AlphaGo-Lee-Sedol-Match-Changed/dp/1542800714) |
 | AlphaGo vs. Ke Jie | Yuan Zhou | 2017 |  | 6.99 USD | [SmartGo Go Books](https://gobooks.com/books-by-series.html) |
-| Amazing Happenings in the Game of Go, Vol. 1: The History and Culture of Go in Japan | Chikun, Cho, Fujisawa, Shuko, Sakata, Eio, Takemiya, Masaki | 2010 | 9780983113911 |  |  |
-| Amazing Happenings in the Game of Go, Vol. 2: The History and Culture of Go in Japan | Kaiho, Rin, Kudo, Norio, Chikun, Cho, Abe, Yoshiteru, Fujisa | 2010 | 9780983113928 |  |  |
+| American Go Journal | American Go Association | 1949 |  |  |  |
 | An Encyclopedia of Go Principles | Richard Bozulich | 2015 |  | 24.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/de/kiseido.html) |
 | An Encyclopedia of Go Principles: Mastering the Basics, Volume 9 | Richard Bozulich |  |  |  |  |
 | An introduction of Korean badook | Yong-gwan Chu | 2000 |  |  |  |
 | An introduction to Go | Davies, James, Bozulich, Richard | 1984 | 9784871870306 |  |  |
 | Analysis | Valery Shikshin | 2013 |  | 23.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/analysis.html) |
 | Appreciating famous games | Ōhira, Shūzō, Shuzo Ohira, Ohira Shuzo, Ohira, Shuzo | 1977 | 9784871870252 | 15 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
+| Appreciating Famous Games in the History of Go | Shuzo Ohira | 1977 |  | 15 USD | [Kiseido (archived price list)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | Attack and defense | Akira Ishida, James Davies, Ishida Akira, Ishida, Akira, Dav | 1980 | 9784906574148 | 9.99 USD | [Kiseido (SmartGo Books app)](https://kiseidopublishing.com/e-books/) |
 | Attack and Defense: Elementary Go Series, Volume 5 | Akira Ishida, James Davies |  |  |  |  |
 | Attacking and Defending Moyos | Rob van Zeijst, Richard Bozulich | 2010 |  | 27 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
@@ -134,6 +141,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Baduk, Made Fun and Easy 2 | Chihyung Nam | 2007 |  | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go/baduk-made-fun-and-easy-2.html) |
 | Baduk, Made Fun and Easy 3 | Chihyung Nam | 2008 |  | 26.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=12) |
 | Baduk, Made Fun and Easy vol.3 | Chihyung Nam, Sarah L. Kang, Chi-hyŏng Nam | 2008 | 9788956602677 |  |  |
+| Banri Ikku. Under One Sky | Banri Ikku |  |  | 24.9 EUR | [Brett und Stein Verlag (SumUp shop)](https://brett-und-stein-verlag.sumupstore.com/produkt/banri-ikku-under-one-sky) |
 | Banri Ikku: Under One Sky | Hirofumi Ohashi | 2024 | 9783987940095 | 26.9 USD | [Amazon](https://www.amazon.com/Banri-Ikku-Under-One-Sky/dp/3987940093) |
 | Basic Endgame Problems 1: Gote | Robert Jasiek | 2022 |  | 21.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=7) |
 | Basic Endgame Problems 2: Sente | Robert Jasiek | 2022 |  | 21.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=7) |
@@ -147,10 +155,14 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Bibliogo | Theo van Ees, Franco Pratesi | 2004 |  | 27.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=10) |
 | Black to Play! Train the Basics of Go | Gunnar Dickfeld | 2024 | 9783987940736 | 5.99 USD | [SmartGo / Go Books](https://gobooks.com/books-by-category.html) |
 | Black to Play!: Train the Basics of Go. 5 Kyu - 1 Kyu | Gunnar Dickfeld |  | 9783940563774 |  |  |
+| Black to Play!: Train the Basics of Go: 2 | Gunnar Dickfeld | 2024 | 9783987940729 | 10 GBP | [Amazon.co.uk](https://www.amazon.co.uk/dp/3987940727) |
+| Black to Play: Train the Basics of Go. 20 Kyu - 15 Kyu | Gunnar Dickfeld | 2015 | 9783940563743 |  |  |
+| Black to Play: Train the Basics of Go. 25 Kyu - 20 Kyu | Gunnar Dickfeld | 2019 | 9783940563736 |  |  |
+| Black to Play: Train the Basics of Go. 30 Kyu - 25 Kyu | Gunnar Dickfeld | 2013 | 9783940563729 | 12.5 EUR | [Amazon.de](https://www.amazon.de/dp/3940563722) |
 | Breakthrough Attacking Power Yamashita Style | Keigo Yamashita | 2007 |  | 23.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/breakthrough-attacking-power-yamashita-style.html) |
-| Bridge Across the Sky | Freeman Ng |  |  |  |  |
 | Brilliance / Power | John Fairbairn | 2012 |  | 27.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/brilliance-power.html) |
-| Capture or Be Captured: The Pros' Big Group Fight | Chanhyuk Lee | 2025 | 9783987940224 | 22 USD | [Amazon](https://www.amazon.com/Capture-Be-Captured-Chanhyuk-Lee/dp/3987940220) |
+| British Go Journal | British Go Association | 1967 |  |  |  |
+| Capture or Be Captured: The Pros' Big Group Fight | Chanhyuk Lee, Lee Chanhyuk | 2025 | 9783987940224 | 22 USD | [Amazon](https://www.amazon.com/Capture-Be-Captured-Chanhyuk-Lee/dp/3987940220) |
 | Capturing Races 1 - Two Basic Groups | Robert Jasiek |  |  |  |  |
 | Capturing Races 2 - Tactical Problems | Robert Jasiek |  |  |  |  |
 | Capturing Stones Sacrifice Techniques | Yutopian Enterprises | 1999 | 9781889554174 |  |  |
@@ -181,6 +193,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Cross-Cut Workshop | Richard Hunter | 2001 |  | 16.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/cross-cut-workshop.html) |
 | Deep Thought | Yuan Zhou |  |  | 27 EUR | [Boutique Variantes](https://www.variantes.com/121-livres-jeu-go-fuseki-joseki-ouvertures) |
 | Deep Thought II: Extremely Thorough Commentaries on Pro Games | Yuan Zhou |  |  |  |  |
+| Deep Thought: Extremely Thorough Commentaries on Pro Games | Yuan Zhou | 2012 |  |  |  |
 | Dict. of Basic Fuseki Vol. 2 | Rin Kaiho, Kaiho, Rin | 2005 | 9781889554884 | 49.95 USD | [Amazon](https://www.amazon.com/Dictionary-Basic-Fuseki-Vol-2/dp/188955488X) |
 | Dict. of Basic Fuseki, Vol. 1 | Kaiho Rin, Kaiho, Rin | 2004 | 9781889554877 |  |  |
 | Dictionary of Basic Fuseki 1 | Rin Kaiho | 2004 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
@@ -192,7 +205,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Dictionary of Basic Fuseki, Vol. 2 |  | 2005 |  |  |  |
 | Dictionary of Basic Fuseki, Vol. 4 | Rin Kaiho | 2010 |  | 18 EUR | [Schaakengo](https://www.schaakengo.nl/en/go/books/opening/) |
 | Dictionary of Basic Fuseki, Vol. 4: 3-4 Point Openings | Kaiho, Rin | 2010 |  |  |  |
-| Dictionary of basic joseki | Yoshio Ishida, Ishida, Yoshio | 2002 | 9784906574223 |  |  |
+| Dictionary of basic joseki | Yoshio Ishida, Ishida, Yoshio, John Power | 2002 | 9784906574223 |  |  |
 | Dictionary of Basic Joseki | Nine-Dan Ishida Yoshio | 1977 | 9784871870214 |  |  |
 | Dictionary of Basic Joseki | 石田芳夫 | 1977 |  |  |  |
 | Dictionary of Basic Joseki 1 | Yoshio Ishida | 1998 |  | 21.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/de/kiseido.html?p=4) |
@@ -255,7 +268,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Fighting Fundamentals | Robert Jasiek | 2013 |  | 26.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=9) |
 | Fighting ko | Chiang Chin | 1995 | 9780964184732 |  |  |
 | Fighting Ko | Jin Jiang | 1995 |  | 12.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
-| Final Summit | John Fairbairn | 2009 | 9781932001518 | 26 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/final-summit.html) |
+| Final Summit | John Fairbairn | 2009 | 9781932001518 | 26.0 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/final-summit.html) |
 | First Fundamentals | Robert Jasiek | 2012 |  | 27.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=13) |
 | First Life and Death | Robert Jasiek | 2016 |  | 27.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=6) |
 | Five Hundred and One Opening Problems | Richard Bozulich, Rob van Zeijst | 2002 | 9784906574711 | 11.99 USD | [SmartGo / Go Books](https://www.gobooks.com/books-by-series.html) |
@@ -279,6 +292,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Games and gamesters of the restoration: The compleat gamester, by Charles Cotton, 1674, and Lives of the gamesters, by Theophilus Lucas, 1714; with an introduction by Cyril Hughes Hartmann. | Charles Cotton, Theophilus Lucas | 1930 |  |  |  |
 | Games of Go | Neil Moffatt, Moffatt | 2009 | 9780956156211 |  |  |
 | Games of Shuei | John Fairbairn | 2020 |  |  |  |
+| Games of Shuei: with commentaries | John Fairbairn |  | 9781711980249 | 66.2 SGD | [Amazon Singapore](https://www.amazon.sg/Games-Shuei-commentaries-John-Fairbairn/dp/1711980242) |
 | Games of Wonder | Jun Wu, Jiong Wu | 2014 |  | 26.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=7) |
 | Genjo-Chitoku: Friends and Rivals at the Pinnacle of the Go World | John Fairbairn | 2019 | 9781731286352 | 50.68 USD | [Amazon](https://www.amazon.com/Genjo-Chitoku-Friends-Rivals-Pinnacle-World/dp/173128635X) |
 | Get strong at attacking | Richard Bozulich, Bozulich, Richard | 2000 | 9784906574605 | 6.29 USD | [WeBuyBooks](https://www.abebooks.com/book-search/publisher/kiseido/) |
@@ -314,7 +328,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Go (Weiqi) Liberty Capture Counting Exam MCQ Trivia Quiz Test Practice Paper 2027 | Lucian Digital Publication |  |  | 0.99 USD | [Google Play Books](https://play.google.com/store/books/details?id=6GYsEgAAQBAJ&rdid=book-6GYsEgAAQBAJ&rdot=1&source=gbs_api) |
 | Go and Go-Moku | Edward Lasker, Lasker, Edward | 1960 | 9780486206134 |  |  |
 | Go As Communication | Yasutoshi Yasuda | 2002 |  | 9.9 EUR | [Brett und Stein Verlag (sumupstore)](https://brett-und-stein-verlag.sumupstore.com/kategorie/englische-bucher) |
-| Go as Communication: The Educational and Therapeutic Value of the Game of Go | Yasutoshi Yasuda | 2002 | 9781932001037 |  |  |
+| Go as Communication: The Educational and Therapeutic Value of the Game of Go | Yasutoshi Yasuda, Yasuda Yasutoshi | 2002 | 9781932001037 | 9.9 EUR | [Brett und Stein Verlag (SumUp shop)](https://brett-und-stein-verlag.sumupstore.com/produkt/go-as-communication) |
 | Go basics | Peter Shotwell | 2005 | 9780804836883 | 16.99 USD | [Google Play Books](https://play.google.com/store/books/details?id=zsfZAwAAQBAJ&rdid=book-zsfZAwAAQBAJ&rdot=1&source=gbs_api) |
 | Go Basics: Concepts & Strategies for New Players | Peter Shotwell | 2014 |  | 9.99 USD | [Amazon](https://www.amazon.com/Go-Basics-Concepts-Strategies-Downloadable-ebook/dp/B00L782AR0) |
 | Go Book of Peach Blossom Spring | Fan Xiping | 2014 |  | 26.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=7) |
@@ -332,12 +346,17 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Go Proverbs | Ishigure Ichiro | 2001 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/go-proverbs.html) |
 | Go Proverbs | David Mitchell |  | 9780970619310 |  |  |
 | Go proverbs illustrated | Kensaku Segoe, Segoe, Kensaku | 1960 |  |  |  |
-| Go Seigen versus Archers of Yue | John Fairbairn | 2021 | 9798498498348 | 21.6 USD | [Amazon](https://www.amazon.com/Go-Seigen-versus-Archers-Yue/dp/B09M2XQ7NP) |
-| Go Seigen's Ten-Game Matches | John Fairbairn |  |  |  |  |
+| Go Review Archive |  | 1977 |  | 59.95 USD | [Kiseido Digital](https://www.kiseidodigital.com/gra.html) |
+| Go Seigen versus Archers of Yue | John Fairbairn | 2021 | 9798498498348 | 14.74 USD | [SolutionInn](https://www.solutioninn.com/textbooks/go-seigen-versus-archers-yue-1st-edition-979-8498498348-3090993) |
+| Go Seigen's Ten-Game Matches | John Fairbairn |  |  | 4.99 USD | [Go Books SmartGo (gobooks.com)](https://gobooks.com/books.pdf) |
 | Go Set, Japanese | Charles E. Tuttle | 1996 | 9780804817691 |  |  |
-| Go Stones Never Age | Seigen Go, Go Seigen | 2023 | 9783987940071 | 22.9 USD | [Amazon](https://www.amazon.com/Go-Stones-Never-Age-Collection/dp/3987940077) |
+| Go Stones Never Age | Seigen Go, Go Seigen | 2023 | 9783987940071 | 22.44 USD | [Sandman Books](https://sandmanbooks.com/book/9783987940071) |
 | Go Strategy Depth | Kai Turing, AI | 2025 | 9788235279866 | 6.99 USD | [Google Play Books](https://play.google.com/store/books/details?id=T_5YEQAAQBAJ&rdid=book-T_5YEQAAQBAJ&rdot=1&source=gbs_api) |
 | Go Strategy GK MCQ Trivia Quiz | Lucian Digital Publication |  |  | 0.99 USD | [Google Play Books](https://play.google.com/store/books/details?id=xzcHEgAAQBAJ&rdid=book-xzcHEgAAQBAJ&rdot=1&source=gbs_api) |
+| Go World |  | 1977 |  | 8 USD | [Kiseido Publishing](https://www.kiseidopublishing.com/go_world.htm) |
+| Go World Archive |  | 2012 |  | 59.95 USD | [Kiseido Digital](https://www.kiseidodigital.com/) |
+| Go World Archive and Go Review Archive Bundle |  |  |  | 99.95 USD | [Kiseido Digital (Gumroad)](https://kiseidodigital.gumroad.com/l/gra-gwa-bundle) |
+| Go World Archive Vols. I-III (Nos. 1-108) |  | 2008 |  |  |  |
 | Go World No. 100 | Richard Bozulich | 2003 |  | 5.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=15) |
 | Go World No. 118 | Richard Bozulich | 2009 |  | 8 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=18) |
 | Go World No. 125 | Richard Bozulich | 2011 |  | 9.32 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=15) |
@@ -345,6 +364,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Go World No. 127 | Richard Bozulich | 2011 |  | 9.32 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=15) |
 | Go World No. 128 | Richard Bozulich | 2012 |  | 9.32 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=15) |
 | Go World No. 129 | Richard Bozulich | 2013 |  | 9.7 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go/go-world-no-129.html) |
+| Go-Review on DVD (1-166) |  | 1961 |  | 129.0 EUR | [Hebsacker Verlag (go-spiele.de)](https://www.go-spiele.de/en/go-review-on-dvd-1-166.html) |
 | Go: A Complete Introduction to the Game | Cho Chikun, Chikun Cho | 1997 |  | 4.99 USD | [Kiseido Publishing](https://kiseidopublishing.com/e-books/) |
 | Go: The Board Game: A Beginner's Guide to the History, Rules, and Basic Strategies of Go | Kai Meadowridge | 2025 | 9798289324139 | 9.99 USD | [Amazon](https://www.amazon.com/Go-Board-Beginners-History-Strategies/dp/B0FFGDQL94) |
 | Go: The Complete Step-by-Step Strategy Guide from Beginners to Advanced Players | Garret Will |  |  | 21.51 CAD | [Amazon.ca](https://www.amazon.ca/-/fr/Garret-Will/dp/B0DSJMH6YX) |
@@ -419,7 +439,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | How to Play Go for Absolute Beginners | James L Repp | 2026 | 9798184597942 |  |  |
 | How to Play Go for Beginners: Learn Instructions, Game Rules, and Winning Strategies | Cade Hill | 2023 | 9798865357032 | 9.99 USD | [Amazon](https://www.amazon.com/How-Play-Beginners-Instructions-Strategies/dp/B0CLRRHT1F) |
 | How to Play Go in AI Way? | Shinji Yamada |  |  | 19.9 EUR | [Hebsacker Verlag (go-spiele.de)](https://www.go-spiele.de/en/how-to-play-go-in-ai-way.html) |
-| How to play go the AI way | Shinji Yamada | 2020 |  | 21.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go/how-to-play-go-the-ai-way.html) |
+| How to play go the AI way | Shinji Yamada, Yamada Shinji | 2020 | 9783940563788 | 19.9 EUR | [Brett und Stein Verlag (SumUp shop)](https://brett-und-stein-verlag.sumupstore.com/produkt/how-to-play-go-the-ai-way-1) |
 | How to Play Go the AI Way!: Explained with illustrative diagrams | Shinji Yamada | 2020 | 9783940563781 | 32.5 USD | [Amazon](https://www.amazon.com/How-Play-Way-Explained-illustrative/dp/3940563781) |
 | How to Play Go: A Beginner's Guide | Tegan Hammoud | 2025 | 9798292381976 | 15.05 CAD | [Amazon.ca](https://www.amazon.ca/How-Play-Go-Beginners-Guide/dp/B0FHH77RWQ) |
 | How to Play Go: A Beginners to Expert Guide | Tim Ander | 2017 | 9781549564758 | 11.99 USD | [Amazon](https://www.amazon.com/How-Play-Go-Beginners-Instructional/dp/1549564757) |
@@ -441,7 +461,6 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Improving at Go | Jonathan Prevost | 2025 |  | 23.44 USD | [BooksWholesale](https://bookswholesale.myshopify.com/products/improving-at-go) |
 | In the beginning | Ikuro Ishigure, Ishigure Ikuro, Ishigure Ikuo, Ishigure, Iku | 1973 | 9784906574100 | 9.99 USD | [Kiseido Publishing (e-books, SmartGo app)](https://kiseidopublishing.com/e-books/) |
 | In the Beginning: The Opening in the Game of Go (Elementary Go Series) | Ikuro Ishigure | 1973 | 9784871870108 | 9.99 USD | [Kiseido (SmartGo Books app)](https://kiseidopublishing.com/e-books/) |
-| In the Dark | Mai Jia | 2015 |  |  |  |
 | Ingenious Life & Death Puzzles 1 | YiLun Yang | 1996 |  | 17.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Ingenious Life & Death Puzzles 2 | YiLun Yang | 1997 |  | 17.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Inspiration of Pro | Kim Sung-Rae, Sung-Rae Kim | 2008 | 9788990079763 | 17.5 EUR | [Schaakenspel Go (schaakengo.nl)](https://www.schaakengo.nl/en/go/books/66e441c37dd57/o52-inspiration-of-pro-kim-sung-rae) |
@@ -473,11 +492,12 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Just Enough Japanese Volume One: Basic Level Practical Japanese for Go Players | Richard Hunter |  |  |  |  |
 | Just Enough Japanese Volume Three: Basic Japanese Grammar for Reading Go Books | Richard Hunter |  |  |  |  |
 | Just Enough Japanese Volume Two: Intermediate Level Practical Japanese for Go Players | Richard Hunter |  |  |  |  |
-| Kage's Secret Chronicles of Handicap Go | Toshirō Kageyama, Toshiro Kageyama, Kageyama, Toshiro | 1975 | 9784871870177 | 10 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
+| Kage's Secret Chronicles of Handicap Go | Toshirō Kageyama, Toshiro Kageyama, Kageyama, Toshiro, Jame | 1975 | 9784871870177 | 10 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | Kamakura | John Fairbairn | 2009 | 9781932001471 | 33.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=18) |
 | Kamakura: The ten-game match between Go Seigen and Kitani Minoru 1939-1941 | John Fairbairn | 2022 | 9798771703930 | 27.74 USD | [Amazon](https://www.amazon.com/Kamakura-ten-game-between-Seigen-Kitani/dp/B09SDCQ98N) |
 | Kato's attack and kill | Katō, Masao, Masao Kato, John Fairbairn, Kato, Masao | 1978 | 9784871870276 | 24.95 USD | [Amazon](https://www.amazon.com/Katos-Attack-Kill-Masao-Kato/dp/4871870278) |
 | Ke Jie vs. Park Junghwan: The Battle to Be Number One | Yuan Zhou |  |  |  |  |
+| Keep Fit! With the 5x5-board | Fukui Masaaki |  | 9783940563927 | 14.9 EUR | [Brett und Stein Verlag (SumUp shop)](https://brett-und-stein-verlag.sumupstore.com/product/keep-fit-with-the-5-5-board) |
 | Keshi and Uchikomi | Kaoru Iwamoto | 2002 |  | 27 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=20) |
 | Keshi and Uchikomi: Reduction and Invasion in Go | Kaoru Iwamoto, Iwamoto, Kaoru | 2002 | 9780970953032 | 138.2 USD | [Amazon](https://www.amazon.com/Keshi-Uchikomi-Reduction-Invasion-Go/dp/0970953038) |
 | Key Concepts in Life and Death | Richard Hunter | 2007 |  | 20.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/key-concepts-in-life-and-death.html) |
@@ -486,13 +506,14 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Kido Yearbook 2006 |  | 2006 |  | 25 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=7) |
 | Kido Yearbook 2013 |  | 2013 |  | 25 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=5) |
 | Killer of go | Sakata, Eio, Eio Sakata | 1994 | 9780964184701 | 23.78 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=21) |
+| Kiseido Digital Bookshelf |  |  |  | 19.95 USD | [Kiseido Digital](https://www.kiseidodigital.com/) |
 | Korean Problem Academy |  |  |  |  |  |
 | Korean Style of Baduk 1 | Chang-ho Lee, Sung-rae Kim, Seong-june Kim, Lee Chang-ho, Su | 2004 | 9788990079213 | 21.54 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=11) |
 | La mieux aimée | Abe Yoshiteru, Yoshiteru Abe, Abe, Yoshiteru | 1996 | 9780964184794 | 4.2 USD | [Red's Corner LLC (AbeBooks)](https://www.abebooks.com/book-search/publisher/yutopian-enterprises/) |
 | Learn Go | Neil Moffatt | 2010 |  |  |  |
 | Learn Go: Possibly the most played board game in the World | Neil Moffatt | 2010 | 9781453851333 | 8.99 USD | [Amazon](https://www.amazon.com/Learn-Go-Possibly-played-board/dp/145385133X) |
 | Learn to Play Go | Janice Kim, Soo-hyun Jeong | 1995 | 9781453632895 | 6.52 USD | [AbeBooks used seller](https://www.abebooks.com/book-search/publisher/ishi-press-international/) |
-| Learn to Play Go | Janice Kim, Soo-hyun Jeong, Kim, Janice, Jeong, Soo-hyun | 1997 | 9780964479616 | 6.66 USD | [World of Books (was SecondSale)](https://www.abebooks.com/book-search/publisher/ishi-press/page-2/) |
+| Learn to Play Go | Janice Kim, Soo-hyun Jeong, Kim, Janice, Jeong, Soo-hyun, Je | 1997 | 9780964479616 | 6.66 USD | [World of Books (was SecondSale)](https://www.abebooks.com/book-search/publisher/ishi-press/page-2/) |
 | Learn to Play Go - Vol. I | Janice Kim, Jeong Soo-hyun | 1999 |  | 19 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=18) |
 | Learn to play Go - Vol. III | Janice Kim, Jeong Soo-hyun | 1998 |  | 19 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=18) |
 | Learn to Play Go [Volumes 1-5] All 5 Volumes | Janice Kim, Soo-hyun Jeong |  |  |  |  |
@@ -502,7 +523,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Learn To Play Go, Volume II (Good Move Press listing, Amazon reseller) | Janice Kim, Jeong Soo-Hyun | 1995 |  | 29.9 USD | [Amazon](https://www.amazon.com/Learn-Play-Go-II-Paperback/dp/B00ZQBHBS2) |
 | Learn to Play Go, Volume III: The Dragon Style | Janice Kim, Jeong Soo-hyun | 2014 |  | 67.85 USD | [Amazon](https://www.amazon.com/Learn-Play-Go-Vol-2014-12-23/dp/B015YLTUF0) |
 | Learn to Play Go, Volume IV: Battle Strategies | Janice Kim, Jeong Soo-hyun | 2011 | 9781468048971 | 14.95 USD | [Amazon](https://www.amazon.com/Learn-Play-Go-Vol-Strategies/dp/146804897X) |
-| Learn to Play Go, Volume V: The Palace of Memory | Janice Kim, Jeong Soo-hyun |  |  |  |  |
+| Learn to Play Go, Volume V: The Palace of Memory | Janice Kim, Jeong Soo-hyun | 2011 | 9780964479654 | 14.57 USD | [Amazon.com](https://www.amazon.com/Learn-Play-Go-Vol-Palace/dp/0964479656) |
 | Learn to Play Go: A Step-By-Step Guide to the Game | Janice Kim, Jeong Soo-hyun |  |  | 7.99 USD | [gobooks.com (SmartGo Books)](https://gobooks.com/books-by-level.html) |
 | Learning Baduk Step-by-step | Jae-Hwan Lee | 2009 | 9788990965905 |  |  |
 | Lectures on Go Techniques - Vol. 3 | Cho Hun-hyeon | 2013 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
@@ -517,9 +538,10 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Lessons in the Fundamentals of Go | Kano Yoshinori, Yoshinori Kano |  |  | 25 USD | [Kiseido](https://kiseidopublishing.com/book-details/) |
 | Lessons in the Fundamentals of Go | Kageyama, Toshiro Kageyama | 1978 | 9784871870283 |  |  |
 | Lessons in the Fundamentals of Go | Toshiro Kageyama, Kageyama, Toshiro | 2018 | 9784906574285 | 21.4 USD | [WorldofBooks](https://www.abebooks.com/book-search/publisher/kiseido-publishing/page-4/) |
+| Lessons in the Fundamentals of Go (Toshiro Kageyama) - Amazon author page | Toshiro Kageyama |  |  | 23.99 USD | [Amazon.com](https://www.amazon.com/Toshiro-Kageyama/e/B000APR8UU) |
 | Let's Master AI Joseki! A Practical Guide to Modern Go Openings | Akihiko Furukawa, Seok-Bin Cho, Seokbin Cho, Furukawa Akihik | 2026 | 9798193807803 | 25.17 USD | [Textbookx](https://www.textbookx.com/book/9798193807803/) |
 | Let's Play Go | Yasutoshi Yasuda | 2004 | 9781932001167 | 5.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/let-s-play-go.html) |
-| Let's Study GO !: 1,000 fundamental problems to become 1 Dan | Akihiro Furukawa, Seok-bin Cho | 2024 |  | 26.34 EUR | [Amazon.nl](https://www.amazon.nl/Lets-Study-GO-fundamental-problems/dp/B0DMKDSFDQ) |
+| Let's Study GO !: 1,000 fundamental problems to become 1 Dan | Akihiro Furukawa, Seok-bin Cho, Cho Seok-bin | 2024 |  | 26.34 EUR | [Amazon.nl](https://www.amazon.nl/Lets-Study-GO-fundamental-problems/dp/B0DMKDSFDQ) |
 | Let's Study GO! | Akihiro Furukawa, Cho Seok-bin | 2024 |  | 26.34 EUR | [Amazon.nl](https://www.amazon.nl/Lets-Study-GO-fundamental-problems/dp/B0DMKDSFDQ) |
 | Level Up! Vol. 1 | Yea-Hwan Lee | 2013 |  | 15.65 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=10) |
 | Level Up! Vol. 10 | Yea-Hwan Lee | 2013 |  | 15.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=15) |
@@ -534,6 +556,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Level Up! Vol. R1 - Review 1 | Yea-Hwan Lee | 2009 |  | 14.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=12) |
 | Life & Death Go Problems for 10-11 kyu | Mateusz Surma | 2022 |  | 16.99 USD | [Amazon](https://www.amazon.com/Death-Problems-10-11-Dumber-Thinking/dp/B09V5MS9CY) |
 | Life & Death Go Problems for 10-11 kyu. You Won't Get Dumber While Thinking. | Mateusz Surma | 2022 |  |  |  |
+| Life & Death Go Problems for 12-14 kyu |  | 2022 |  | 21.99 USD | [Amazon.com](https://www.amazon.com/Death-Problems-12-14-Dumber-Thinking/dp/B09VH798BK) |
 | Life & Death Go Problems for 12-14 kyu. You Won't Get Dumber While Thinking. | Mateusz Surma | 2022 |  | 10.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/life-death-problems-with-answers-for-12-14-kyu.html) |
 | Life & Death Go Problems for 15-17 kyu | Mateusz Surma | 2022 |  | 17.49 USD | [Amazon](https://www.amazon.com/Death-Problems-15-17-Dumber-Thinking/dp/B09VH798B6) |
 | Life & Death Go Problems for 15-17 kyu. You Won't Get Dumber While Thinking. (Book 2) | Mateusz Surma | 2021 |  |  |  |
@@ -541,7 +564,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Life & Death Go Problems for 18-20 kyu. You Won't Get Dumber While Thinking. (Book 1) | Mateusz Surma | 2021 |  | 6.93 USD | [Amazon.com](https://www.amazon.com/Death-Problems-18-20-Dumber-Thinking-ebook/dp/B09N9CYTGQ) |
 | Life & Death Go Problems for 3 kyu. You Won't Get Dumber While Thinking. | Mateusz Surma | 2022 |  |  |  |
 | Life & Death Go Problems for 4-5 kyu | Mateusz Surma | 2022 |  |  |  |
-| Life & Death Go Problems for 6-7 kyu | Mateusz Surma | 2022 |  |  |  |
+| Life & Death Go Problems for 6-7 kyu | Mateusz Surma | 2022 | 9798433802902 | 24.99 USD | [Amazon.com](https://www.amazon.com/Death-Problems-Dumber-While-Thinking/dp/B09VWD3FLP) |
 | Life & Death Go Problems for 6-7 kyu. You Won't Get Dumber While Thinking. | Mateusz Surma | 2022 |  |  |  |
 | Life & Death Go Problems for 8-9 kyu | Mateusz Surma | 2021 |  |  |  |
 | Life & Death Go Problems for 8-9 kyu. You Won't Get Dumber While Thinking. | Mateusz Surma | 2022 |  |  |  |
@@ -562,7 +585,6 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Life and Death in Chinese Characters (Yilun Yang's Go Puzzles, Vol. 2) | Yang, Yilun | 2002 | 9781932001020 |  |  |
 | Life and Death Problems 1: Basics | Robert Jasiek | 2013 |  | 23 EUR | [Robert Jasiek shop](https://home.snafu.de/jasiek/LifeAndDeathProblems.html) |
 | Life and Death: Intermediate Level Problems | Nobuaki Maeda | 2000 | 9780970619389 | 8.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go/problems.html) |
-| Limbo System | Rick Cook | 1989 |  |  |  |
 | Liping Huang's Problem Series, Vol. 1 | Liping Huang, Jialiang Xu | 2003 |  | 6.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/liping-huang-s-problem-series-vol-1.html) |
 | Liping Huang's Problem Series, Volume 1: Elementary, Intermediate, and Advanced Level Problems for Go Players | Liping Huang, Nancy Xu | 2003 | 9781932001136 |  |  |
 | Magic of Placements | Nihon Ki-in | 2009 |  | 10.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
@@ -586,7 +608,15 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Mastering Invasions: The 12 Most Common Invasions in Real Games | Eunkyo Do |  |  |  |  |
 | Mastering Ladders 1 | Thomas Wolf | 2008 |  | 10.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/mastering-ladders-1.html) |
 | Mastering the Basics Vol. 4: Five Hundred and One Tesuji Problems | Richard Bozulich | 2005 |  | 12.6 USD | [Noble Knight Games](https://www.nobleknight.com/P/2147949282/Mastering-the-Basics-Vol-4---Five-Hundred-and-One-Tesuji-Problems) |
+| Mastering the Basics Volume Eight: Fight Like a Pro — The Secrets of Kiai | Rob van Zeijst, Richard Bozulich |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Eleven: Sabaki — The Art of Settling Stones | Richard Bozulich |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Five: The Basics of Go Strategy | Richard Bozulich |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Four: 501 Tesuji Problems |  |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
 | Mastering the Basics Volume One: 501 Opening Problems | Richard Bozulich, Rob van Zeijst |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Seven: Attacking and Defending Moyos | Rob van Zeijst, Richard Bozulich |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Six: All About Ko | Rob van Zeijst, Richard Bozulich |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Three: Making Good Shape | Rob van Zeijst, Richard Bozulich |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Mastering the Basics Volume Two: 1001 Life-and-Death Problems |  |  |  | 27 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
 | Masterpieces of Handicap Go - Vol. 1, 2nd ed. | Robert Mc Guigan | 2001 |  | 8.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/slate_shell.html?p=3) |
 | Masterpieces of Handicap Go - Vol. 2 | Robert Mc Guigan, Robert McGuigan | 2001 |  | 13.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/masterpieces-of-handicap-go-vol-2.html) |
 | Masterpieces of Handicap Go, Vol. 1 | Robert McGuigan | 2001 |  | 8.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=18) |
@@ -595,7 +625,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Mathematical Go Endgames: Nightmares for Professional Go Players | Elwyn R. Berlekamp, David Wolfe, Berlekamp, Elwyn, Wolfe, Da | 2012 | 9780923891367 | 25.91 USD | [Amazon](https://www.amazon.com/Mathematical-Go-Endgames-Nightmares-Professional/dp/0923891366) |
 | Mathematical Go: Chilling Gets the Last Point | Elwyn Berlekamp, David Wolfe | 1994 |  | 128.15 USD | [Amazon](https://www.amazon.com/Mathematical-Go-Chilling-Gets-Point/dp/1568810326) |
 | Max Sinclair Go for Beginners | Max Sinclair | 2024 |  | 7.99 GBP | [Amazon.co.uk](https://www.amazon.co.uk/Go-Beginners-Comprehensive-Mastering-Strategies/dp/B0D9FLFBDL) |
-| Meijin of Meijins: The Life and Times of Honinbo Shuei | John Fairbairn | 2015 |  |  |  |
+| Meijin of Meijins: The Life and Times of Honinbo Shuei | John Fairbairn | 2015 | 9781508843054 | 10.24 USD | [Stevens Books](https://stevensbooks.com/products/meijin-of-meijins-the-life-and-times-of-honinbo-sh-9781508843054) |
 | Modern Joseki and Fuseki | Sakata, Eio, Sakata Eio, Eio Sakata | 1970 | 9780923891756 | 19.33 USD | [Amazon](https://www.amazon.com/Modern-Joseki-Fuseki-Ishi-Press/dp/0923891765) |
 | Modern Joseki and Fuseki, Vol. 1 | Sakata Eio | 2007 |  | 19.95 USD | [USCF Sales](https://www.uscfsales.com/products/parallel-fuseki-modern-joseki-and-fuseki-volume-1) |
 | Modern Joseki and Fuseki, Vol. 1: Parallel Fuseki | Eio Sakata, Richard Bozulich | 2007 |  | 23.71 USD | [Oakholm Books](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/page-2/) |
@@ -627,8 +657,8 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Ogawa Doteki, Go Prodigy | John Fairbairn | 2022 |  |  |  |
 | Old Fuseki v New Joseki | Richard Fairbairn | 2011 |  |  |  |
 | Old Fuseki vs New Fuseki | John Fairbairn | 2011 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/old-fuseki-vs-new-fuseki.html) |
+| Old Fuseki vs New Fuseki: Honinbo Shusai Plays Go Seigen | John Fairbairn | 2011 | 9781932001617 | 8.99 USD | [gobooks.com (SmartGo)](https://gobooks.com/books-by-publisher.html) |
 | Old Fuseki vs New Fuseki: The Revolution in Opening Theory | John Fairbairn |  |  |  |  |
-| One False Move | Robert Goddard | 2019 | 9780552172615 |  |  |
 | One Thousand and One Life-and-Death Problems | Richard Bozulich, Bozulich, Richard | 2002 | 9784906574728 | 22.42 USD | [GreatBookPrices](https://www.abebooks.com/book-search/publisher/kiseido-publishing/page-3/) |
 | Opening and Middle Game Go Problems for Kyu Players | Richard Bozulich | 2019 | 9784906574865 | 24.84 USD | [Zoom Books East](https://www.abebooks.com/book-search/publisher/kiseido-publishing/page-3/) |
 | Opening and Middle Game Go Problems for Kyu Players: Road Map to Shodan, Volume Five | Richard Bozulich |  |  |  |  |
@@ -646,11 +676,12 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Perceiving the Direction of Play | Kobayashi Satoru, Satoru Kobayashi | 2007 |  | 24.04 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/perceiving-the-direction-of-play.html) |
 | Place your bets | Elias O. Laine, Roger L. Nielson | 2011 | 9781613249871 |  |  |
 | Play Go. And Other Games with a Go Set. | Bruno Curfs |  |  |  |  |
+| Play Like the Hammer Princess | Ueno Asami |  | 9783987940255 | 21.95 EUR | [Brett und Stein Verlag (SumUp shop)](https://brett-und-stein-verlag.sumupstore.com/product/play-like-the-hammer-princess) |
 | Playing AlphaGo's Early 3-3 Invasion | Yuan Zhou | 2018 |  |  |  |
 | Playing cards of various ages and countries. v. 1. English and Scottish, Dutch and Flemish. Selected from the collection of Lady Charlotte Schreiber. | Charlotte Schreiber | 1892 |  |  |  |
 | Playing cards of various ages and countries. v. 2. French and German. Selected from the collection of Lady Charlotte Schreiber. | Charlotte Schreiber | 1893 |  |  |  |
 | Playing cards of various ages and countries. v. 3. Swiss, Swedish, Russian, Polish, Italian, Spanish, and Portuguese; together with a supplement of other countries. Selected from the collection of Lady Charlotte Schreiber. | Charlotte Schreiber | 1895 |  |  |  |
-| Playing the Endgame: A Brief Introduction | William S. Cobb |  |  |  |  |
+| Playing the Endgame: A Brief Introduction | William S. Cobb | 2014 |  | 2.99 USD | [Go Books SmartGo (gobooks.com)](https://gobooks.com/books.pdf) |
 | Positional Judgement | Cho Chikun | 1999 |  | 18.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/de/kiseido.html?p=4) |
 | Positional Judgement 1: Territory | Robert Jasiek | 2013 |  | 29.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=10) |
 | Positional Judgement 2: Dynamics | Robert Jasiek | 2015 |  | 27.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=7) |
@@ -666,9 +697,19 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Punishing and Correcting Joseki Mistakes | Mingjiu Jiang 7 dan and Adam Miller, Mingjiu Jiang, Adam Mil | 2003 | 9781932001143 |  |  |
 | Punishing and Correction Joseki Mistakes |  | 2003 |  |  |  |
 | Pure and Simple: Takao's Astute Use of Brute Force | Takao Shinji |  |  | 79.95 USD | [Broad Street Books (AbeBooks)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |
+| Ranka Yearbook | International Go Federation | 1985 |  |  |  |
+| Ranka Yearbook 1986 (No. 2) | International Go Federation | 1986 |  |  |  |
+| Ranka Yearbook 1989 (No. 5) | International Go Federation | 1989 |  |  |  |
+| Ranka Yearbook 1992 (No. 8) | International Go Federation | 1992 |  |  |  |
+| Ranka Yearbook 1993 (No. 9) | International Go Federation | 1993 |  |  |  |
+| Ranka Yearbook 1994 (No. 10) | International Go Federation | 1994 |  |  |  |
+| Ranka Yearbook 1995 (No. 11) | International Go Federation | 1995 |  |  |  |
+| Ranka Yearbook 1996 (No. 12) | International Go Federation | 1996 |  |  |  |
+| Ranka Yearbook 1998 (No. 14) | International Go Federation | 1998 |  |  |  |
 | Rational Endgame | Antti Törmänen | 2019 | 9783937499093 | 13.31 USD | [Eikaiwa Publishing (Gumroad)](https://eikaiwa.gumroad.com/l/wynlf) |
 | Recent Top Pro Go Games Fully Explained, Volume 2: With Discussion of the Impact of AI Programs | Yuan Zhou |  |  |  |  |
 | Recent Top Pro Go Games Fully Explained: With Discussion of the Impact of AI Programs | Yuan Zhou |  |  |  |  |
+| Reducing Territorial Framework (Intermediate to Advanced Go Books) | Shuko Fujisawa, John Power | 1997 | 9784906574292 |  |  |
 | Reducing Territorial Framework: Attacking and Defending Moyos | Shuko Fujisawa | 1997 |  | 47.98 USD | [Sharehousegoods](https://www.abebooks.com/book-search/publisher/kiseido-publishing/page-17/) |
 | Reducing territorial frameworks | Fujisawa, Hideyuki, Shuko Fujisawa, Fujisawa Shuko | 1986 | 9784871870290 | 15 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | Reductions | Iwamoto Kaoru, Kaoru Iwamoto | 2014 |  | 21.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/reductions.html) |
@@ -679,7 +720,6 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Sabaki: How to Manage Weak Stones | Yilun Yang |  |  |  |  |
 | Sabaki: The Art of Settling Stones (Mastering the Basics) | Richard Bozulich, Bozulich, Richard | 2018 | 9784906574872 | 18.82 USD | [WeBuyBooks](https://www.abebooks.com/book-search/publisher/kiseido-publishing/page-3/) |
 | Sabaki: The Art of Settling Stones: Mastering the Basics, Volume 11 | Richard Bozulich |  |  |  |  |
-| Satori | Don Winslow | 2011 |  |  |  |
 | Scarne's encyclopedia of games. | John. Scarne | 1973 | 9780060138134 |  |  |
 | Second EGF Ing Cup | Rob Kok | 1991 |  | 5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=6) |
 | Semeai - The Theory and Practice - Vol. 2 | Valery Shikshin | 2013 |  | 24.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/semeai-the-theory-and-practice-vol-2.html) |
@@ -716,7 +756,9 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Speed Baduk - Volume 7-9 & Answerbook | Sung-Rae Kim | 2021 |  | 49.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=4) |
 | Speed Baduk - Volume 8 | Sung-Rae Kim | 2021 |  | 16.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=5) |
 | Speed Baduk - Volume 9 | Sung-Rae Kim | 2021 |  | 16.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=5) |
-| Speed Baduk 7 | Sungrae Kim | 2008 | 9788990079787 |  |  |
+| Speed Baduk 12 | Kim Sungrae, Diana Koszegi | 2009 | 9788990079916 |  |  |
+| Speed Baduk 7 | Sungrae Kim, Kim Sungrae | 2008 | 9788990079787 |  |  |
+| Speed Baduk 8 | Kim Sungrae, Kim Seungjune | 2008 | 9788990079794 |  |  |
 | Speed Baduk for Beginners, Vol. 1 | Sung-Rae Kim |  |  | 16.5 EUR | [Hebsacker / go-spiele.de](https://www.go-spiele.de/en/speed-baduk-vol-01.html) |
 | Speed Baduk for Beginners, Vol. 2 | Sung-Rae Kim |  |  |  |  |
 | Speed Baduk Set, Vol. 01-03 + Answerbook | Sung-Rae Kim |  |  | 44.4 EUR | [Hebsacker / go-spiele.de](https://www.go-spiele.de/en/speed-baduk-set-vol-01-03-answerbook.html) |
@@ -734,12 +776,10 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Speed Baduk, Volume 3 | Sung Rae Kim, Sung-Rae Kim | 2021 | 9783937499130 | 16.5 EUR | [Hebsacker / go-spiele.de](https://www.go-spiele.de/en/speed-baduk-vol-03.html) |
 | Star Point Joseki | Kawamoto Noboru | 2001 | 9781889554273 | 25.9 EUR | [Boutique Variantes](https://www.variantes.com/121-livres-jeu-go-fuseki-joseki-ouvertures) |
 | Star Point Joseki: NK Handbook Vol. 3 |  | 2001 |  |  |  |
-| Starborne | Robert Silverberg | 1996 |  |  |  |
 | Starpoint Joseki | Nihon Kiin |  |  | 83 PLN | [e-go.pl (Go, Mahjong, Shogi)](https://www.e-go.pl/go/ksiazki-go/ksiazki-go-w-jezyku-angielskim/starpoint-joseki.html) |
 | Startling Beauty of the Game of Go | Koichi Kobayashi, Robert Terry | 2010 |  | 9.99 USD | [Amazon](https://www.amazon.com/Startling-Beauty-Game-Rank-Problem-ebook/dp/B0049B2E3M) |
 | Step Up to a Higher Level | Abe Yoshiteru, Noboru Abe | 2004 |  | 19.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | Steppingstones to Go | Shigemi Kishikawa | 1965 | 9781462904631 | 6.99 USD | [Google Play Books](https://play.google.com/store/books/details?id=1jPRAgAAQBAJ&rdid=book-1jPRAgAAQBAJ&rdot=1&source=gbs_api) |
-| Stop, Go, Murder | Paul Freeman | 2017 |  |  |  |
 | Storming the Mino Castle | Takashi Kaneko |  |  | 33.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=3) |
 | Strategic concepts of go | Yoshiaki Nagahara, Nagahara Yoshiaki | 1972 | 9784871870061 | 4.22 USD | [Bookmans](https://www.abebooks.com/book-search/title/strategic-concepts/author/yoshiaki-nagahara/used/) |
 | Strategic fundamentals in Go | Guo, Tisheng., Tisheng Guo, Wen Lu | 1999 | 9781889554501 | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=21) |
@@ -774,7 +814,6 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | The ABC of Go | Walter Augustus De Havilland | 1910 |  |  |  |
 | The ABC of Go: The National War Game of Japan | Walter Augustus De Havilland, De Havilland, Walter Augustus | 1910 |  |  |  |
 | The ABC's of Attack and Defense | Michael Redmond, Redmond, Michael | 2002 | 9781932001006 | 24 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=20) |
-| The Aji of Dead Stones | Dave Aron | 2025 |  |  |  |
 | The Art of Go Series 1 | Wu Piao, Yu Xing | 1996 |  | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=20) |
 | The Art of Go Series 2 | Wu Dingyuan, Yu Xing |  |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html) |
 | The Art of Go Series, Vol. 1: Connecting Stones | Mark Lass, Wu Piao, Sidney Yuan | 1997 | 9781889554167 |  |  |
@@ -788,23 +827,21 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | The Basics of Life and Death | Rob van Zeijst, Richard Bozulich | 2016 | 9784906574841 | 15.66 USD | [BooksRun](https://www.abebooks.com/book-search/publisher/kiseido/) |
 | The Best Game Records of 2009 | Dong-sik Jeong | 2010 |  | 7.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/oromedia.html) |
 | The Best Play | Feng Yun | 2004 |  | 7.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-best-play.html) |
-| The Best Play: In-Depth Game Analyses | Feng Yun |  |  |  |  |
+| The Best Play: In-Depth Game Analyses | Feng Yun | 2015 |  | 4.99 USD | [Go Books SmartGo (gobooks.com)](https://gobooks.com/books.pdf) |
 | The Book of Go | William S. Cobb, William Cobb, Cobb, William | 2002 | 9780806927299 |  |  |
 | The breakthrough to shodan | Naoki Miyamoto, James Davies | 1976 | 9784871870191 | 22.83 USD | [Amazon](https://www.amazon.com/dp/4871870197) |
 | The Celestial Arsenal | Lu Xuanyu | 2015 |  | 34.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=9) |
-| The Chinese Lake Murders | Robert van Gulik |  |  |  |  |
 | The Chinese opening | Katō, Masao, Masao Kato, Kato Masao | 1989 | 9784871870337 | 13 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
-| The Chinese Opening | Yuan Zhou |  |  |  |  |
-| The Chinese Opening, The Sure-Win Strategy (Intermediate to Advanced Go Books) | Steve Lloyd, Kato, Masao | 1998 | 9784906574339 |  |  |
-| The Department of Certainty | S. C. Paterson | 2024 |  |  |  |
-| The direction of play | Kajiwara, Takeo, Takeo Kajiwara, Kajiwara Takeo, NYNENG | 1979 | 9784906574261 | 15 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
+| The Chinese Opening | Yuan Zhou |  |  | 6.99 USD | [Go Books SmartGo (gobooks.com)](https://gobooks.com/books.pdf) |
+| The Chinese Opening, The Sure-Win Strategy (Intermediate to Advanced Go Books) | Steve Lloyd, Kato, Masao, Masao Kato | 1998 | 9784906574339 | 29.69 USD | [Amazon.com](https://www.amazon.com/Chinese-Sure-Win-Strategy-Intermediate-Advanced/dp/4906574335) |
+| The direction of play | Kajiwara, Takeo, Takeo Kajiwara, Kajiwara Takeo, NYNENG, Joh | 1979 | 9784906574261 | 15 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | The Elementary Go Series, Volume Five: Attack and Defense | Akira Ishida, James Davies, Ishida Akira |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
 | The Elementary Go Series, Volume Four: Life and Death | James Davies |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
-| The Elementary Go Series, Volume One: In the Beginning | Ikuro Ishigure |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
-| The Elementary Go Series, Volume Seven: Handicap Go | Yoshiaki Nagahara, Richard Bozulich |  |  | 15 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
+| The Elementary Go Series, Volume One: In the Beginning | Ikuro Ishigure, Ishigure Ikuo |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
+| The Elementary Go Series, Volume Seven: Handicap Go | Yoshiaki Nagahara, Richard Bozulich, Nagahara Yoshiaki |  |  | 15 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | The Elementary Go Series, Volume Six: The Endgame | Ogawa Tomoko, James Davies |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
-| The Elementary Go Series, Volume Three: Tesuji |  |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
-| The Elementary Go Series, Volume Two: 38 Basic Josekis |  |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
+| The Elementary Go Series, Volume Three: Tesuji | James Davies |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
+| The Elementary Go Series, Volume Two: 38 Basic Josekis | Kosugi Kiyoshi, James Davies |  |  | 9.99 USD | [Kiseido e-Book](https://kiseidopublishing.com/app.htm) |
 | The Elephant in the Paddy: Tsumego in Pictures | Izumi Hase | 2013 | 9783940563712 | 28.5 USD | [Libroworld](https://www.libroworld.com/9783940563712/) |
 | The Endgame | Richard Bozulich | 1976 |  | 9.99 USD | [Kiseido Publishing](https://kiseidopublishing.com/e-books/) |
 | The Endgame | Tomoko Ogawa, James Davies, Ogawa Tomoko, Ogawa, Tomoko, Dav | 2000 | 9784906574155 | 9.99 USD | [Kiseido (SmartGo Books app)](https://kiseidopublishing.com/e-books/) |
@@ -817,26 +854,25 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | The game of wei-chi | Daniele Pecorini, Tong Shu | 1929 | 9789971492595 | 150.0 GBP | [Rooke Books](https://www.rookebooks.com/1929-the-game-of-wei-chi) |
 | The Games of Fujisawa Shuko | John Power |  |  | 14.99 USD | [Kiseido Publishing](https://kiseidopublishing.com/e-books/) |
 | The Go Companion | John Fairbairn, T. Mark Hall, T Mark Hall | 2009 |  | 33.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-go-companion.html) |
-| The Go Companion: Go in History and Culture | Fairbairn, John, Hall, T. Mark | 2009 | 9781932001433 |  |  |
 | The Go Consultants | John Fairbairn, T. Mark Hall | 2009 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-go-consultants.html) |
 | The Go Player's Almanac | Richard Bozulich, Bozulich, Richard | 2001 | 9784906574407 |  |  |
-| The Go Player's Almanac 2000 | Richard Bozulich |  |  | 15 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
+| The Go Player's Almanac 2000 | Richard Bozulich | 2000 |  | 15 USD | [Kiseido (archived price list, yk.rim.or.jp)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | The Go Player's Almanac 2001 | Richard Bozulich | 2001 |  | 24.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/de/kiseido.html?p=4) |
-| The Go Player's Guide to Tsumego | Keiichi Tsukamoto | 2025 | 9783987940231 | 11 USD | [Amazon](https://www.amazon.com/Go-Players-Guide-Tsumego/dp/3987940239) |
+| The Go Player's Guide to Tsumego | Keiichi Tsukamoto, Tsukamoto Keiichi | 2025 | 9783987940231 | 11 USD | [Amazon](https://www.amazon.com/Go-Players-Guide-Tsumego/dp/3987940239) |
 | The GoGoD Encyclopaedia | Fairbairn, John, Hall, T. Mark | 2007 |  |  |  |
 | The Great Joseki Debate | Honda Kunihisa, Kunihisa Honda, James Davies, David Thayer | 1992 | 9784871870351 | 24.95 USD | [Amazon](https://www.amazon.com/Great-Joseki-Debates-Honda-Kunihisa/dp/4871870359) |
 | The Great Joseki Debates | Kunihisa Honda, Honda Kunihisa | 1992 |  | 23 USD | [David Gaines](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/) |
 | The Great Joseki Debates: Choosing Winning Corner Variations | Honda Kunihisa, Honda, Kunihisa | 1992 |  | 24.95 EUR | [Schachversand Niggemann](https://www.schachversand.de/the_ishi_press.html) |
 | The Heart of Go Discovery 1: Perceiving the Direction of Play | Kobayashi Satoru |  | 9780978887421 | 125.0 USD | [mountain (AbeBooks)](https://www.abebooks.com/book-search/publisher/hinoki-press/) |
 | The Ins and Outs of Life and Death | Nobuaki Maeda | 2012 |  | 23.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-ins-and-outs-of-life-and-death.html) |
-| The Korean Go Association's learn to play go | Jeong, Soo-hyun., Janice Kim, Soo-hyun Jeong | 1995 | 9780964479623 | 14.95 USD | [Amazon](https://www.amazon.com/Learn-Play-Go-II-Moving/dp/0964479621) |
+| The Korean Go Association's learn to play go | Jeong, Soo-hyun., Janice Kim, Soo-hyun Jeong, Jeong Soo-hyun | 1995 | 9780964479623 | 14.95 USD | [Amazon](https://www.amazon.com/Learn-Play-Go-II-Moving/dp/0964479621) |
 | The Korean Go Association's learn to play go | Janice Kim, Jeong Soo-hyun | 1996 | 9780964479630 | 14.95 USD | [Amazon](https://www.amazon.com/Learn-Play-Go-Vol-Dragon/dp/096447963X) |
 | The Life, Games and Commentaries of Honinbo Shuei | John Fairbairn |  |  |  |  |
 | The magic of go | Cho, Chʻi-hun, Cho Chikun, Richard Bozulich, Chikun Cho, Cho | 1988 | 9784871870412 | 16.16 USD | [Aspen Book Co.](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/) |
 | The Magic of Go: A Complete Introduction to the Game of Go | Chikun Cho | 1988 |  | 16.16 USD | [Aspen Book Co.](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/) |
-| The MANIAC | Labatut, Benjamín | 2023 | 9780593654477 |  |  |
 | The Mathematics of Go | Shimada Takuji |  |  |  |  |
 | The Meijin's Retirement Game | John Fairbairn | 2010 |  | 19.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-meijin-s-retirement-game.html) |
+| The Meijin's Retirement Game: Honinbo Shusai vs Kitani Minoru | John Fairbairn | 2010 | 9781932001587 | 19.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-meijin-s-retirement-game.html) |
 | The Middle game of Go | Sakata Eio, Sakata, Eio, Eio Sakata, Richard Bozulich | 2007 | 9780923891770 | 15.71 USD | [Amazon](https://www.amazon.com/Middle-Game-Go-Ishi-Press/dp/0923891773) |
 | The Middle Game of Go, Vol. 1 | Eio Sakata | 2007 |  | 19.95 EUR | [Schachversand Niggemann](https://www.schachversand.de/the_ishi_press.html) |
 | The Monkey Jump | Richard Hunter |  |  |  |  |
@@ -859,20 +895,18 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | The Second Book of Go | Kiseido | 1998 |  | 24 USD | [Austrian Go Association](https://goverband.at/wp2/gomaterial/) |
 | The Second Book of Go (Beginner and Elementary Go Books) | Richard Bozulich, Richard Hunter, Bozulich, Richard | 1998 | 9784906574315 | 13 USD | [Kiseido](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | The Second Book of Go: What You Need to Know After You Have Learned the Rules | Richard Bozulich |  |  |  |  |
-| The Stone Monkey | Jeffery Deaver |  |  |  |  |
 | The style of Go Seigen | Yuan Zhou | 2008 | 9781932001419 |  |  |
 | The Style of Iyama Yuta | Yuan Zhou | 2016 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-style-of-iyama-yuta.html) |
 | The style of Lee Changho | Yuan Zhou | 2007 | 9781932001389 | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-style-of-lee-changho.html) |
 | The Style of Lee Sedol | Yuan Zhou | 2014 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-style-of-lee-sedol.html) |
 | The Survivors: Matches between Go Seigen and Iwamoto Kaoru 1948-1954 | John Fairbairn | 2022 | 9798839226739 | 20.83 USD | [Amazon](https://www.amazon.com/Survivors-Matches-between-Seigen-Iwamoto/dp/B0B942DLMS) |
-| The Tengu's Game of Go | Lian Hearn | 2016 |  |  |  |
 | The theory and practice of Go | O. Korschelt, Samuel P. King, Samuel King, George Leckie, Os | 1966 | 9780804805728 |  |  |
 | The Theory and Practice of Tsumego | Hinoki Press | 2013 | 9780981912141 |  |  |
 | The Theory and Practice of Tsumego | Valery Shikshin | 2013 |  | 22 EUR | [Denksportkampioen](https://www.denksportkampioen.be/store/p3238/The_Theory_And_Practice_Of_Tsumego.html) |
 | The Theory of Go | Tony Yang, Han Han | 2024 | 9798348504137 | 4.95 USD | [Amazon](https://www.amazon.com/Theory-Go-Tony-Yang-ebook/dp/B0DR9TW51C) |
 | The Thirty-Six Stratagems | Junfu Dai | 2024 |  | 21.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=3) |
 | The thirty-six stratagems applied to go | Hsiao-chʻun Ma, Xiaochun Ma, Ma, Xiaochun | 1996 | 9780964184770 | 20 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=20) |
-| The Thirty-Six Stratagems: Tactics and Strategies in the Game of Go | Junfu Dai | 2024 | 9783987940002 | 19.9 EUR | [Brett und Stein Verlag (sumupstore)](https://brett-und-stein-verlag.sumupstore.com/kategorie/englische-bucher) |
+| The Thirty-Six Stratagems: Tactics and Strategies in the Game of Go | Junfu Dai, Dai Junfu | 2024 | 9783987940002 | 19.9 EUR | [Brett und Stein Verlag (sumupstore)](https://brett-und-stein-verlag.sumupstore.com/kategorie/englische-bucher) |
 | The vital points of go | Takagawa, Shūkaku, Takagawa, Shukaku | 1958 |  |  |  |
 | The Way of Creating a Thick and Strong Game | Naoki Hane | 2008 |  | 24.04 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-way-of-creating-a-thick-and-strong-game.html) |
 | The Way to Go | Karl Baker | 2008 |  |  |  |
@@ -884,6 +918,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | The Workshop Lectures, Volume 2 | Yilun Yang |  |  |  |  |
 | The Workshop Lectures, Volume 4 & More | Yilun Yang |  |  |  |  |
 | The Young Chinese Masters - Volume 1 | Yuan Zhou | 2015 |  | 19.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/the-young-chinese-masters-volume-1.html) |
+| Think Like a Pro PAE | Youngsun Yoon | 2006 | 9788990079428 |  |  |
 | Think Like a Pro, Vol. 2: PAE | Youngson Yoon | 2006 |  | 17.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=6) |
 | Think Like a Pro: Haengma (Korean Style of Baduk) | Youngsun Yoon | 2006 | 9788990079350 |  |  |
 | Thirty-Eight Basic Joseki | Kiyoshi Kosugi, James Davies | 1975 |  | 17.95 USD | [Minotavros Books, ABAC ILAB](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/) |
@@ -893,7 +928,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Top European Players Training | Catalin Taranu | 2010 |  | 13.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=13) |
 | Top Pro Go Games Fully Explained: With Discussion of the Impact of AI Programs | Yuan Zhou | 2020 | 9798672387918 | 17.85 USD | [Amazon](https://www.amazon.com/Top-Pro-Games-Fully-Explained/dp/B08FTCLCWT) |
 | Tournament Go | John Power | 1996 |  | 23 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html?p=3) |
-| Tournament Go 1992 | John Power |  |  | 30 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
+| Tournament Go 1992 | John Power |  |  | 25 USD | [Kiseido (archived price list)](http://www.yk.rim.or.jp/~kiseido/go_books.htm) |
 | Traditional art of baduk | Kyong Sik Song | 2003 |  |  |  |
 | Train like a pro 1 | Kim Sung-Rae | 2005 | 9788990079268 |  |  |
 | Train like a pro, set of 2 volumes plus answer book | Sung-Rae Kim | 2005 |  | 35 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/oromedia.html) |
@@ -907,7 +942,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Tsume-Go Strategy 2: Learn to Recognize Vital Points in Go Problems - Side Patterns | Thomas Redecker |  |  |  |  |
 | Tsumego - The Theory and Practice - Vol. 1 | Valery Shikshin | 2013 |  | 24.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/tsumego-the-theory-and-practice-vol-1.html) |
 | Typical Mistake | Youngson Yoon, Young Sun Yoon | 2024 |  | 9.99 USD | [Amazon.com (Kindle)](https://www.amazon.com/Typical-Mistake-Young-Sun-Yoon-ebook/dp/B0DC6P5XKW) |
-| Understanding Dan Level Play |  |  |  | 13.0 USD | [Hoyle's of Oxford](https://hoylesoxford.com/collections/go-books) |
+| Understanding Dan Level Play | Yuan Zhou | 2010 |  | 7.99 USD | [Go Books SmartGo (gobooks.com)](https://gobooks.com/books.pdf) |
 | Understanding Dan Level Play: A Korea Prime Minister's Cup Journal | Yuan Zhou |  |  |  |  |
 | Understanding Pro Games | Yuan Zhou | 2011 |  | 4.99 USD | [SmartGo Go Books](https://gobooks.com/books-by-author.html) |
 | Unfinished Symphony: Go Seigen's ten-game match with Karigane Junichi | John Fairbairn |  |  |  |  |
@@ -921,7 +956,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Weird and Wonderful |  |  |  | 27.0 USD | [Hoyle's of Oxford](https://hoylesoxford.com/collections/go-books) |
 | Weird and Wonderful - Volume 1 (K94) | Kim Ouweleen, Peter Brouwer | 2021 |  | 26.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go/weird-and-wonderful-volume-1-k94.html) |
 | Weird and Wonderful, Vol. 1: Extraordinary Moves by Professional Go Players | Kim Ouweleen, Peter Brouwer | 2021 | 9784906574940 | 24.64 USD | [Amazon](https://www.amazon.com/Weird-Wonderful-Extraordinary-Professional-Players/dp/4906574947) |
-| Weird and Wonderful, Vol. 2 | Kim Ouweleen | 2025 |  | 26.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/books-media/go.html) |
+| Weird and Wonderful, Vol. 2 | Kim Ouweleen | 2025 |  | 30 USD | [Kiseido Publishing](https://kiseidopublishing.com/book-details/) |
 | Weird and Wonderful, Volume 2: Unusual Opening Patterns and Techniques through the Eyes of AI | Kim Ouweleen, Peter Brouwer | 2025 | 9784906574957 | 30 USD | [Amazon](https://www.amazon.com/Weird-Wonderful-Unusual-Patterns-Techniques/dp/4906574955) |
 | What's your rating? | Naoki Miyamoto | 1975 |  | 12 USD | [Book Booth](https://www.abebooks.com/book-search/publisher/ishi-press-tokyo/) |
 | Whole Board Living Tesujis | Chatterjee Sangit, Huiren Yang, Sangit Chatterjee | 2004 |  | 18.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yutopian.html?p=2) |
@@ -941,14 +976,14 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | Yilun Yang's Go Puzzles - Volume 1 | Yilun Yang, YiLun Yang | 2001 |  | 9.95 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yilun-yang-s-go-puzzles-volume-1.html) |
 | Yilun Yang's Go Puzzles - Volume 2 | Yilun Yang, YiLun Yang | 2001 |  | 9.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/yilun-yang-s-go-puzzles-volume-2.html) |
 | You won't get dumber while thinking, 12-14 kyu | Mateusz Surma | 2018 | 9788395030024 | 10.5 EUR | [Schaakengo / Niggemann](https://www.niggemann.com/en/life-death-problems-with-answers-for-12-14-kyu.html) |
-| You won't get dumber while thinking: Life & death problems with answers for 15-17 kyu | Surma, Mateusz | 2018 | 9798433755727 |  |  |
+| You won't get dumber while thinking: Life & death problems with answers for 15-17 kyu | Surma, Mateusz, Unknown | 2018 | 9798433755727 | 17.49 USD | [Amazon.com](https://www.amazon.com/Death-Problems-15-17-Dumber-Thinking/dp/B09VH798B6) |
 | You won't get dumber while thinking: Life & death problems with answers for 3 kyu | Surma, Mateusz | 2018 | 9798433874367 |  |  |
 | You won't get dumber while thinking: Life & death problems with answers for 8-9 kyu | Surma, Mateusz | 2018 | 9798433796744 |  |  |
 | Yutopian Book Pack (34 volumes, Yutopian/Kiseido back stock) |  |  |  | 35 USD | [American Go Foundation (AGF store)](https://www.agfgo.org/more/store) |
 | Zone Press Park | O Meien | 2007 |  | 24.5 EUR | [Schachversand Niggemann](https://www.niggemann.com/en/zone-press-park.html) |
 | 【GO】The 3-3point Joseki: Do you know the standard moves? | Tarou Usami |  |  |  |  |
 
-## Other languages (4074)
+## Other languages (4075)
 
 | Title | Author(s) | Year | ISBN | Lowest price | Where |
 |---|---|---|---|---|---|
@@ -4988,6 +5023,7 @@ Listed below: the 5009 books relevant to playing Go. 405 others (fiction, histor
 | 韓国棋院囲碁ドリル決定版. 8(囲碁中級編 1) (Japanese) | 韓國棋院 | 2008 | 9784873652283 |  |  |
 | 韓国棋院囲碁ドリル決定版. 9(囲碁中級編 2) (Japanese) | 韓國棋院 | 2008 | 9784873652290 |  |  |
 | 風と刻 (Japanese) | 橋本宇太郎 | 1993 | 9784879841391 |  |  |
+| 風と刻 橋本宇太郎詰碁名作選 (Kaze to Toki: Hashimoto Utaro Tsumego Masterpieces) vol. 1-3 (Japanese) | Utaro Hashimoto | 1993 |  | 20000 JPY | [Hanashima Shoten via Kosho.or.jp](https://www.kosho.or.jp/products/detail.php?product_id=620149137) |
 | 飛翔の譜 (Japanese) | 小林光一 | 2012 | 9784839944490 |  |  |
 | 马晓春对局选 (Chinese) | 晓军 | 1997 | 9787500913603 |  |  |
 | 高尾紳路 不惑の出発 (Japanese) | 高尾紳路 | 2017 | 9784818206618 |  |  |
