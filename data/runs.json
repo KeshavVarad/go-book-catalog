@@ -680,5 +680,101 @@
     "new_leads": 0
    }
   ]
+ },
+ {
+  "finished": "2026-12-30T14:44:26Z",
+  "github_run_id": "52767928912",
+  "model": "anthropic/claude-haiku-5.5",
+  "budget_usd": 1.0,
+  "harvest": false,
+  "spent_usd": 0.7147,
+  "llm_calls": 174,
+  "searches": 54,
+  "minutes": 17.5,
+  "catalog": {
+   "books": 5524,
+   "with_offers": 929,
+   "with_price": 788,
+   "relevant_to_play": 5103
+  },
+  "leads_queue": {
+   "partial": 7,
+   "done": 8,
+   "open": 128
+  },
+  "leads_worked": [
+   {
+    "lead": "L439b8208c7",
+    "status": "partial",
+    "summary": "Kiseido book-details page could not be re-read after the first few chunks (tool returned 'already processed' for most offsets), so full descriptions were not extracted from it. Recorded from search snippets and retailer pages: Mastering the Basics vol 1 (501 Opening Problems, K71, Kiseido list US$27; Niggemann, Hebsacker, Jeux du Monde prices), vol 2 (1001 Life-and-Death Problems, K72, multiple retailer prices), vol 3 (Making Good Shape, K73, US$27 list), vol 4 (501 Tesuji Problems, K74, multiple prices); The Basics of Life and Death (Road Map to Shodan 3, K84, several prices); Life and Death (Elementary Go Series vol 4, K13, James Davies, prices). Note: 'Life and Death Problems vol 3' in the lead does not match a separate Kiseido title; the closest is The Basics of Life and Death (K84). Remaining: K75-K88 (vols 5-12 and Road Map to Shodan), Elementary Go Series K10-K16 other volumes, Graded Go Problems K61-K67; queued as leads.",
+    "added": 0,
+    "merged": 6,
+    "offers_added": 26,
+    "new_leads": 2
+   },
+   {
+    "lead": "L98f84a85c9",
+    "status": "partial",
+    "summary": "The AGA Annotated Bibliography could not be read. The www.usgo-archive.org and usgo-archive.org hosts fail with SSL hostname-mismatch errors, http:// returns 404, usgo.org returns 403, and the Wayback Machine and r.jina.ai timed out or were blocked. A search snippet confirmed the page exists, but its full list was not reachable. As a substitute I used David Carlton's gobooks.info \"by Difficulty\" bibliography and recorded 28 English Go books from its first chunk (authors and series only; no prices, ISBNs were merged where the catalog already had them). Still to do: the AGA list itself (retry via a cache or mirror), plus the rest of the gobooks.info subject, publisher and difficulty pages. Two follow-up leads are queued.",
+    "added": 0,
+    "merged": 25,
+    "offers_added": 0,
+    "new_leads": 2
+   },
+   {
+    "lead": "Laed482fc91",
+    "status": "partial",
+    "summary": "Covered the Hinoki Press titles from Niggemann's English and German listings plus e-go.pl. Recorded 5 books: Shikshin, Theory and Practice Vol. 1 (Tsumego), Vol. 2 (Semeai, ISBN 9780981912158, used copy $32.95 on AbeBooks), Vol. 3 (Shapes, ISBN 9780981912165) and Vol. 4 (Analysis, ISBN 9780981912172), plus Maeda's The Best of Kido: The Ins and Outs of Life and Death (ISBN 9780981912134). Niggemann lists all Shikshin volumes and Maeda as sold out/discontinued. e-go.pl lists Maeda in stock at PLN 109. Gaps: the Tsumego Vol. 1 ISBN is not confirmed, and the Oromedia brand listing and Schaakengo Hinoki stock were not recorded. Some earlier add_books offers (AbeBooks and bookbot refs for Shapes and Analysis) were not verified against pages I read. Follow-up leads are queued.",
+    "added": 2,
+    "merged": 3,
+    "offers_added": 3,
+    "new_leads": 4
+   },
+   {
+    "lead": "L42b5c95546",
+    "status": "partial",
+    "summary": "Partial and needs review. I read the BGA publisher-code booklist (britgo.org/booklist/code) only from the middle and late chunks (offsets 12000 and 24000). The first chunk was never visible to me, so I could not verify the top of the list. About 100 records were added: AlphaGo/Amazon-coded titles, beginner classics, Board N'Stones \"Black to Play!\" volumes, Kiseido K-series, and Yutopian Y-series (Y27–Y51, ZEPT, YGS, YPW). Problems to fix: (1) Some early records were filled from memory rather than page text, including several years, publishers (e.g. \"Amazon (BGA code AM)\" as a publisher), and authors such as Korschelt, Smith, Ishida, and Ishi. Treat those as unverified. (2) The six \"Black to Play!\" volumes were merged into one catalog record and need separate entries. (3) I made no Amazon/AbeBooks price checks, so no offers were recorded. Follow-up leads are queued to re-read the list from the top and to do the price checks.",
+    "added": 17,
+    "merged": 83,
+    "offers_added": 0,
+    "new_leads": 2
+   },
+   {
+    "lead": "L43c729b478",
+    "status": "partial",
+    "summary": "Verified Ranka Yearbook issues available via intergofed.org uploads: 1989, 1992, 1993, 1994, 1995, 1996 and 1998 (No. 14), all free PDFs. Recorded these 7 as merged records with free-PDF offers. The \"1986\" upload is actually the 1988 volume per my reading of the directory (not verified in this session). Not verified in this session: 1985, 1986, 1987, 1990, 1991, 1997, 1999-2024 issues. The intergofed directory index was blocked on re-fetch; the HTTPS mirror failed on an SSL error. gobooks.info (ranka.html) confirms the series spans 1985-current but lists no ISBNs. No Kiseido printed Ranka editions with ISBNs were found; Kiseido publishes Go World and Kido yearbooks, not Ranka. Leads queued for the 1999-2024 gap and British Go/Kiseido checks.",
+    "added": 0,
+    "merged": 7,
+    "offers_added": 7,
+    "new_leads": 2
+   },
+   {
+    "lead": "L5537b07be2",
+    "status": "done",
+    "summary": "Worked the Kiseido English go book list (go-books/, go_books.htm, book-details page, IP101.htm). Recorded about 50 Kiseido titles with US$ prices, Kiseido codes (K-numbers) and descriptions, covering rules, Elementary Go Series, Graded Go Problems (beginner and dan), Mastering the Basics, Road Map to Shodan, Get Strong at Go, joseki dictionaries, AI-era books (Fuseki/Joseki Revolution, Weird and Wonderful), Lee Sedol–Gu Li 2014 match, Invincible (Shusaku), Essential Go Proverbs and Japanese Prints. Caveats: the book-details page is long and was read in chunks, so a few titles may have been missed; the offers show Kiseido's own prices with availability unknown; no ISBNs were on the pages except a few from the catalog merge (e.g., 9784906574797, 9784906574803, 9784906574872, 9784906574889). Honorary Kisei is Hebsacker, not Kiseido. Leads queued for Modern Master Games volumes and other sellers.",
+    "added": 4,
+    "merged": 62,
+    "offers_added": 16,
+    "new_leads": 3
+   },
+   {
+    "lead": "Laa6181ffa5",
+    "status": "partial",
+    "summary": "Lead partly covered. The AGA classified page for item 119520 (Go World & Go Review collections) returned 403 and its cached copy showed only the title, so no priced offers were found there. Recorded priced offers from other sources: the American Go Foundation store (agfgo.org/more/store) for Go World back issues ($1–3 each), the Yutopian 34-volume book pack ($35) and Cho Chikun's Go: A Complete Introduction ($5). Also recorded an archived 2005 AGA classified (Bill Saltman, ~100 AGJ issues from 1974 for $100, availability unknown) and one eBay UK AGJ issue (Vol 10 No 6, £39.15, out of stock). The Harry Fearnley list has AGJ vols 1–28 but no prices, and the Way of Go shop was unreachable. Leads queued for the Way of Go shop and for current AGJ/Go Review pricing.",
+    "added": 1,
+    "merged": 4,
+    "offers_added": 5,
+    "new_leads": 2
+   },
+   {
+    "lead": "L5bbaa78d9e",
+    "status": "partial",
+    "summary": "Lead L5bbaa78d9e (Amazon pages for Kiseido Get Strong at Go and Elementary Go titles).\n\nAmazon.com product pages were fetched for Get Strong at Attacking, Life and Death, Joseki 1, 2, 3, The Endgame (Get Strong), Life and Death (Elementary Vol 4), and Tesuji. The cached page text did not show prices or used-offer prices, so the Amazon \"Buy New\" and used-seller entries are recorded with availability unknown. Prices were taken from Amazon search-result snippets (e.g. Attacking $29.95, Joseki 3 $22.75, Life and Death $24.77, Elementary Life and Death $22.48, Elementary Endgame $23.10, Elementary In the Beginning $24.85, 38 Basic Josekis $20.22, Attack and Defense $24.95). Cross-checked offers from Hoyle's, Niggemann, Bookshop.org, World of Books, Jeux du Monde, Hebsacker and AbeBooks were also recorded where seen.\n\nRecords added (about 12 books, merged into the catalog): Get Strong at Attacking, Life and Death, Joseki 1/2/3, The Endgame (Get Strong), Elementary Go Life and Death, Tesuji, In the Beginning, 38 Basic Josekis, Attack and Defense, and The Endgame (Elementary Vol 6).\n\nCaveats: Amazon used-listing prices were not verifiable from cached pages. Some ISBN and edition details conflict between sources (for example Niggemann's 1996 edition of Life and Death and the 1995 Tesuji), and these are noted in the records. Kiseido's own product pages gave no usable text.\n\nRemaining: Elementary Go Series volumes 3-5 and 7 (Amazon pages for used prices), Get Strong at Go volumes 4-9 and the Get Strong Endgame/Joseki pages with live Amazon prices, and Amazon's live used-offer prices in a browser-rendered session.",
+    "added": 0,
+    "merged": 17,
+    "offers_added": 25,
+    "new_leads": 0
+   }
+  ]
  }
 ]
