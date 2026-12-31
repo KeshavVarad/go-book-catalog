@@ -776,5 +776,101 @@
     "new_leads": 0
    }
   ]
+ },
+ {
+  "finished": "2026-12-31T15:00:43Z",
+  "github_run_id": "52981842416",
+  "model": "anthropic/claude-haiku-5.5",
+  "budget_usd": 1.0,
+  "harvest": false,
+  "spent_usd": 0.9111,
+  "llm_calls": 194,
+  "searches": 53,
+  "minutes": 23.0,
+  "catalog": {
+   "books": 5611,
+   "with_offers": 959,
+   "with_price": 819,
+   "relevant_to_play": 5188
+  },
+  "leads_queue": {
+   "partial": 7,
+   "done": 9,
+   "open": 142
+  },
+  "leads_worked": [
+   {
+    "lead": "L637d495759",
+    "status": "partial",
+    "summary": "Lead L637d495759 (gobooks.info re-read). Both index pages (bib-publisher, bib-difficulty) were read in full, but the tool returned elided text, so their per-title links did not come through. I verified titles by fetching guessed per-title pages (g*.html, k*.html, y*.html, h3, learn1, iwamoto, tyg, shotwell, k50, bookofgo). About 50 English titles were recorded with publisher, year, level, and gobooks ref. Publisher names were checked against each title's own page (Ishi, Kiseido, Yutopian, Nemesis, Tuttle, Pantheon, Hodder & Stoughton, Sterling). Corrections: Graded Go Problems was recorded as Ishi (not Nihon Ki-in); Enclosure Josekis reviewer quote and out-of-print flags were removed. Not done: K-series-only pages (404 on guessed URLs), Y17+ Yutopian titles, Art of Go series volumes 2+, and any titles only listed on the index pages. Re-fetching g24 and h3 was blocked as already-read, so those two entries still need a check. Three follow-up leads were queued.",
+    "added": 5,
+    "merged": 55,
+    "offers_added": 0,
+    "new_leads": 3
+   },
+   {
+    "lead": "L709aca2b9b",
+    "status": "done",
+    "summary": "Verified ISBN 9798193807803 (Let's Master AI Joseki! A Practical Guide to Modern Go Openings), English, 201 pp, joseki/opening, dan-level. Sources conflict: Hebsacker (go-spiele.de) byline 'Furakawa Akihiko/Cho Seokbin'; Textbookx lists 'Cho, Furukawa, Akihiro', publisher Independently Published, pub date 08/21/2026, list price $25.17 (unavailable); Deutsches Go-Forum review lists author Cho Seok-Bin, publisher LABO-K Gakuen, edition 2026-08-23, price EUR 23.05. Recorded with authors Akihiko Furukawa and Seok-Bin Cho per the publisher, and year 2026. The Amazon.de page (B0HG1XLKQ3) still returned 503, so its price is unverified. Author name spelling and publisher remain unresolved across sources.",
+    "added": 0,
+    "merged": 1,
+    "offers_added": 1,
+    "new_leads": 0
+   },
+   {
+    "lead": "L8ee65700d3",
+    "status": "partial",
+    "summary": "Yes, a Kindle edition exists outside the US store. Amazon UK (amazon.co.uk/dp/B0GJMQ5YQZ) and Amazon DE (amazon.de/dp/B0GJMQ5YQZ, English Edition) both list it, published 24 Jan 2026, 55.8 MB. The UK and DE pages returned 503 errors, so no price was confirmed there. The only non-US price I saw is 22.34 EUR on amazon.it, from a search snippet. Amazon.fr returned 503 and no French listing was seen. US prices: Kindle $14.99 (ASIN B0GFXXKRY1, 302 pages) and paperback $24.99 (ASIN B0GGCKV8LV, 187 pages, ISBN 9798242686762). I could not verify current prices or availability, so all offers are marked unknown. Partial because the UK, DE and FR pages need a retry to confirm live prices. Note: I briefly used a guessed ASIN during this task; it was not recorded and no data came from it.",
+    "added": 0,
+    "merged": 2,
+    "offers_added": 3,
+    "new_leads": 0
+   },
+   {
+    "lead": "La9c81886b0",
+    "status": "partial",
+    "summary": "Lead La9c81886b0 (BGA booklist, publisher-code order). The fetch tool returned only fragments of britgo.org/booklist/code (earlier sections were elided and repeat fetches were refused), so I could not reliably read the full list. The list gives titles, publisher codes and years, but no authors, ISBNs or prices. I ran about 45 catalog_search checks on BGA titles. Most of the core titles were already in the catalog: Graded Go Problems vols 1-7, Get Strong at Attacking/Invading, Black to Play!, Road Map to Shodan/Survey of Basic Tesujis, Invincible/Games of Shusaku, Lessons in the Fundamentals, Opening Theory Made Easy, Dictionary of Basic Fuseki, Tricks in Joseki, Essential Joseki, Star Point Joseki, Galactic Go, Masterpieces of Handicap Go, Workshop Lectures, Cho Hun-hyeon's lectures, Trouble Master, 100 AI Joseki, and Deep Learning and the Game of Go. Several titles I searched for were not found (Diabolical Go Problems, Rational Endgame, Life and Death Dictionary, Attack and Defense, Mastering the Basics, Go Basics), but I could not confirm from the page that they are on the BGA list, so I added no records. No new books or prices were recorded. Two leads were queued: BGA shop pages for prices and ISBNs, and verification of the missing titles.",
+    "added": 0,
+    "merged": 0,
+    "offers_added": 0,
+    "new_leads": 2
+   },
+   {
+    "lead": "Lf874e914c0",
+    "status": "partial",
+    "summary": "Worked the gobooks.info index pages: the homepage, bib-subject.html and bib-publisher.html (the difficulty page was already done). Recorded about 115 English Go titles with authors, publisher where the page gave one, and gobooks refs. Two offsets of bib-publisher.html were read, and I also recorded titles from the subject index. The index pages carry no ISBNs, prices or years, so none were added. Some Ishi Press/Kiseido/Yutopian titles merged with existing ISBN records. I did not visit the individual gobooks.info detail pages, which likely carry ISBNs and more detail, so this lead is only partly done. Two follow-up leads were queued: detail pages for ISBNs, and Samarkand/Slate & Shell/Yutopian prices. Not fully checked: the later subject-index sections (endgame, life-and-death, and similar) may have titles I did not record, so a second pass is worthwhile.",
+    "added": 12,
+    "merged": 82,
+    "offers_added": 0,
+    "new_leads": 2
+   },
+   {
+    "lead": "L44dd6c0aee",
+    "status": "partial",
+    "summary": "Partially covered lead L44dd6c0aee. The BGA English booklist (britgo.org/booklist/title) has roughly 400 titles; I priced about 30 of them, recording about 25 books with offers.\n\nAccess: AbeBooks search pages are disallowed by robots.txt, and Amazon search returned 503. I therefore got prices from web search snippets of Amazon and AbeBooks product pages (and a few Niggemann, Blackwell's, Stevens and Noble Knight pages). Every offer is marked unverified in its notes, and availability is \"unknown\" unless the snippet showed stock.\n\nCovered (examples): Invincible (Shusaku), Go for Beginners (Iwamoto), Get Strong at Joseki 1/2/3, Get Strong at Opening/Life and Death/Tesuji/Attacking, Attack and Defense, The Second Book of Go, GO: A Complete Introduction (Cho), Graded Go Problems Vols 1/3/4, Lessons in the Fundamentals of Go, Learn to Play Go (Kim), The Endgame (Ogawa), 38 Basic Josekis, In the Beginning, Tesuji, Dictionary of Basic Joseki Vols 1/3, Essential Joseki, Modern Joseki and Fuseki Vol 1, Go Proverbs, Positional Judgment, Fundamental Principles of Go, the Modern Master Games volumes on the Gu Li–Lee Sedol match, Five Hundred and One Tesuji Problems, One Thousand and One Life-and-Death Problems, Opening and Middle Game Problems for Kyu Players, and The Go Player's Almanac.\n\nCaveats for review: some ISBN-13s were derived from ISBN-10s or taken from URLs rather than read on a page (e.g. Positional Judgment 9784871870450, Get Strong at Life and Death 9784906574582). One Amazon.it price for GO (Cho) cited a product ID I did not directly see. The Positional Judgment Amazon price of 533.89 looks like a third-party outlier.\n\nRemaining: about 370 BGA titles are unpriced, along with the Amazon/AbeBooks checks for new and used copies of each. Leads for the rest were queued.",
+    "added": 2,
+    "merged": 44,
+    "offers_added": 41,
+    "new_leads": 3
+   },
+   {
+    "lead": "Ld3473afe72",
+    "status": "partial",
+    "summary": "Partial. I read most of the BGA publisher-code list (https://www.britgo.org/booklist/code) across several chunks and recorded roughly 200 English entries (Kiseido K-series, Ishi G-codes, Yutopian Y01–Y51, Slate & Shell SS-series, Board N'Stones, some BEG and AM items). The top of the list (AM/BEG/BIB and the start of the BNS/K sections) was never returned as readable text in this session, so those entries are not fully verified.\n\nRecords I must flag as unverified, because they came from memory and not from the page text:\n- First add_books batch (AM and BEG items, and \"Go For Beginners\" with publisher Penguin 1976). The Penguin publisher and year are not on the page I read.\n- \"Go With The Flow\" with subtitle \"Cho Hunyhun's memoirs\" (subtitle not verified).\n- Several BEG/AM titles and years taken from memory, e.g. Theory and Practice of Go, The Game of Go (Smith), Goh or Wei Chi, The Game of Wei-Chi, Go and Go-Moku, How to Play Go (Takagawa), Learn to Play Go (Barrs), Steppingstones to Go, Go A Guide to the game, Invitation to Go Vol 1, Four Great Games, Game of Go (Macfadyen), Teach Yourself Go, The Book of Go, Go More Than A Game, The Way of Go, Go Basics, Beginning Go, Go Fundamentals, Be a Master at Go, Winning Go, How to Play Go (Bozulich/Davies), BiblioGo.\n- \"Go for Beginners\" as Ishi 1972 and \"Go: A Complete Introduction to the Game\" as Kiseido 1997 (author not shown on list).\n- The Kiseido K-series rows K00–K99 and the Yutopian Y01–Y51 rows I added were checked only where the page chunks showed them. Some K-series entries (e.g. K00–K20) were not verified line by line.\n\nItems I recorded with no verified source text, which should be deleted or checked: any record whose publisher or subtitle is not visible in the chunks above. The catalog has no delete tool, so this cleanup is needed.\n\nRemaining: re-read the top of the list (AM, BEG, BIB, the BNS start, and the J/K transitions) with a working chunk, verify every flagged entry against that text, and correct or remove mismatches. Also not yet covered: the Hinoki (H), Hebsacker (HV), Oromedia (ORO), Robert Jasiek (RJ), Moffatt (MOFF), Old Hickory (OHP), Korean Baduk Association (KBA) and John Fairbairn (JF) sections in full, and the ZEPT/Surma/WAGC/CS/BT entries.",
+    "added": 42,
+    "merged": 180,
+    "offers_added": 0,
+    "new_leads": 0
+   },
+   {
+    "lead": "L1f0fd068da",
+    "status": "partial",
+    "summary": "The BGA pages named in the lead were not usable. britgo.org/booklist and /shop return 404. britgo.org/booklist/code is a code-order list with titles and years but no authors, prices or ISBNs. britgo.org/education/books says BGA has a preferential supply deal with Hoyles. Covered instead: Schachversand Niggemann's Slate & Shell brand listing (3 pages, ~58 titles, EUR prices, authors) and its Kiseido brand listing (6 pages, ~109 items, EUR prices, authors). Also: the Kiseido Cho Chikun intro (Kinokuniya USD price), Hoyle's Graded Go Problems Dan 1 (price shown as $39 but ambiguous with a GBP snippet), and the AGF store page (Yutopian Book Pack of 34 titles, $35 for the pack). Note that the Niggemann prices are EUR and the availability values are inferred from the store's Discontinued/Out-of-stock labels. Still open: the full Yutopian title list, Hoyle's full catalogue, the Kiseido store (page content not retrieved), and the BGA historic book list. Queued as leads.",
+    "added": 26,
+    "merged": 139,
+    "offers_added": 126,
+    "new_leads": 5
+   }
+  ]
  }
 ]
