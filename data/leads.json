@@ -195,17 +195,17 @@
   "priority": 16,
   "kind": "marketplace",
   "origin": "seed",
-  "status": "open",
+  "status": "partial",
   "added": "2026-12-22",
-  "attempts": 2,
-  "summary": "AbeBooks Kiseido publisher listing read through page 22 (end of listing; earlier pages 3-4 duplicate issue resolved by re-fetching). Ishi Press Tokyo listing pages 1-2 read. Recorded roughly 60 Go book records with used/new AbeBooks offers (seller, price, currency, condition, notes). Caveats: (1) Prices came from AbeBooks listing pages and should be re-verified; several listings show shipping-inclusive notes or print-on-demand. (2) ISBN 9784906574575 (Get Strong at Endgame) was merged into isbn-9784871870559, which is Get Strong at Invading; this merge is wrong and needs fixing. (3) Non-Go items slipped in and need removing: Shogi for Beginners (9784906574971) and Flank Openings (chess, 9784871878456). (4) Life and Death (Elementary Go Series) carries a 'spa' language flag from a listing that is probably wrong. (5) Rob the Book Man's £69 offer for Graded Go Problems Vol. 1 was not re-verified and is not recorded. Not covered: Ishi Press listing pages 3+, Ishi Press Archives reprint listings, Japanese-title listings, BookFinder, and a full eBay sweep. Queued leads for these.",
-  "last_run": "2026-12-26",
+  "attempts": 3,
+  "summary": "Picked up the AbeBooks lead. Read Ishi Press Tokyo listing page 3 (page 4 is unrelated filler, so that listing ends at 3) and recorded 9 new Go books with used offers (Elementary Go Series, Breakthrough to Shodan, Kato's Attack and Kill, Power of the Star-Point, Direction of Play, and others). Read the Ishi Press Archives listing (15 results) and recorded 8 reprint records with offers from 2015 Ishi Press Archives editions (The Great Joseki Debates, All About Thickness, All About Life and Death Vol. 2, The 3-3 Point, and others). Checked flagged items: Shogi for Beginners and Flank Openings no longer appear in the catalog. Life and Death now shows language eng. Not fixed: the Get Strong ISBN merge (9784871870559 holds Endgame offers). I could not verify which ISBN belongs to Endgame, so I left it and queued a fix. Prices were taken from listing pages and are unverified against individual seller pages. Still open: BookFinder, a full eBay sweep, Japanese-title listings, and the Get Strong fix (queued).",
+  "last_run": "2027-01-02",
   "result": {
-   "added": 9,
-   "merged": 168,
-   "offers_added": 221,
-   "new_leads": 3,
-   "tool_calls": 62
+   "added": 2,
+   "merged": 19,
+   "offers_added": 30,
+   "new_leads": 4,
+   "tool_calls": 18
   }
  },
  {
@@ -214,17 +214,17 @@
   "priority": 18,
   "kind": "self-published",
   "origin": "seed",
-  "status": "open",
+  "status": "partial",
   "added": "2026-12-22",
-  "attempts": 2,
-  "summary": "Re-covered the self-published/POD English Go lead. Added ~25 new or enriched records: Neil Moffatt (Games of Go, Learn Go, More Go by Example), Jonathan Prevost (Improving at Go, French edition), Charles Matthews & Seong-June Kim (Shape Up!), Fujisawa Shuko (Dictionary of Basic Tesuji vols 1-2), Mateusz Surma (Life & Death series, Shapes of Mind), Dwyrin/Ria van Mort (Learning Go books 1-2), Antti Törmänen (Rational Endgame, Invisible, Gokyo Shumyo via Hebsacker/Gumroad), Jonathan Hop (So You Want to Play Go Levels 1-4), Elliot Brandt (Go Uncovered 1-2), Janice Kim (Vital Endgame), Inseong Hwang (Trouble Master 1-2), Tony Yang (The Theory of Go), Michael Redmond (Patterns of the Sanrensei; Moot, unverified), Fan Hui (French Le Go pas à pas tome 3, L'Âme du go), plus assorted Amazon KDP beginner books. Not found as English self-published books: Nick Sibicky (Patreon only), BenKyo, Go Magic; Redmond's Lulu spotlight page gives no text. Most Amazon prices come from search snippets, so availability is largely unknown. Remaining: Eikaiwa Gumroad storefront content was not fully readable (only index snippets); Lulu search by Go keyword and KDP long-tail Go titles not exhausted; Go Uncovered series and Mateusz Surma's full catalog on Amazon could be verified further.",
-  "last_run": "2026-12-27",
+  "attempts": 3,
+  "summary": "Worked the self-published/POD English Go lead across Lulu, Amazon KDP, Gumroad and Leanpub. Added about 35 new or enriched records: Lulu titles (Jonathan Hop's So You Want to Play Go Levels 1-4, Bonnie & Gary Huang, Oliver Richman, Bruno Curfs, Robert Wescott, Finding Seki magazine, Kifu forms); Amazon KDP titles (Mateusz Surma's Life & Death 4-20 kyu series and Shapes of Mind, Elliot Brandt's Go Uncovered 1-3, Dwyrin/Ria van Mort's Learning Go books, Cade Hill, Hisahiro Yoshizaki's YOSE SIZE LIST and Ladder Joseki, Trouble Master, Let's Study GO!, Let's Master AI Joseki, The Theory of Go, Marcolino's My First Book of Go Exercises, and others); Eikaiwa/Törmänen Gumroad and Hebsacker titles (Rational Endgame, Invisible, Gokyo Shumyo); and the Kiseido Go World archive on Gumroad. Leanpub has no Go-game books (only Go-language titles). Nick Sibicky, BenKyo and Go Magic were not found as English self-published books. Most Amazon prices come from search snippets and are marked unknown availability. Still open: the Lulu spotlight pages give no text, Go Uncovered and Surma's full Amazon catalogue need verification, and the Eikaiwa storefront was only partly readable. Queued these as follow-up leads.",
+  "last_run": "2027-01-02",
   "result": {
-   "added": 14,
-   "merged": 57,
-   "offers_added": 70,
-   "new_leads": 0,
-   "tool_calls": 65
+   "added": 16,
+   "merged": 51,
+   "offers_added": 68,
+   "new_leads": 4,
+   "tool_calls": 38
   }
  },
  {
@@ -233,17 +233,17 @@
   "priority": 18,
   "kind": "ebooks",
   "origin": "seed",
-  "status": "open",
+  "status": "partial",
   "added": "2026-12-22",
-  "attempts": 2,
-  "summary": "Partly done, with unverified data in the catalog. This session I could not re-read the Kiseido e-book price page or the gobooks.com author index: the tool output was elided (\"already processed\"), and a re-fetch was refused. Many per-title prices and page counts I recorded (e.g. Kano Graded Problems $6.99 vs $9.99, Elementary Go Series $9.99, Fujisawa Shuko $14.99, Shusaku $19.99, and the pages for the Bozulich/van Zeijst titles) therefore come from the previous attempt's notes or from text I could not re-check. Treat them as unverified until someone re-reads kiseidopublishing.com/e-books/ and gobooks.com/books-by-author.html.\n\nErrors to fix:\n- Tesuji for Beginners: my first record gave availability \"preorder\" and I mentioned a 2026 release date. Neither appeared on a page I saw. The $14.99 price is also unconfirmed. A correction record was added, but the old \"preorder\" offer may still exist in the catalog and should be removed.\n- Five Hundred and One Opening/Tesuji Problems, Making Good Shape, All About Ko, etc.: the page counts came from the author index I could not re-read.\n- The Kiseido \"Go: A Complete Introduction\" price of $4.99 is from the same unverified page.\n- Just Enough Japanese page counts (92/244/687): the category listing I read did show these, so they are supported. Workbook 1 \"4,332 pages\" is a site error and was not recorded.\n\nVerified this session: gobooks.com home page entries for Tesuji for Beginners (380 pp, 310 problems), Tesuji for Intermediate (329 pp,",
-  "last_run": "2026-12-27",
+  "attempts": 3,
+  "summary": "Partially done. Re-read the gobooks.com author index and the Kiseido e-book page, but both fetches were partly elided, so I did not read every section and did not verify every price. Verified this session: the Kiseido code entries shown in the readable sections. Most Kiseido prices (K01, K02, K10-K16, K46-K50, K57, K58, K71-K76, K91, IP102, and the $4.99 Cho Chikun Complete Introduction) are still unverified and are marked as such in the offer notes. Recorded about 45 gobooks/SmartGo/Kiseido titles, mostly without prices, plus the Tesuji for Beginners data from the home page (380 pp., 310 problems). Not done: the \"preorder\" offer on the old Tesuji for Beginners record still needs manual removal, since my tools can only merge records. Also, the six 'Black to Play!' volumes were merged into one catalog record and need splitting. Leanpub, Kindle and Go Magic/Battsetseg were not covered; queued as leads.",
+  "last_run": "2027-01-02",
   "result": {
-   "added": 0,
-   "merged": 42,
-   "offers_added": 8,
-   "new_leads": 0,
-   "tool_calls": 22
+   "added": 5,
+   "merged": 105,
+   "offers_added": 2,
+   "new_leads": 5,
+   "tool_calls": 32
   }
  },
  {
@@ -252,17 +252,17 @@
   "priority": 20,
   "kind": "topic",
   "origin": "seed",
-  "status": "open",
+  "status": "partial",
   "added": "2026-12-22",
-  "attempts": 2,
-  "summary": "stopped: budget $0.96 used",
-  "last_run": "2026-12-27",
+  "attempts": 3,
+  "summary": "stopped: budget $0.95 used",
+  "last_run": "2027-01-02",
   "result": {
-   "added": 8,
-   "merged": 23,
-   "offers_added": 28,
+   "added": 9,
+   "merged": 61,
+   "offers_added": 34,
    "new_leads": 0,
-   "tool_calls": 12
+   "tool_calls": 35
   }
  },
  {
@@ -425,7 +425,16 @@
   "origin": "agent:Le1e0560bb7",
   "status": "open",
   "added": "2027-01-01",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Checked the hoylesoxford.com Go books collection (hoylesoxford.com/collections/go-books). Fetched 4 product pages successfully: Handicap Go, Get Strong at the Opening, Get Strong at Joseki 2, Get Strong at Joseki 3. All show USD prices only ($26.00), with no GBP price and no stock status on the page. Recorded these 4 with offers (availability unknown). Not verified: the collection listing and remaining ~18 product pages. Attempts to fetch Understanding Dan Level Play, Life and Death, Attack and Defense and Endgame returned no usable content, and the collection listing re-fetch was refused as a duplicate, so I could not confirm the total count of ~22 (my earlier \"27\" figure was unverified). Re-fetch of those pages is queued as a lead. Note: the product pages show \"Free UK delivery on orders over $50\", suggesting the site displays USD to all visitors.",
+  "last_run": "2027-01-02",
+  "result": {
+   "added": 0,
+   "merged": 4,
+   "offers_added": 4,
+   "new_leads": 1,
+   "tool_calls": 16
+  }
  },
  {
   "id": "L42b5c95546",
@@ -577,6 +586,25 @@
    "offers_added": 25,
    "new_leads": 0,
    "tool_calls": 28
+  }
+ },
+ {
+  "id": "L5de349f781",
+  "text": "Match British Go Association booklist (britgo.org/booklist/title) titles to sellers for in-print status and prices, starting with Kiseido (K-code) titles via kiseidopublishing.com product pages (page text not readable from the index; try individual product URLs), Yutopian/Slate and Shell (SSxx codes), Robert Jasiek (RJ), Hinoki, Baduktopia/BNS and Hebsacker (HV) shops.",
+  "priority": 25,
+  "kind": "agent",
+  "origin": "agent:Ldbc200aef5",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 1,
+  "summary": "Lead L5de349f781 (BGA booklist matched to sellers) is only partly done. Covered: Kiseido book-details page (most K-code titles with USD prices, all marked in stock); Niggemann brand pages for Yutopian (pages 1-3), Slate & Shell (pages 1-2, mostly sold out), Hinoki (out of stock, discontinued) and Baduk Topia (3 titles, out of stock); Robert Jasiek shop (about 20 RJ titles, in stock or out of stock with EUR prices); Hebsacker pages for Go. A Complete Introduction, Lessons in the Fundamentals, Speed Baduk, Shapes of Mind, Endgame 1 and Basic Endgame Problems, Life and Death Problems 1, Joseki 1, First Fundamentals, and Invisible (HV007, 29 EUR). Not yet done: the BGA list beyond about 18k of 26k characters (R-Z titles); Hebsacker series pages beyond the sample; Baduktopia/BNS live prices for newer titles; Slate & Shell page 3. Queued these as follow-up leads.",
+  "last_run": "2027-01-02",
+  "result": {
+   "added": 12,
+   "merged": 165,
+   "offers_added": 102,
+   "new_leads": 6,
+   "tool_calls": 53
   }
  },
  {
@@ -967,7 +995,16 @@
   "origin": "agent:Le1e0560bb7",
   "status": "open",
   "added": "2027-01-01",
-  "attempts": 0
+  "attempts": 1,
+  "summary": "Worked the BGA English booklist (britgo.org/booklist/title). I read the page text for roughly the D–Z sections (offsets 6000, 12000, 18000, 24000) and recorded about 150 titles with BGA publisher codes, years and where known kind/level. Coverage gap: the A–C section (offset 0) was recorded from a first read whose output was elided, so some A–C entries may be incomplete or unverified. Prices/in-print: only 2 books were matched to sellers (Joseki Dictionary Vol. 1 and GO: A Complete Introduction), using prices seen in search results (Schachversand Niggemann, Jeux du Monde, Hebsacker, Go-shop.cz, Kinokuniya USA, Amazon). Most of the ~400 titles have no seller match yet. The Kiseido product page gave no readable text. Remaining: match the rest of the list to sellers for in-print status and prices, and re-verify the A–C section; queued as a follow-up lead.",
+  "last_run": "2027-01-02",
+  "result": {
+   "added": 27,
+   "merged": 126,
+   "offers_added": 5,
+   "new_leads": 2,
+   "tool_calls": 22
+  }
  },
  {
   "id": "Le1e0560bb7",
@@ -1077,6 +1114,16 @@
   "attempts": 0
  },
  {
+  "id": "L12f1f7618c",
+  "text": "Search Amazon KDP long-tail English Go titles (tsumego, fuseki, endgame, beginner guides, 2023-2026) by Independently published publishers and record ISBNs and prices.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L444b81c475",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "L13eeb295b4",
   "text": "Catalog Hinoki Press Go books (The Heart of Go Discovery series, Yoda, Takao, Rissei) from hinokipress or other retailer pages, with ISBNs and prices; AbeBooks publisher page only lists 4 used copies.",
   "priority": 30,
@@ -1137,6 +1184,16 @@
   "attempts": 0
  },
  {
+  "id": "L271d183a84",
+  "text": "Finish matching the British Go Association booklist (https://www.britgo.org/booklist/title) from roughly character 18000 onward (R-Z titles, plus the remaining 'Go' through 'Reductions' entries). Its codes (K-, Y-, SS-, RJ, HV, BNS, JF, AM, ORO, CS, BEG) map to sellers; look up each in-print status and price.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L5de349f781",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "L2b9dd78475",
   "text": "Check Schaakengo (schaakengo.nl) for Hinoki Press and Shikshin titles (Tsumego Vol. 1, Semeai Vol. 2, Shapes Vol. 3, Analysis Vol. 4) and record any current stock and prices. The Schaakengo life-and-death page was fetched here but no Hinoki items were recorded from it.",
   "priority": 30,
@@ -1184,6 +1241,16 @@
   "origin": "agent:Lada6366e83",
   "status": "open",
   "added": "2026-12-26",
+  "attempts": 0
+ },
+ {
+  "id": "L5027c9ceed",
+  "text": "Kiseido (kiseidopublishing.com/book-details/): the page is long (~82k chars); the pass covered K28-K97 and K00-K01 roughly, but re-check the offsets for K00-K45 legacy titles (Dictionary of Basic Joseki, Graded Go Problems Dan vols K61-K67, Tournament Go, Go Player's Almanac K40, Invincible hardback) for prices and availability.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L5de349f781",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1277,6 +1344,16 @@
   "attempts": 0
  },
  {
+  "id": "L867f463554",
+  "text": "Finish British Go Association booklist (britgo.org/booklist/title): records were added only through 'Baduk Made Fun and Easy' (alphabetically A-B). Continue from 'Banri Ikku' through 'Zone Press Park' (about 350 more titles), then match to sellers for in-print status and prices.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:Ldbc200aef5",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "L8997b21ca4",
   "text": "Catalog Go books from the Kiseido and Yutopian/AbeBooks listings with authors, ISBNs and used prices: AbeBooks author page for Yutopian Enterprises (abebooks.com/book-search/author/yutopian-enterprises/).",
   "priority": 30,
@@ -1294,6 +1371,16 @@
   "origin": "agent:L50d4af6989",
   "status": "open",
   "added": "2026-12-27",
+  "attempts": 0
+ },
+ {
+  "id": "L8c84a051c0",
+  "text": "Catalog Kiseido Digital and Hebsacker/go-spiele.de Gumroad or self-published English PDFs (Antti Törmänen, Eikaiwa Publishing storefront: Gokyo Shumyo, Invisible, Rational Endgame) with full product details.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L444b81c475",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1354,6 +1441,16 @@
   "origin": "agent:L9639322477",
   "status": "open",
   "added": "2026-12-29",
+  "attempts": 0
+ },
+ {
+  "id": "Lab07c3da8e",
+  "text": "Sweep eBay sold and current listings for English Go books by Ishi Press, Kiseido and Kodansha (used and new); record seller, price and condition, noting shipping is extra.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L9d63efd49a",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1477,6 +1574,16 @@
   "attempts": 0
  },
  {
+  "id": "Ld3a9decc81",
+  "text": "Catalog BookFinder.com search results for out-of-print English Go books (Ishi Press, Kiseido, Nihon Ki-in, Slate & Shell) and record used offers with seller, price, currency and condition.",
+  "priority": 30,
+  "kind": "agent",
+  "origin": "agent:L9d63efd49a",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "Ld4cb2edf96",
   "text": "Go-themed fiction: read the British Go Association novels page (https://www.britgo.org/general/novels.html) from offset 24000 onward and record each novel with a real Go theme (e.g. Dragon Games, Saturn Run, Machines Like Me, Shibumi, Satori, The Stone Monkey, The Chinese Lake Murders, Immortals' Game of Weiqi).",
   "priority": 30,
@@ -1587,6 +1694,16 @@
   "attempts": 0
  },
  {
+  "id": "L1ff5810295",
+  "text": "Robert Jasiek shop (home.snafu.de/~jasiek/shop.html): catalog the remaining RJ titles (Positional Judgement, Joseki, Endgame Problems Vol. 1, Psychology, Easy Learning Joseki), checking PDF vs book prices and out-of-stock status.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L5de349f781",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "L20a9e159cf",
   "text": "Resolve possible duplicate/incorrect author data for Slate & Shell's 'Go Proverbs': the Niggemann listing shows no author, gobooks.info and AbeBooks name David Mitchell, and an earlier catalog record wrongly lists Ishigure Ichiro. Verify and clean up.",
   "priority": 35,
@@ -1594,6 +1711,16 @@
   "origin": "agent:Le04a94d05a",
   "status": "open",
   "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "L256c0f71a0",
+  "text": "Catalog Mateusz Surma's full Amazon/Niggemann catalogue (Life & Death 1-8 kyu series, Shapes of Mind in English/French/Italian/German) with ISBNs and prices.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L444b81c475",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1644,6 +1771,16 @@
   "origin": "agent:L43c729b478",
   "status": "open",
   "added": "2026-12-30",
+  "attempts": 0
+ },
+ {
+  "id": "L6d4dbc9a40",
+  "text": "Catalog Elliot Brandt's Go Uncovered series (Opening, Fighting, Middle Game books) on Amazon/Kindle and Thriftbooks with current prices and ISBNs; verify Book 1 and Book 3 paperback listings.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L444b81c475",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1747,6 +1884,16 @@
   "attempts": 0
  },
  {
+  "id": "Lc283c45c5a",
+  "text": "Hebsacker Verlag (go-spiele.de, hebsacker-verlag.de): catalog the Go book series pages (series 1-18) and the Bücher listing, including Honorary Kisei (Fujisawa Shuko, HV, 26 EUR), After Joseki & Fuseki double edition (29.90 EUR), Gokyo Shumyo (HV 2022), Rational Endgame (Törmänen, HV 2019) with prices and stock.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L5de349f781",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "Lcd7600b4b4",
   "text": "Catalog Ishi Press Go titles listed on the Austrian Go Association price list (goverband.at Preisliste 25 April 2019, Kiseido and Ishi-Press section); the PDF is not fetchable, so look for an HTML copy or a cached version.",
   "priority": 35,
@@ -1754,6 +1901,16 @@
   "origin": "agent:Lc9c41c41ed",
   "status": "open",
   "added": "2026-12-24",
+  "attempts": 0
+ },
+ {
+  "id": "Ld23c3e656e",
+  "text": "Fix the ISBN merge in the catalog: isbn-9784871870559 (Get Strong at Invading) wrongly holds 22 offers from Get Strong at the Endgame listings. Split the Endgame offers into a separate record (k-6465b2897000 'Get Strong at the Endgame', Bozulich) and verify the correct ISBN from a publisher or bookseller page.",
+  "priority": 35,
+  "kind": "agent",
+  "origin": "agent:L9d63efd49a",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1794,6 +1951,16 @@
   "origin": "agent:L202e657c6b",
   "status": "open",
   "added": "2026-12-24",
+  "attempts": 0
+ },
+ {
+  "id": "L04c3b23529",
+  "text": "Catalog Japanese-title Go books on AbeBooks and Japanese used-book sites (e.g. 囲碁 titles from Ishi Press/Nihon Ki-in, 誠文堂新光社), recording original-script titles with English renderings in notes.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L9d63efd49a",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1857,6 +2024,16 @@
   "attempts": 0
  },
  {
+  "id": "L6a8e8ec9c0",
+  "text": "Catalog Kindle editions of English Go books on amazon.com: for each title, record ISBN/ASIN, price and page count only from the product page actually viewed.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L6f69addfdd",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "L75246d1625",
   "text": "Chinese: catalog 围棋 books (围棋 书 / 死活 / 定式 / 布局) on Douban, JD.com, Dangdang and Taiwanese 圍棋 publishers, with prices.",
   "priority": 40,
@@ -1894,6 +2071,46 @@
   "origin": "agent:L98f84a85c9",
   "status": "open",
   "added": "2026-12-30",
+  "attempts": 0
+ },
+ {
+  "id": "L8e3acfa96c",
+  "text": "Catalog Leanpub Go ebooks: search leanpub.com for go/weiqi/baduk titles, record each with price, page count and author from the Leanpub page.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L6f69addfdd",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
+  "id": "La21940fb30",
+  "text": "Catalog Go Magic (Battsetseg) ebooks: find the publisher or store page, record titles, prices and formats from pages actually read.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L6f69addfdd",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
+  "id": "La36b7fd5e1",
+  "text": "Baduktopia / BNS (Baduk Topia, Niggemann) and Hinoki brand pages: confirm remaining in-print BNS titles (Go Stones Never Age, How Strong is Your Go?, How to Play Go the AI Way!, Keep Fit! with the 5x5 board, My Go Journey, Play Like the Hammer Princess) and their prices from a live seller page.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L5de349f781",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
+  "id": "Ladceb271fe",
+  "text": "Slate & Shell (SS codes): the Niggemann Slate & Shell brand listing has 58 items over 3 pages; pages 1 and 2 were catalogued. Catalog page 3 and the Yutopian brand page 4 (if present) for remaining SS and Yutopian titles.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L5de349f781",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -1974,6 +2191,16 @@
   "origin": "agent:L4888b923c1",
   "status": "open",
   "added": "2026-12-22",
+  "attempts": 0
+ },
+ {
+  "id": "Lf37976498b",
+  "text": "Re-fetch hoylesoxford.com/collections/go-books product pages for Understanding Dan Level Play, Life and Death (James Davies), Attack and Defense (Akira Ashida and James Davies) and Endgame (Tomoko Ogawa), and record USD/GBP prices and stock status. Earlier fetches of these pages returned no visible content.",
+  "priority": 40,
+  "kind": "agent",
+  "origin": "agent:L3f50c1bd54",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
@@ -2097,6 +2324,16 @@
   "attempts": 0
  },
  {
+  "id": "L83705cbe0c",
+  "text": "Re-verify the Kiseido e-book prices (K01, K02, K10-K16, K46-K50, K57, K58, K71-K76, K91, IP102) by re-fetching kiseidopublishing.com/e-books/ at several offsets until every price is seen; the earlier fetches were partly elided.",
+  "priority": 50,
+  "kind": "agent",
+  "origin": "agent:L6f69addfdd",
+  "status": "open",
+  "added": "2027-01-02",
+  "attempts": 0
+ },
+ {
   "id": "L8c4afde5b0",
   "text": "Catalog Kiseido's Modern Master Games series (Volumes 2+ after IP101 'The Dawn of Tournament Go'), its Takagawa/Sakata/Fujisawa game collections and 1990s-2000s titles such as 'The 1971 Honinbo Tournament' (ISBN 4906574076, Kiseido 1999), with prices and ISBNs from kiseidopublishing.com product pages (IP101.htm etc.).",
   "priority": 50,
@@ -2114,6 +2351,16 @@
   "origin": "agent:L50d4af6989",
   "status": "open",
   "added": "2026-12-23",
+  "attempts": 0
+ },
+ {
+  "id": "Lae8e49405f",
+  "text": "Split the six 'Black to Play! Train the Basics of Go' volumes (Gunnar Dickfeld, Brett und Stein) into separate records, since they merged into one catalog entry; check gobooks.com for each volume's ISBN and page count.",
+  "priority": 50,
+  "kind": "agent",
+  "origin": "agent:L6f69addfdd",
+  "status": "open",
+  "added": "2027-01-02",
   "attempts": 0
  },
  {
